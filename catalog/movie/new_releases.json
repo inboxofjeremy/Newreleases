@@ -1,6 +1,14 @@
 {
   "metas": [
     {
+      "id": "tt44937438",
+      "type": "movie",
+      "name": "Optimus Prime Awakening",
+      "description": "After his death, Optimus Prime faces a spiritual trial in the afterlife.",
+      "poster": "https://image.tmdb.org/t/p/w500/2hPh4j6ISRtaRwg57HmMrnzTW7O.jpg",
+      "releaseInfo": "2026-11-27"
+    },
+    {
       "id": "tt43621069",
       "type": "movie",
       "name": "Lilo & Scratch",
@@ -69,7 +77,7 @@
       "type": "movie",
       "name": "Wicker",
       "description": "On the outskirts of a village by the sea, lives a Fisherwoman; smelly, single and perpetually ridiculed. One day, fed up with her stuffy, small-minded neighbours, she commissions herself a husband to be made from wicker. In an otherwise conservative town, this unconventional romance sparks outrage, jealousy and chaos.",
-      "poster": "https://image.tmdb.org/t/p/w500/1LLAI48AJwlWOd6IE6La0OXieBt.jpg",
+      "poster": "https://image.tmdb.org/t/p/w500/6FcBZOKvyrLCKGCyBG0ySCR4okt.jpg",
       "releaseInfo": "2026-11-24"
     },
     {
@@ -77,7 +85,7 @@
       "type": "movie",
       "name": "You Can See Everything",
       "description": "Thirty-four days before she's sent to prison, notorious Silicon Valley founder Elizabeth Holmes invites a skeptical film crew to document her every move. What begins as an intimate portrait of an enigmatic felon becomes a mind-bending three-year journey into the abyss.",
-      "poster": "https://image.tmdb.org/t/p/w500/mVh3qkw2NUFxWWyF0G1hg2Wh0K5.jpg",
+      "poster": "https://image.tmdb.org/t/p/w500/1CfIdJEAm3m1bgZ0jgjmZRxiCi5.jpg",
       "releaseInfo": "2026-11-24"
     },
     {
@@ -1150,14 +1158,6 @@
       "name": "Thomas & Friends: Really Helpful Engines",
       "description": "When Gordon needs help, Thomas takes on extra work alone to prove himself. But a busy day on Sodor shows that even useful engines need their friends.",
       "poster": "https://image.tmdb.org/t/p/w500/kuQldt0mSpQswKvQgdqB6CZ3WHH.jpg",
-      "releaseInfo": "2026-09-17"
-    },
-    {
-      "id": "tt44937438",
-      "type": "movie",
-      "name": "Optimus Prime Awakening",
-      "description": "After his death, Optimus Prime faces a spiritual trial in the afterlife.",
-      "poster": "https://image.tmdb.org/t/p/w500/2hPh4j6ISRtaRwg57HmMrnzTW7O.jpg",
       "releaseInfo": "2026-09-17"
     },
     {
