@@ -77,7 +77,7 @@
       "type": "movie",
       "name": "The Mosquito Bowl",
       "description": "In the aftermath of Pearl Harbor, four college football stars enlist in the US Marines, discovering the strength of brotherhood and the cost of war.",
-      "poster": "https://image.tmdb.org/t/p/w500/uxYs0bNTF4XzM8LThJk2x3AJ0Iv.jpg",
+      "poster": "https://image.tmdb.org/t/p/w500/wf5oOf7Em9bBoXniXiXvnGtZ6qs.jpg",
       "releaseInfo": "2026-11-25"
     },
     {
@@ -173,7 +173,7 @@
       "type": "movie",
       "name": "I Play Rocky",
       "description": "The electrifying true story about an unknown actor with an unshakable belief that he wasn't just meant to write Rocky—he was meant to be Rocky Balboa. Told \"no\" at every turn, Sylvester Stallone bets everything on himself, holding the line on playing the lead against seemingly impossible odds.",
-      "poster": "https://image.tmdb.org/t/p/w500/xE5tY3lppZUyG7WKKThsuYHuAHr.jpg",
+      "poster": "https://image.tmdb.org/t/p/w500/gAVfLoxLt1RXDLVmboyISrSDICO.jpg",
       "releaseInfo": "2026-11-20"
     },
     {
@@ -358,6 +358,14 @@
       "name": "Wolves Up Close with Bertie Gregory",
       "description": "Reconnecting with a pack of wolves he has followed for seven years, Bertie sets out to capture one of the Arctic's most dangerous and rarely filmed hunts: wolves taking on a bull moose, prey roughly ten times their size. Led by Kona, a striking white breeding male, the pack faces a critical winter as dwindling food supplies, an encroaching rival wolf and an aging leader threaten its survival.",
       "poster": "https://image.tmdb.org/t/p/w500/fopmDU345HPkMC9iUaNQEY0uRkk.jpg",
+      "releaseInfo": "2026-11-06"
+    },
+    {
+      "id": "tt31179962",
+      "type": "movie",
+      "name": "Jimmy",
+      "description": "A look into the life of American actor James Stewart, whose inspiring tale of valor, purpose and faith will win over everyone.",
+      "poster": "https://image.tmdb.org/t/p/w500/xcMiTqj4kvSnUHhSLZ1WUvI9rzH.jpg",
       "releaseInfo": "2026-11-06"
     },
     {
