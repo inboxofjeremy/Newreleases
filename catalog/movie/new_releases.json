@@ -25,6 +25,22 @@
       "releaseInfo": "2026-12-01"
     },
     {
+      "id": "tt43675661",
+      "type": "movie",
+      "name": "WWE Survivor Series: WarGames 2026",
+      "description": "The 2026 Survivor Series: WarGames was a professional wrestling premium live event produced by WWE. It was the 40th annual Survivor Series event, and the fifth annual branded as \"WarGames\", and took place during Thanksgiving weekend on Saturday, November 28, 2026, at Daikin Park in Houston, Texas. It was the second Survivor Series to be held in Houston, after 2017. The event also celebrated the 30th anniversary of Dwayne \"The Rock\" Johnson's debut at the 1996 Survivor Series.",
+      "poster": "https://image.tmdb.org/t/p/w500/bd0RIvxejjzn3aaromB6MXNDmVP.jpg",
+      "releaseInfo": "2026-11-28"
+    },
+    {
+      "id": "tt43589736",
+      "type": "movie",
+      "name": "Mickey's Home Alone",
+      "description": "Looking forward to spending Christmas at home, Mickey's plans take a turn when Minnie surprises him and the gang with tickets to spend Christmas at a world-famous Ice Palace. In the morning rush to make it out the door, Mickey and Pluto are left behind and home alone. They find themselves protecting their home from two feisty villains, a raccoon and a weasel, who are after their Christmas dinner, while Minnie and the gang desperately try to make their way back home.",
+      "poster": "https://image.tmdb.org/t/p/w500/tqep7mO0VRatflWDmYLTh8iYawy.jpg",
+      "releaseInfo": "2026-11-27"
+    },
+    {
       "id": "tt44937438",
       "type": "movie",
       "name": "Optimus Prime Awakening",
@@ -89,6 +105,22 @@
       "releaseInfo": "2026-11-24"
     },
     {
+      "id": "tt45117594",
+      "type": "movie",
+      "name": "The Buffalo Miracle",
+      "description": "Follow the unfolding of a catastrophic blizzard that swiftly buried the city of Buffalo in snow and darkness, cutting power, heat, and visibility to residents trapped at home and on roads. A McDonald’s manager breaks protocol to create an impromptu refuge, people instantly mobilize to rescue their neighbors, and a community comes together in the most unexpected Christmas Eve celebration.",
+      "poster": "https://image.tmdb.org/t/p/w500/lBc1li9qDpMetPGfYcVcWIHeywD.jpg",
+      "releaseInfo": "2026-11-24"
+    },
+    {
+      "id": "tt39201392",
+      "type": "movie",
+      "name": "All for Christmas",
+      "description": "Podcaster Winona is forced to test love online by a holiday dating-app partnership, connecting with a mystery man who feels like everything she’s been missing. What she doesn’t know is that he’s Luke, the rugged renovator transforming her grandmother’s Christmas Eve venue — and the last guy she’d ever expect to fall for in real life.",
+      "poster": "https://image.tmdb.org/t/p/w500/h0IsIi6QxeFfsobZHABfyP3krHV.jpg",
+      "releaseInfo": "2026-11-24"
+    },
+    {
       "id": "tt32213169",
       "type": "movie",
       "name": "Way of the Warrior Kid",
@@ -134,6 +166,14 @@
       "name": "The Closure",
       "description": "When fate brings two former lovers back together years after their breakup, one last walk through Cardiff becomes a tender meditation on love, timing, and the quiet courage it takes to let someone become a beautiful memory.",
       "poster": "https://image.tmdb.org/t/p/w500/oCkT4SXnjI28hKmUowxrQkYqCQn.jpg",
+      "releaseInfo": "2026-11-21"
+    },
+    {
+      "id": "tt46076055",
+      "type": "movie",
+      "name": "Christmas in Blue Dog Valley",
+      "description": "After leaving Hollywood to run a veterinary clinic in Blue Dog Valley, Goldie struggles to win over the townspeople during Christmas while finding unexpected romance with the former owner's son and guidance from a mysterious dog.",
+      "poster": "https://image.tmdb.org/t/p/w500/zlS8mSS7oXDBdfICfOI3bTavvjw.jpg",
       "releaseInfo": "2026-11-21"
     },
     {
@@ -605,7 +645,7 @@
       "type": "movie",
       "name": "Ghosts: The Possession of Button House",
       "description": "It's a matter of life and death for Alison, Mike, Mia and the Ghosts.",
-      "poster": "https://image.tmdb.org/t/p/w500/vdRbC8masrQDyhFHLOGECEMllPV.jpg",
+      "poster": "https://image.tmdb.org/t/p/w500/2gpk2qdgMGCvju44Lp04rTBT86G.jpg",
       "releaseInfo": "2026-10-23"
     },
     {
@@ -702,6 +742,14 @@
       "name": "Seriously Single Too",
       "description": "Dineo and Noni — besties meant to take on the party scene together — suddenly face their biggest fear when Noni's boyfriend spontaneously propose.",
       "poster": "https://image.tmdb.org/t/p/w500/ocSY3cX4g6hxy4EkQWXPjrrdzCI.jpg",
+      "releaseInfo": "2026-10-16"
+    },
+    {
+      "id": "tt46062767",
+      "type": "movie",
+      "name": "Kate Berlant: Parmesan",
+      "description": "Seamlessly weaving through personal stories and stream-of-consciousness epiphanies, Kate Berlant offers up reflections on everything from the moon, to her destructive relationship to technology, to the evolving nature of sexuality.",
+      "poster": "https://image.tmdb.org/t/p/w500/t4dw7pBmcs0JkB8h4CLSix88EEM.jpg",
       "releaseInfo": "2026-10-16"
     },
     {
