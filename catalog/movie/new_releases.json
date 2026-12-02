@@ -1,6 +1,30 @@
 {
   "metas": [
     {
+      "id": "tt32432428",
+      "type": "movie",
+      "name": "Violent Night 2",
+      "description": "When Santa forgets the true meaning of Christmas, he finds himself in the heart of a lively mall community in desperate need of his help. Sapped of his magic, he’ll need another way to take on the goons threatening the mall, and time is running out. Santa has to rediscover his faith in goodness and call in some last-minute reinforcements from the one person no baddie wants to tangle with: Mrs. Claus.",
+      "poster": "https://image.tmdb.org/t/p/w500/3yG1gcbTUFueYZh5NE0ReLRAe6U.jpg",
+      "releaseInfo": "2026-12-04"
+    },
+    {
+      "id": "tt32321285",
+      "type": "movie",
+      "name": "Josephine",
+      "description": "After eight-year-old Josephine accidentally witnesses a brutal assault, she begins acting out violently to protect herself. This emotional trauma leads to conflicts between her parents as they search for justice and a way to feel safe again.",
+      "poster": "https://image.tmdb.org/t/p/w500/6pUSCeInGp4Ut3rqgPNWUrmKBUi.jpg",
+      "releaseInfo": "2026-12-04"
+    },
+    {
+      "id": "tt16995302",
+      "type": "movie",
+      "name": "The Man with the Bag",
+      "description": "After Santa's magic bag is stolen, he turns to his naughty list to find Vance, a thief, to help him get it back. Along with his daughter, Santa, and a group of misfits, Vance will have to pull off the greatest heist of his life to save Christmas.",
+      "poster": "https://image.tmdb.org/t/p/w500/s5nq2q5tB9N0nUYsZE9LR1BuQw6.jpg",
+      "releaseInfo": "2026-12-02"
+    },
+    {
       "id": "tt28535715",
       "type": "movie",
       "name": "Whalefall",
@@ -41,6 +65,14 @@
       "releaseInfo": "2026-11-28"
     },
     {
+      "id": "tt37232950",
+      "type": "movie",
+      "name": "Dasher",
+      "description": "Dasher is a 2026 Disney Jr. holiday special that tells the origin story of Santa's reindeer, focusing on a brave little doe named Dasher who escapes a traveling circus, helps Santa's sleigh, and eventually joins his team of reindeer.",
+      "poster": "https://image.tmdb.org/t/p/w500/c2Pr9BIfRkzAbjeTJlkCMJvqhfK.jpg",
+      "releaseInfo": "2026-11-28"
+    },
+    {
       "id": "tt43589736",
       "type": "movie",
       "name": "Mickey's Home Alone",
@@ -55,6 +87,14 @@
       "description": "After his death, Optimus Prime faces a spiritual trial in the afterlife.",
       "poster": "https://image.tmdb.org/t/p/w500/2hPh4j6ISRtaRwg57HmMrnzTW7O.jpg",
       "releaseInfo": "2026-11-27"
+    },
+    {
+      "id": "tt42576213",
+      "type": "movie",
+      "name": "Sidelined 3: End Game",
+      "description": "USC quarterback Drayton Lahey lands in New York City as a Heisman hopeful, but it may turn out he’s not just there for football. Somewhere in the city is his former high school sweetheart, Dallas Bryan, who is building her new career, navigating her love life alongside Skyler, chasing her dreams, and not looking back. Now, in the city that never sleeps and with everything on the line, Drayton has one shot to prove he’s not just chasing a trophy, he’s chasing the one who got away.",
+      "poster": "https://image.tmdb.org/t/p/w500/kAATwaStExqqeAWTEuC5xzdEGx4.jpg",
+      "releaseInfo": "2026-11-26"
     },
     {
       "id": "tt43621069",
@@ -140,7 +180,7 @@
       "id": "tt29611136",
       "type": "movie",
       "name": "Wicker",
-      "description": "When the ostracized Fisherwoman commissions a wicker husband from the local Basketmaker, her unexpected romance with the creation sparks jealousy and threatens the village's social order.",
+      "description": "On the outskirts of a village by the sea, lives a Fisherwoman; smelly, single and perpetually ridiculed. One day, fed up with her stuffy, small-minded neighbours, she commissions herself a husband to be made from wicker. In an otherwise conservative town, this unconventional romance sparks outrage, jealousy and chaos.",
       "poster": "https://image.tmdb.org/t/p/w500/6FcBZOKvyrLCKGCyBG0ySCR4okt.jpg",
       "releaseInfo": "2026-11-24"
     },
@@ -193,6 +233,14 @@
       "releaseInfo": "2026-11-20"
     },
     {
+      "id": "tt32558705",
+      "type": "movie",
+      "name": "The Hunger Games: Sunrise on the Reaping",
+      "description": "Return to the world of Panem 24 years before Katniss Everdeen volunteers in her sister's place, commencing on the morning of the reaping of the 50th Hunger Games, also known as the Second Quarter Quell.",
+      "poster": "https://image.tmdb.org/t/p/w500/5ffVOGY3x3Sn3jovzvycJeizpks.jpg",
+      "releaseInfo": "2026-11-20"
+    },
+    {
       "id": "tt48434154",
       "type": "movie",
       "name": "Primetime Preacher$",
@@ -206,14 +254,6 @@
       "name": "Best Pancakes in the County",
       "description": "Over the course of one explosive night, a small-town diner becomes the epicenter of a deadly standoff involving rogue federal agents, a fast-talking con man with a dangerous past, and a waitress harboring secrets of her own.",
       "poster": "https://image.tmdb.org/t/p/w500/wXVYDQl2ENk3NhT1ETS4C8cAEOC.jpg",
-      "releaseInfo": "2026-11-20"
-    },
-    {
-      "id": "tt11995650",
-      "type": "movie",
-      "name": "I Play Rocky",
-      "description": "The electrifying true story about an unknown actor with an unshakable belief that he wasn't just meant to write Rocky—he was meant to be Rocky Balboa. Told \"no\" at every turn, Sylvester Stallone bets everything on himself, holding the line on playing the lead against seemingly impossible odds.",
-      "poster": "https://image.tmdb.org/t/p/w500/gAVfLoxLt1RXDLVmboyISrSDICO.jpg",
       "releaseInfo": "2026-11-20"
     },
     {
@@ -294,6 +334,14 @@
       "name": "Heartland",
       "description": "Former country music legend Misty Jones returns to Nashville to unravel the truth behind her rising-star niece's disappearance.",
       "poster": "https://image.tmdb.org/t/p/w500/azArOQaVxKa3367XJv2l4ewjsdB.jpg",
+      "releaseInfo": "2026-11-13"
+    },
+    {
+      "id": "tt35866986",
+      "type": "movie",
+      "name": "How to Rob a Bank",
+      "description": "A crew of social media-savvy bank robbers broadcasts their daring heists, unaware that their growing viral fame has put them in the crosshairs of a veteran FBI agent and a brilliant software engineer. Despite the unlikely duo closing in, the crime ring pushes past their limits, putting everything on the line for their most ambitious heist yet.",
+      "poster": "https://image.tmdb.org/t/p/w500/ifYDZkr2qkHFz87TNVvlxajOxl5.jpg",
       "releaseInfo": "2026-11-13"
     },
     {
@@ -646,6 +694,14 @@
       "name": "Love Language",
       "description": "After a failed engagement, a woman discovers a talent for writing wedding vows, but her growing success and new romance are complicated when she’s hired to write vows for her former college flame’s wedding.",
       "poster": "https://image.tmdb.org/t/p/w500/sCQde3BSMpDgA1qpE0zzboFdwl0.jpg",
+      "releaseInfo": "2026-10-23"
+    },
+    {
+      "id": "tt14371256",
+      "type": "movie",
+      "name": "Klara and the Sun",
+      "description": "When Klara, an Artificial Friend who wants nothing more than to find the perfect home, meets Josie, each immediately senses a kindred spirit in the other. Josie has a fraught relationship with her mother and they've suffered great loss, but Klara's innocent wonder and unwavering loyalty begin to heal the family and bring light to Josie's complicated world.",
+      "poster": "https://image.tmdb.org/t/p/w500/xqovj2p6HRsgHxN81qYAYF4StgM.jpg",
       "releaseInfo": "2026-10-23"
     },
     {
@@ -1075,18 +1131,10 @@
     {
       "id": "tt43651150",
       "type": "movie",
-      "name": "AEW All Out 2026",
+      "name": "AEW All Out",
       "description": "The 2026 All Out was a professional wrestling pay-per-view (PPV) event produced by All Elite Wrestling (AEW) that took place on September 26, 2026, at the NOW Arena in Hoffman Estates, Illinois, USA. The show was headlined by an AEW World Title match between current Champion Will Ospreay and challenger Jon Moxley.",
       "poster": "https://image.tmdb.org/t/p/w500/mkwyrn8Iil8zXiIUZKsLTZBwIYo.jpg",
       "releaseInfo": "2026-09-26"
-    },
-    {
-      "id": "tt44766123",
-      "type": "movie",
-      "name": "NAZA",
-      "description": "Filmed at night from Tel Aviv rooftops, this investigative documentary examines the civilian casualties of Israel's military operations in Gaza and the systems behind targeted killings of Palestinians.",
-      "poster": "https://image.tmdb.org/t/p/w500/cbxiZ1l21KUATu2KKQQ8J8fJhpe.jpg",
-      "releaseInfo": "2026-09-25"
     },
     {
       "id": "tt6933238",
@@ -1110,6 +1158,14 @@
       "name": "Charlie Harper",
       "description": "As an ambitious chef and her struggling partner move to a new city to start fresh, the stark divide in their drives tests the limits of their love.",
       "poster": "https://image.tmdb.org/t/p/w500/9Nf8Pluoi1JrT6S0qDsDMndFnlz.jpg",
+      "releaseInfo": "2026-09-25"
+    },
+    {
+      "id": "tt43596978",
+      "type": "movie",
+      "name": "Pulp: What Do You Do for an Encore?",
+      "description": "A fusion of the brilliantly choreographed stage spectacle of Pulp’s biggest ever arena show — part of the global tour for More, the band’s first album in 24 years — with four decades of colorful, never-seen-before archival material.",
+      "poster": "https://image.tmdb.org/t/p/w500/iOdcLIc1mAlczfD1Mq6dg4IupIh.jpg",
       "releaseInfo": "2026-09-25"
     },
     {
@@ -1357,7 +1413,7 @@
       "type": "movie",
       "name": "The Militia",
       "description": "Daniel Pierce dreams of joining the local Militia alongside his father once he turns eighteen, but when his Dad becomes the target of the local Sheriff, Daniel and his friends form their own militia in a troubled effort to save him.",
-      "poster": "https://image.tmdb.org/t/p/w500/bBAeq5GAt6QKUL5eS0UalflLysH.jpg",
+      "poster": "https://image.tmdb.org/t/p/w500/lvz6KOqmb5N0uTagAq2xjZohDFh.jpg",
       "releaseInfo": "2026-09-08"
     },
     {
@@ -1579,7 +1635,7 @@
     {
       "id": "tt38066519",
       "type": "movie",
-      "name": "AEW All In 2026: London",
+      "name": "AEW All In: London",
       "description": "All In 2026, also promoted as All In London, was a professional wrestling pay-per-view produced by All Elite Wrestling (AEW) that took place on August 30, 2026, at Wembley Stadium in London, England. The event featured AEW Men's and Women's World Championship matches earned by the winners of the 2026 Owen Hart Foundation Tournament.",
       "poster": "https://image.tmdb.org/t/p/w500/y0GWktbAm0KZolM1Yv3H1crDWIw.jpg",
       "releaseInfo": "2026-08-30"
@@ -2235,7 +2291,7 @@
     {
       "id": "tt41859611",
       "type": "movie",
-      "name": "AEW x NJPW x CMLL x Stardom Present Forbidden Door 2026",
+      "name": "AEW x NJPW x CMLL x Stardom Present Forbidden Door",
       "description": "The 2026 Forbidden Door was a professional wrestling pay-per-view (PPV) event and supershow co-produced by the American promotion All Elite Wrestling (AEW), Mexican promotion Consejo Mundial de Lucha Libre (CMLL) and the Japanese promotions New Japan Pro-Wrestling (NJPW) and World Wonder Ring Stardom (Stardom). It was the fifth annual Forbidden Door event and took place on June 28, 2026 at SAP Center at San Jose in San Jose, California, USA.",
       "poster": "https://image.tmdb.org/t/p/w500/wpLMH4rzHzeal7aWxyn9DM2k6mj.jpg",
       "releaseInfo": "2026-06-28"
@@ -2318,6 +2374,14 @@
       "name": "Ryan Hamilton: This Just Hit Me",
       "description": "Leave it to Ryan Hamilton to get hit by a bus and have the last laugh — whether it's falling for his anesthesiologist or a dispensary trip with his mom.",
       "poster": "https://image.tmdb.org/t/p/w500/e69aIyhBLJE1RcYT61K3cHv6UKt.jpg",
+      "releaseInfo": "2026-06-23"
+    },
+    {
+      "id": "tt32166005",
+      "type": "movie",
+      "name": "Chapter 51",
+      "description": "An elusive serial killer known as the Hollywood Killer turns a high-profile film production into a grisly crime scene, murdering three actresses and casting a dark shadow over the troubled project. As fear, speculation, and chaos spread behind the cameras, the production becomes forever linked to a case that shocks Hollywood and remains unresolved. Years later, former FBI agent Thomas Scott reopens the cold case, revisiting the events surrounding the murders and uncovering secrets that refuse to stay buried.",
+      "poster": "https://image.tmdb.org/t/p/w500/4EDvc5HG5f3PvRQp5DEnNAmsD5S.jpg",
       "releaseInfo": "2026-06-23"
     },
     {
@@ -2449,14 +2513,6 @@
       "releaseInfo": "2026-06-12"
     },
     {
-      "id": "tt32275326",
-      "type": "movie",
-      "name": "Find Your Friends",
-      "description": "A sinister spin on twenty-something party culture, revealing the darkness beneath the carefree facade. What starts as a wild girls trip turns dangerous when hostile locals escalate tensions and Amber's past trauma surfaces. As the group fractures under toxic dynamics, their fun getaway transforms into a revenge-fueled nightmare.",
-      "poster": "https://image.tmdb.org/t/p/w500/uFdpiH5zh8wMnOckYtwvVDM0SDE.jpg",
-      "releaseInfo": "2026-06-12"
-    },
-    {
       "id": "tt32648803",
       "type": "movie",
       "name": "Honeyjoon",
@@ -2503,22 +2559,6 @@
       "description": "A computer scientist is invited by a tech billionaire to join his private facility on a Caribbean island to investigate extraterrestrial matter on Earth. When they make contact beyond our world, chaos erupts as we’re left to wonder: do they come in peace?",
       "poster": "https://image.tmdb.org/t/p/w500/bi7Aeaozl51cd5K6vAn8tI1lOW0.jpg",
       "releaseInfo": "2026-06-05"
-    },
-    {
-      "id": "tt33397980",
-      "type": "movie",
-      "name": "Office Romance",
-      "description": "Jackie, President and CEO of Air Cruz, runs a tight ship in her business, including a rigid anti-fraternization policy for all her employees. When a new sexy lawyer begins working for her, that policy becomes very tested.",
-      "poster": "https://image.tmdb.org/t/p/w500/1HRUTqEVDmJC4L6tp6zd85MI6uH.jpg",
-      "releaseInfo": "2026-06-05"
-    },
-    {
-      "id": "tt42192165",
-      "type": "movie",
-      "name": "The Murder of Rachel Nickell",
-      "description": "A young mother is killed in broad daylight on London's Wimbledon Common — in front of her toddler. This documentary examines the yearslong murder case.",
-      "poster": "https://image.tmdb.org/t/p/w500/ibTNWrpUGsSuv7PbVRIgr97jDVs.jpg",
-      "releaseInfo": "2026-06-04"
     },
     {
       "id": "tt29218808",
