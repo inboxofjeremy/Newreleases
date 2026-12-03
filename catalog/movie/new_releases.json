@@ -1,11 +1,19 @@
 {
   "metas": [
     {
+      "id": "tt36415529",
+      "type": "movie",
+      "name": "Behemoth!",
+      "description": "Gifted cellist Alex Serian returns home to Los Angeles after 20 years on the road. Music, which has been the constant, all-consuming river of his life, begins to carry Alex on an adventure that will change him forever.",
+      "poster": "https://image.tmdb.org/t/p/w500/bcyGYWfcXr0GnXewaE5gkvYy1iQ.jpg",
+      "releaseInfo": "2026-12-04"
+    },
+    {
       "id": "tt32432428",
       "type": "movie",
       "name": "Violent Night 2",
       "description": "When Santa forgets the true meaning of Christmas, he finds himself in the heart of a lively mall community in desperate need of his help. Sapped of his magic, he’ll need another way to take on the goons threatening the mall, and time is running out. Santa has to rediscover his faith in goodness and call in some last-minute reinforcements from the one person no baddie wants to tangle with: Mrs. Claus.",
-      "poster": "https://image.tmdb.org/t/p/w500/3yG1gcbTUFueYZh5NE0ReLRAe6U.jpg",
+      "poster": "https://image.tmdb.org/t/p/w500/t0zYMWVgI04TaPfKRmsDWzHkwJ2.jpg",
       "releaseInfo": "2026-12-04"
     },
     {
@@ -17,10 +25,26 @@
       "releaseInfo": "2026-12-04"
     },
     {
+      "id": "tt39151344",
+      "type": "movie",
+      "name": "If I Go Will They Miss Me",
+      "description": "In Watts, California, a 12-year-old boy attempts to connect with his distant father following his incarceration while sensing mysterious visions, from airplanes and Greek gods, that seem to follow him through his everyday world.",
+      "poster": "https://image.tmdb.org/t/p/w500/v8Bcs5kC5EtKmFMomBv5BAB5SRi.jpg",
+      "releaseInfo": "2026-12-03"
+    },
+    {
+      "id": "tt34691287",
+      "type": "movie",
+      "name": "In a Holidaze",
+      "description": "After making a romantic mistake of epic proportions, an aimless twentysomething finds herself trapped in a holiday time-loop, forced to relive the same Christmas at her family’s cabin until she discovers what truly makes her happy.",
+      "poster": "https://image.tmdb.org/t/p/w500/umvhsREOf98f4T6F1MIa6XlSJz6.jpg",
+      "releaseInfo": "2026-12-02"
+    },
+    {
       "id": "tt16995302",
       "type": "movie",
       "name": "The Man with the Bag",
-      "description": "After Santa's magic bag is stolen, he turns to his naughty list to find Vance, a thief, to help him get it back. Along with his daughter, Santa, and a group of misfits, Vance will have to pull off the greatest heist of his life to save Christmas.",
+      "description": "When Santa's iconic red bag is stolen by a rogue elf with a grudge, Christmas is suddenly at risk. With his biggest night of the year fast-approaching, Santa recruits a thief from his 'Naughty List' who quickly assembles a crew of criminally skilled misfits - with a little help from elves and reindeer - to pull off the most unexpected heist of their lives.",
       "poster": "https://image.tmdb.org/t/p/w500/s5nq2q5tB9N0nUYsZE9LR1BuQw6.jpg",
       "releaseInfo": "2026-12-02"
     },
@@ -145,6 +169,14 @@
       "releaseInfo": "2026-11-25"
     },
     {
+      "id": "tt50828463",
+      "type": "movie",
+      "name": "Nate Bargatze: Good for Nathan",
+      "description": "Nate Bargatze brings his dry wit and deadpan charm to overzealous parking sensors, the walking politics of marriage and an unhinged family group chat.",
+      "poster": "https://image.tmdb.org/t/p/w500/aqm45GsPV9G2tKJJivOaNOPYxIi.jpg",
+      "releaseInfo": "2026-11-24"
+    },
+    {
       "id": "tt47597255",
       "type": "movie",
       "name": "Rob Lowe: The Outsider",
@@ -223,6 +255,14 @@
       "description": "After leaving Hollywood to run a veterinary clinic in Blue Dog Valley, Goldie struggles to win over the townspeople during Christmas while finding unexpected romance with the former owner's son and guidance from a mysterious dog.",
       "poster": "https://image.tmdb.org/t/p/w500/zlS8mSS7oXDBdfICfOI3bTavvjw.jpg",
       "releaseInfo": "2026-11-21"
+    },
+    {
+      "id": "tt37363222",
+      "type": "movie",
+      "name": "Elsinore",
+      "description": "The deeply emotional and inspirational true story of Ian Charleson, a gifted actor whose greatest challenge becomes his greatest triumph. Facing his own mortality with unflinching honesty, wit, and grace, Charleson delivers a courageous performance that becomes a source of healing and inspiration for those around him.",
+      "poster": "https://image.tmdb.org/t/p/w500/kohUtEueIVyDXC30MaOdi36aAwn.jpg",
+      "releaseInfo": "2026-11-20"
     },
     {
       "id": "tt14413964",
@@ -694,14 +734,6 @@
       "name": "Love Language",
       "description": "After a failed engagement, a woman discovers a talent for writing wedding vows, but her growing success and new romance are complicated when she’s hired to write vows for her former college flame’s wedding.",
       "poster": "https://image.tmdb.org/t/p/w500/sCQde3BSMpDgA1qpE0zzboFdwl0.jpg",
-      "releaseInfo": "2026-10-23"
-    },
-    {
-      "id": "tt14371256",
-      "type": "movie",
-      "name": "Klara and the Sun",
-      "description": "When Klara, an Artificial Friend who wants nothing more than to find the perfect home, meets Josie, each immediately senses a kindred spirit in the other. Josie has a fraught relationship with her mother and they've suffered great loss, but Klara's innocent wonder and unwavering loyalty begin to heal the family and bring light to Josie's complicated world.",
-      "poster": "https://image.tmdb.org/t/p/w500/xqovj2p6HRsgHxN81qYAYF4StgM.jpg",
       "releaseInfo": "2026-10-23"
     },
     {
@@ -1262,14 +1294,6 @@
       "name": "Queen at Sea",
       "description": "As advanced dementia erodes an older woman's ability to communicate her inner life, her husband and daughter struggle to act in her best interests, navigating love and the fragile boundaries between care, protection and autonomy.",
       "poster": "https://image.tmdb.org/t/p/w500/ueYawr1nldKchzyP8Q9KJpn31SK.jpg",
-      "releaseInfo": "2026-09-18"
-    },
-    {
-      "id": "tt39151344",
-      "type": "movie",
-      "name": "If I Go Will They Miss Me",
-      "description": "In Watts, California, a 12-year-old boy attempts to connect with his distant father following his incarceration while sensing mysterious visions, from airplanes and Greek gods, that seem to follow him through his everyday world.",
-      "poster": "https://image.tmdb.org/t/p/w500/v8Bcs5kC5EtKmFMomBv5BAB5SRi.jpg",
       "releaseInfo": "2026-09-18"
     },
     {
@@ -2281,14 +2305,6 @@
       "releaseInfo": "2026-06-30"
     },
     {
-      "id": "tt32261856",
-      "type": "movie",
-      "name": "She's the He!",
-      "description": "To protect their reputations before graduation, two friends pretend to be trans women—only for a comedic stunt to turn into a profound journey of self-discovery when one of them realizes her truth.",
-      "poster": "https://image.tmdb.org/t/p/w500/4pfjoDOoRfJHsK6AwfqUQ6gdauo.jpg",
-      "releaseInfo": "2026-06-30"
-    },
-    {
       "id": "tt41859611",
       "type": "movie",
       "name": "AEW x NJPW x CMLL x Stardom Present Forbidden Door",
@@ -2353,14 +2369,6 @@
       "releaseInfo": "2026-06-26"
     },
     {
-      "id": "tt31349852",
-      "type": "movie",
-      "name": "Savage House",
-      "description": "Against the backdrop of 18th century England, a massive pox outbreak, and Jacobite uprising – Sir Chauncey Savage and Lady Savage blindly pursue a better life. It's not without a tinge of irony that their family name is the Savages, for this is a Savage House indeed, filled with duels, decadence, and bloodshed.",
-      "poster": "https://image.tmdb.org/t/p/w500/uF2qGFP5uL7UWk9h1xDZpWV2P8t.jpg",
-      "releaseInfo": "2026-06-26"
-    },
-    {
       "id": "tt1333644",
       "type": "movie",
       "name": "In the Hand of Dante",
@@ -2382,14 +2390,6 @@
       "name": "Chapter 51",
       "description": "An elusive serial killer known as the Hollywood Killer turns a high-profile film production into a grisly crime scene, murdering three actresses and casting a dark shadow over the troubled project. As fear, speculation, and chaos spread behind the cameras, the production becomes forever linked to a case that shocks Hollywood and remains unresolved. Years later, former FBI agent Thomas Scott reopens the cold case, revisiting the events surrounding the murders and uncovering secrets that refuse to stay buried.",
       "poster": "https://image.tmdb.org/t/p/w500/4EDvc5HG5f3PvRQp5DEnNAmsD5S.jpg",
-      "releaseInfo": "2026-06-23"
-    },
-    {
-      "id": "tt33365126",
-      "type": "movie",
-      "name": "Carolina Caroline",
-      "description": "A young woman, desperate to leave her small town, runs away with a charming con man, embarking on a crime and passion-filled journey through the Southeast to find her estranged mother.",
-      "poster": "https://image.tmdb.org/t/p/w500/9Jkylw7Y5NQyi7C8IwXLBvVSrH2.jpg",
       "releaseInfo": "2026-06-23"
     },
     {
@@ -2527,38 +2527,6 @@
       "description": "Tony Hinchcliffe takes center stage to prove no topic is too taboo and nothing is off-limits — not even the audience — in this razor-sharp special.",
       "poster": "https://image.tmdb.org/t/p/w500/btK2kz5XgoMdvJfOw2axKj4P5ja.jpg",
       "releaseInfo": "2026-06-09"
-    },
-    {
-      "id": "tt42611070",
-      "type": "movie",
-      "name": "Confessions II – The Film",
-      "description": "Follows a chaotic night out involving ambushing, worshipping, and pursuit that ultimately leads back to the dance floor.",
-      "poster": "https://image.tmdb.org/t/p/w500/r9xJtmh1Lb2xlVWvGIz10Gl1PjY.jpg",
-      "releaseInfo": "2026-06-08"
-    },
-    {
-      "id": "tt4931958",
-      "type": "movie",
-      "name": "Madfabulous",
-      "description": "When the flamboyant Henry Paget arrives in 1890s North Wales to claim his aristocratic inheritance, his theatrical flair and defiant eccentricities send shockwaves through the upper-class elite, much to the amusement of the local townspeople. Alongside his spirited cousin, Lily, and loyal butler, Gelert, Henry tries to carve out his own identity as the Fifth Marquess, navigating suffocating traditions, scheming relatives, and the long shadow cast by his estranged father.",
-      "poster": "https://image.tmdb.org/t/p/w500/6NRs224nLjg53aSuoRJK20t9zXC.jpg",
-      "releaseInfo": "2026-06-05"
-    },
-    {
-      "id": "tt32298956",
-      "type": "movie",
-      "name": "The Passenger",
-      "description": "Hassan, a Somali-American airport shuttle driver in Minneapolis, is struggling to make ends meet. When Lloyd, a stranded twenty-something at the airport, offers to pay Hassan to take him overland to Chicago, it seems worth the risk. But as the realization grows that his passenger is not what he seems, Hassan finds himself trapped in a terrifying ride that he can’t escape, knowing that saving himself might put countless others in danger.",
-      "poster": "https://image.tmdb.org/t/p/w500/eiVvE3ax5BRoTOihqc591e2IJT9.jpg",
-      "releaseInfo": "2026-06-05"
-    },
-    {
-      "id": "tt21109170",
-      "type": "movie",
-      "name": "Signal One",
-      "description": "A computer scientist is invited by a tech billionaire to join his private facility on a Caribbean island to investigate extraterrestrial matter on Earth. When they make contact beyond our world, chaos erupts as we’re left to wonder: do they come in peace?",
-      "poster": "https://image.tmdb.org/t/p/w500/bi7Aeaozl51cd5K6vAn8tI1lOW0.jpg",
-      "releaseInfo": "2026-06-05"
     },
     {
       "id": "tt29218808",
