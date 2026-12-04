@@ -1,6 +1,14 @@
 {
   "metas": [
     {
+      "id": "tt34382912",
+      "type": "movie",
+      "name": "The Gallerist",
+      "description": "Desperate to save her career, an opportunistic gallerist passes off a corpse as art at Art Basel Miami, drawing the attention of influencers and police.",
+      "poster": "https://image.tmdb.org/t/p/w500/i6UlG5u8BTsbsSnjFvcoqy68gDH.jpg",
+      "releaseInfo": "2026-12-04"
+    },
+    {
       "id": "tt36415529",
       "type": "movie",
       "name": "Behemoth!",
@@ -36,8 +44,8 @@
       "id": "tt34691287",
       "type": "movie",
       "name": "In a Holidaze",
-      "description": "After making a romantic mistake of epic proportions, an aimless twentysomething finds herself trapped in a holiday time-loop, forced to relive the same Christmas at her family’s cabin until she discovers what truly makes her happy.",
-      "poster": "https://image.tmdb.org/t/p/w500/umvhsREOf98f4T6F1MIa6XlSJz6.jpg",
+      "description": "Caught in a Christmas time loop, Mae must keep reliving her family vacation and confess to her lifelong crush to find the future she truly wants.",
+      "poster": "https://image.tmdb.org/t/p/w500/xJDXz51NMvxZMnLuw8Li6Z1Obhz.jpg",
       "releaseInfo": "2026-12-02"
     },
     {
@@ -549,7 +557,7 @@
       "type": "movie",
       "name": "Club Kid",
       "description": "A hard-partying New York City club promoter sees his whirlwind lifestyle upended by the arrival of the 10-year-old son he never knew he had.",
-      "poster": "https://image.tmdb.org/t/p/w500/o1qMU0ZB5XDX8IXJFFu3AkhOqjh.jpg",
+      "poster": "https://image.tmdb.org/t/p/w500/qqkYZHi7dQDSqY2WkJQ4tDhIWTf.jpg",
       "releaseInfo": "2026-11-04"
     },
     {
@@ -1163,7 +1171,7 @@
     {
       "id": "tt43651150",
       "type": "movie",
-      "name": "AEW All Out",
+      "name": "AEW All Out 2026",
       "description": "The 2026 All Out was a professional wrestling pay-per-view (PPV) event produced by All Elite Wrestling (AEW) that took place on September 26, 2026, at the NOW Arena in Hoffman Estates, Illinois, USA. The show was headlined by an AEW World Title match between current Champion Will Ospreay and challenger Jon Moxley.",
       "poster": "https://image.tmdb.org/t/p/w500/mkwyrn8Iil8zXiIUZKsLTZBwIYo.jpg",
       "releaseInfo": "2026-09-26"
@@ -1659,7 +1667,7 @@
     {
       "id": "tt38066519",
       "type": "movie",
-      "name": "AEW All In: London",
+      "name": "AEW All In 2026: London",
       "description": "All In 2026, also promoted as All In London, was a professional wrestling pay-per-view produced by All Elite Wrestling (AEW) that took place on August 30, 2026, at Wembley Stadium in London, England. The event featured AEW Men's and Women's World Championship matches earned by the winners of the 2026 Owen Hart Foundation Tournament.",
       "poster": "https://image.tmdb.org/t/p/w500/y0GWktbAm0KZolM1Yv3H1crDWIw.jpg",
       "releaseInfo": "2026-08-30"
@@ -2307,7 +2315,7 @@
     {
       "id": "tt41859611",
       "type": "movie",
-      "name": "AEW x NJPW x CMLL x Stardom Present Forbidden Door",
+      "name": "AEW x NJPW x CMLL x Stardom Present Forbidden Door 2026",
       "description": "The 2026 Forbidden Door was a professional wrestling pay-per-view (PPV) event and supershow co-produced by the American promotion All Elite Wrestling (AEW), Mexican promotion Consejo Mundial de Lucha Libre (CMLL) and the Japanese promotions New Japan Pro-Wrestling (NJPW) and World Wonder Ring Stardom (Stardom). It was the fifth annual Forbidden Door event and took place on June 28, 2026 at SAP Center at San Jose in San Jose, California, USA.",
       "poster": "https://image.tmdb.org/t/p/w500/wpLMH4rzHzeal7aWxyn9DM2k6mj.jpg",
       "releaseInfo": "2026-06-28"
