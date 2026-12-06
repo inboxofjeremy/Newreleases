@@ -65,11 +65,27 @@
       "releaseInfo": "2026-12-04"
     },
     {
+      "id": "tt43682722",
+      "type": "movie",
+      "name": "14TH",
+      "description": "Revolves around the equal protection and citizenship-focused 14th amendment, which was ratified in 1868 in the turbulent era of Reconstruction and has been a contentious part of the American body politic ever since.",
+      "poster": "https://image.tmdb.org/t/p/w500/r40Ez6NORhNfjzcnsbpb1xDycuF.jpg",
+      "releaseInfo": "2026-12-04"
+    },
+    {
       "id": "tt32321285",
       "type": "movie",
       "name": "Josephine",
       "description": "After eight-year-old Josephine accidentally witnesses a brutal assault, she begins acting out violently to protect herself. This emotional trauma leads to conflicts between her parents as they search for justice and a way to feel safe again.",
       "poster": "https://image.tmdb.org/t/p/w500/6pUSCeInGp4Ut3rqgPNWUrmKBUi.jpg",
+      "releaseInfo": "2026-12-04"
+    },
+    {
+      "id": "tt40657922",
+      "type": "movie",
+      "name": "Omega",
+      "description": "After surviving a catastrophic tsunami, Raven is exiled to a remote prison island inhabited by colossal creatures known as Omegas. But when a new terror emerges, she must stop history from repeating itself - even if it costs her freedom.",
+      "poster": "https://image.tmdb.org/t/p/w500/cr6tn46uLEk5WgNBUcn6S87TJUF.jpg",
       "releaseInfo": "2026-12-04"
     },
     {
@@ -85,7 +101,7 @@
       "type": "movie",
       "name": "In a Holidaze",
       "description": "Caught in a Christmas time loop, Mae must keep reliving her family vacation and confess to her lifelong crush to find the future she truly wants.",
-      "poster": "https://image.tmdb.org/t/p/w500/7B4pJ0sZNJgIdFn4q5SiRnOIflZ.jpg",
+      "poster": "https://image.tmdb.org/t/p/w500/xJDXz51NMvxZMnLuw8Li6Z1Obhz.jpg",
       "releaseInfo": "2026-12-02"
     },
     {
@@ -121,6 +137,14 @@
       "releaseInfo": "2026-12-01"
     },
     {
+      "id": "tt43677787",
+      "type": "movie",
+      "name": "Family Guy The Peter Clause",
+      "description": "Peter and his friends compete to become Quahog's official town Santa. When Peter loses the competition, he decides to create a memorable spectacle instead of accepting it maturely.",
+      "poster": "https://image.tmdb.org/t/p/w500/rlpYUS3wS75R05z3Mf1J6h3RJR1.jpg",
+      "releaseInfo": "2026-11-30"
+    },
+    {
       "id": "tt39126701",
       "type": "movie",
       "name": "Holiday Ever After: A Disney World Wish Come True",
@@ -150,6 +174,14 @@
       "name": "Bobby Lee: Finally",
       "description": "Comedian Bobby Lee is releasing his first-ever hour-long stand-up comedy special, Bobby Lee: Finally, after more than 30 years in comedy.",
       "poster": "https://image.tmdb.org/t/p/w500/ahQKkfWgg4mJv9hIZIdC4cXObSA.jpg",
+      "releaseInfo": "2026-11-27"
+    },
+    {
+      "id": "tt44866108",
+      "type": "movie",
+      "name": "SpongeBob SquarePants: Merry Christmas, Mr. Plankton",
+      "description": "When Plankton takes over the North Pole, SpongeBob, Mr. Krabs, and a group of misfits team up to save Christmas.",
+      "poster": "https://image.tmdb.org/t/p/w500/x0aKCcBg68QE7iPIarMT6916zel.jpg",
       "releaseInfo": "2026-11-27"
     },
     {
@@ -231,22 +263,6 @@
       "description": "In the aftermath of Pearl Harbor, four college football stars enlist in the US Marines, discovering the strength of brotherhood and the cost of war.",
       "poster": "https://image.tmdb.org/t/p/w500/wf5oOf7Em9bBoXniXiXvnGtZ6qs.jpg",
       "releaseInfo": "2026-11-25"
-    },
-    {
-      "id": "tt50828463",
-      "type": "movie",
-      "name": "Nate Bargatze: Good for Nathan",
-      "description": "Nate Bargatze brings his dry wit and deadpan charm to overzealous parking sensors, the walking politics of marriage and an unhinged family group chat.",
-      "poster": "https://image.tmdb.org/t/p/w500/aqm45GsPV9G2tKJJivOaNOPYxIi.jpg",
-      "releaseInfo": "2026-11-24"
-    },
-    {
-      "id": "tt47597255",
-      "type": "movie",
-      "name": "Rob Lowe: The Outsider",
-      "description": "Traces Lowe's career from his breakout roles in “The Outsiders” and “St. Elmo’s Fire” to his Emmy-nominated performance on “The West Wing” and how he maintained his Hollywood career.",
-      "poster": "https://image.tmdb.org/t/p/w500/dydflxYhZ0UCS5gaz8iCKFcEAvE.jpg",
-      "releaseInfo": "2026-11-24"
     },
     {
       "id": "tt45117594",
@@ -365,7 +381,7 @@
       "type": "movie",
       "name": "Best Pancakes in the County",
       "description": "Over the course of one explosive night, a small-town diner becomes the epicenter of a deadly standoff involving rogue federal agents, a fast-talking con man with a dangerous past, and a waitress harboring secrets of her own.",
-      "poster": "https://image.tmdb.org/t/p/w500/wXVYDQl2ENk3NhT1ETS4C8cAEOC.jpg",
+      "poster": "https://image.tmdb.org/t/p/w500/qHBwf1eAY5CJVywGHKQbE5Lpmit.jpg",
       "releaseInfo": "2026-11-20"
     },
     {
@@ -457,11 +473,27 @@
       "releaseInfo": "2026-11-13"
     },
     {
+      "id": "tt38773219",
+      "type": "movie",
+      "name": "Ebenezer",
+      "description": "An elderly miser embarks on a supernatural journey after visits from the ghost of his former business partner and the Spirits of Christmas Past, Present, and Yet to Come force him to confront his past and fight for a second chance at happiness.",
+      "poster": "https://image.tmdb.org/t/p/w500/aIa9MXUMp0kfyVjD9AokUfaOsgA.jpg",
+      "releaseInfo": "2026-11-13"
+    },
+    {
       "id": "tt35866986",
       "type": "movie",
       "name": "How to Rob a Bank",
       "description": "A crew of social media-savvy bank robbers broadcasts their daring heists, unaware that their growing viral fame has put them in the crosshairs of a veteran FBI agent and a brilliant software engineer. Despite the unlikely duo closing in, the crime ring pushes past their limits, putting everything on the line for their most ambitious heist yet.",
       "poster": "https://image.tmdb.org/t/p/w500/ifYDZkr2qkHFz87TNVvlxajOxl5.jpg",
+      "releaseInfo": "2026-11-13"
+    },
+    {
+      "id": "tt50880016",
+      "type": "movie",
+      "name": "Postcards for Christmas",
+      "description": "Hannah Norton moves to Mistletoe Valley for the holidays to work at the post office alongside her best friend from college. She discovers that the post office is full of undeliverable mail, including several love letters from the same man. Hannah sets out to solve the mystery - with the help of Ford Montgomery, a DJ at a local radio station.",
+      "poster": "https://image.tmdb.org/t/p/w500/aC3i0Dnm3hEDKuqVnMVPbP76rRg.jpg",
       "releaseInfo": "2026-11-13"
     },
     {
@@ -485,7 +517,7 @@
       "type": "movie",
       "name": "Being Heumann",
       "description": "Scrappy, defiant, and done being treated like a burden, Judy Heumann turns her outrage into a revolution. In 1977, she and more than 100 disability rights protestors send a very loud message: The system is broken—not us.",
-      "poster": "https://image.tmdb.org/t/p/w500/yUblYllZeZIGYKGuY56Ixl81ZYi.jpg",
+      "poster": "https://image.tmdb.org/t/p/w500/ouGH1PS0xjDyfTQOhppn7QzJqQZ.jpg",
       "releaseInfo": "2026-11-12"
     },
     {
@@ -639,6 +671,14 @@
       "description": "When a medical emergency pulls the Goss family apart, determined dog Winstead will do all he can to bring his humans back together before Christmas Eve.",
       "poster": "https://image.tmdb.org/t/p/w500/zvsNAohDHRWcGvbPSD7r3WojpKb.jpg",
       "releaseInfo": "2026-11-04"
+    },
+    {
+      "id": "tt46068179",
+      "type": "movie",
+      "name": "Mike Tyson: Return of the Mike",
+      "description": "The former heavyweight champion returns to the stage for a raw one-man show, turning his wildest life stories into comedy gold at Seminole Hard Rock Hotel and Casino.",
+      "poster": "https://image.tmdb.org/t/p/w500/uaeL5BLgmGhIZXfViBsLSnvYB4i.jpg",
+      "releaseInfo": "2026-11-03"
     },
     {
       "id": "tt13884466",
@@ -918,6 +958,14 @@
       "name": "Norm: The Tale of Norm Macdonald",
       "description": "The life and career of the stand-up and Saturday Night Live legend Norm Macdonald, from his rise as the deadpan anchor of Weekend Update to his enduring legacy as a comedian's comedian, built entirely from archival footage, personal photos, and rare home videos contributed by fans and friends.",
       "poster": "https://image.tmdb.org/t/p/w500/sQw3m4hl1xyoT9zr7shnNCHDKI3.jpg",
+      "releaseInfo": "2026-10-16"
+    },
+    {
+      "id": "tt39163347",
+      "type": "movie",
+      "name": "Once Upon a Time in Harlem",
+      "description": "A decade after his death, genre-defying filmmaker William Greaves has one last trick up his sleeve with what he considered the most important event he captured on film: a 1972 party he engineered with the living luminaries of the Harlem Renaissance.",
+      "poster": "https://image.tmdb.org/t/p/w500/ghtVQdCwRJCJzP9Q2AeapDJcdcm.jpg",
       "releaseInfo": "2026-10-16"
     },
     {
@@ -1262,6 +1310,14 @@
       "name": "The Deputy",
       "description": "A young sheriff's deputy finds himself in the crosshairs of dangerous criminals when the dead body he is assigned to keep an eye on disappears from a crime scene.",
       "poster": "https://image.tmdb.org/t/p/w500/qL654LNOfBu49e12jnnQIv6mny.jpg",
+      "releaseInfo": "2026-09-25"
+    },
+    {
+      "id": "tt23130254",
+      "type": "movie",
+      "name": "Long Day's Journey into Night",
+      "description": "Over the course of a day, a married couple, Mary and James Tyrone, and their two sons, Jamie and Edmund, grapple with Mary's morphine addiction and confront each other over the past in a series of emotionally tense and volatile exchanges.",
+      "poster": "https://image.tmdb.org/t/p/w500/v7SiGIDOia5nSsOpMfC3KYUIjpP.jpg",
       "releaseInfo": "2026-09-25"
     },
     {
@@ -1761,6 +1817,14 @@
       "releaseInfo": "2026-08-28"
     },
     {
+      "id": "tt34268352",
+      "type": "movie",
+      "name": "The Ghost and The Gun",
+      "description": "In 1948 Malaya, WWII vets Iz and Abe face vengeful ex-ally Chin Liu, who betrayed them during the war and now leads terrorists to their village. Haunted by past trauma, Iz must confront both his demons and Chin Liu's deadly advance.",
+      "poster": "https://image.tmdb.org/t/p/w500/z8ibQURkeHIO0KZN8GeKvxN7d0v.jpg",
+      "releaseInfo": "2026-08-28"
+    },
+    {
       "id": "tt34470118",
       "type": "movie",
       "name": "Rise of the Footsoldier: Retribution",
@@ -2209,6 +2273,14 @@
       "releaseInfo": "2026-07-20"
     },
     {
+      "id": "tt35287187",
+      "type": "movie",
+      "name": "Snowbound for the Holidays",
+      "description": "Hotel manager Cassidy Evergreen evaluates a cozy ski lodge, but Christmas magic—and its charming owner, Trey Sanderson—turn a simple assignment into a heartfelt choice between duty and love.",
+      "poster": "https://image.tmdb.org/t/p/w500/gLgxHLAY88v0hHmQPkAdNZraDKu.jpg",
+      "releaseInfo": "2026-07-18"
+    },
+    {
       "id": "tt28638842",
       "type": "movie",
       "name": "Borderline",
@@ -2229,7 +2301,7 @@
       "type": "movie",
       "name": "Heartstopper Forever",
       "description": "It's a new school year for the Truham-Higgs gang. As Nick and Charlie's relationship deepens, their thoughts turn to life after the last bell rings.",
-      "poster": "https://image.tmdb.org/t/p/w500/msN87xAXVdHjIcL2aijzY08rOqO.jpg",
+      "poster": "https://image.tmdb.org/t/p/w500/r4lVJVO1BeBb11cBcXBdbHc9e9k.jpg",
       "releaseInfo": "2026-07-17"
     },
     {
@@ -2591,6 +2663,14 @@
       "description": "Police pull over a woman who claims she just gave birth. But the baby — and the blood — aren't hers. Twisted lies unravel in this true-crime documentary.",
       "poster": "https://image.tmdb.org/t/p/w500/dOWWCLSwXS1MBtGEFeItbloiUEN.jpg",
       "releaseInfo": "2026-06-12"
+    },
+    {
+      "id": "tt27377257",
+      "type": "movie",
+      "name": "A Sense of Dread",
+      "description": "At a remote scientific outpost, four men uncover dark secrets about its past as a mysterious threat emerges, endangering them and possibly the world.",
+      "poster": "https://image.tmdb.org/t/p/w500/8Bi5McvxG6tuaoYwMbrc5MBkoA3.jpg",
+      "releaseInfo": "2026-06-11"
     },
     {
       "id": "tt32648803",
