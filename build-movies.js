@@ -1,26 +1,33 @@
 import fs from "fs";
-import path from "path";
 
 // ===============================
 // CONFIG
 // ===============================
-const TMDB_KEY = process.env.TMDB_API_KEY || "944017b839d3c040bdd2574083e4c1bc";
+const TMDB_KEY = process.env.TMDB_API_KEY;
+if (!TMDB_KEY) {
+  throw new Error("Missing TMDB_API_KEY environment variable.");
+}
+
+const REGION = "US";
 const DAYS_BACK = 180;
+const DAYS_AHEAD = 7;
 const MAX_PAGES = 20;
 const TMDB_CONCURRENCY = 8;
 const MIN_VOTE_COUNT = 5;
+const DIGITAL_RELEASE_TYPE = 4; // TMDB: 4 = Digital
 
 // ===============================
-// DATE HELPERS
+// DATE HELPERS (UTC YYYY-MM-DD)
 // ===============================
-function daysAgo(n) {
+function offsetDays(days) {
   const d = new Date();
-  d.setDate(d.getDate() - n);
+  d.setUTCDate(d.getUTCDate() + days);
   return d.toISOString().slice(0, 10);
 }
 
-const DATE_FROM = daysAgo(DAYS_BACK);
-const DATE_TO = daysAgo(0);
+const DATE_FROM = offsetDays(-DAYS_BACK);
+const TODAY = offsetDays(0);
+const DATE_TO = offsetDays(DAYS_AHEAD);
 
 // ===============================
 // FETCH HELPERS
@@ -35,64 +42,66 @@ async function fetchJSON(url) {
   }
 }
 
-// ===============================
-// ALLOW +2 DAY WINDOW
-// ===============================
-function isAllowed(dateStr) {
-  if (!dateStr) return false;
-
-  const date = new Date(dateStr).getTime();
-  const now = Date.now();
-
-  const TWO_DAYS = 2 * 24 * 60 * 60 * 1000;
-
-  // allow past + next 2 days
-  return date <= (now + TWO_DAYS);
+function isWithinReleaseWindow(dateStr) {
+  if (!/^\d{4}-\d{2}-\d{2}$/.test(dateStr)) return false;
+  return dateStr >= DATE_FROM && dateStr <= DATE_TO;
 }
 
 // ===============================
-// RELEASE DATE & IMDB ID HELPER
+// DIGITAL + WATCH PROVIDER CHECK
 // ===============================
-async function fetchMovieDetails(id) {
-  const [releaseJson, movieJson] = await Promise.all([
-    fetchJSON(`https://api.themoviedb.org/3/movie/${id}/release_dates?api_key=${TMDB_KEY}`),
-    fetchJSON(`https://api.themoviedb.org/3/movie/${id}?api_key=${TMDB_KEY}&language=en-US`)
-  ]);
+function extractEarliestDigitalDate(releaseDatesBlock, region = REGION) {
+  const regionEntry = releaseDatesBlock?.results?.find(
+    (r) => r.iso_3166_1 === region
+  );
+  if (!regionEntry?.release_dates?.length) return null;
 
-  const us = releaseJson?.results?.find((r) => r.iso_3166_1 === "US");
-  
-  let targetDate = null;
-  if (us?.release_dates?.length) {
-    // 1. Try Digital release (type 4) first
-    const digitalDates = us.release_dates
-      .filter((d) => d.type === 4 && d.release_date)
-      .map((d) => d.release_date.slice(0, 10))
-      .sort();
+  const digitalDates = regionEntry.release_dates
+    .filter((d) => d.type === DIGITAL_RELEASE_TYPE && d.release_date)
+    .map((d) => d.release_date.slice(0, 10))
+    .filter((d) => /^\d{4}-\d{2}-\d{2}$/.test(d))
+    .sort();
 
-    if (digitalDates.length) {
-      targetDate = digitalDates[0];
-    } else {
-      // 2. Fallback to Theatrical release (type 3) if no digital date exists yet
-      const theatricalDates = us.release_dates
-        .filter((d) => d.type === 3 && d.release_date)
-        .map((d) => d.release_date.slice(0, 10))
-        .sort();
+  return digitalDates[0] || null;
+}
 
-      if (theatricalDates.length) {
-        targetDate = theatricalDates[0];
-      }
-    }
+function hasActiveDigitalProvider(watchProvidersBlock, region = REGION) {
+  const usProviders = watchProvidersBlock?.results?.[region];
+  if (!usProviders) return false;
+
+  const channels = [
+    ...(usProviders.flatrate || []), // Subscription streaming (Netflix, Max, etc.)
+    ...(usProviders.rent || []),     // VOD rental (Apple TV, Prime, etc.)
+    ...(usProviders.buy || []),      // Digital purchase (EST)
+    ...(usProviders.free || []),     // Free streaming
+    ...(usProviders.ads || []),      // Ad-supported streaming (Tubi, Pluto, etc.)
+  ];
+
+  return channels.length > 0;
+}
+
+async function fetchVerifiedDigitalMovie(id) {
+  const movie = await fetchJSON(
+    `https://api.themoviedb.org/3/movie/${id}?api_key=${TMDB_KEY}&language=en-US&append_to_response=release_dates,watch/providers`
+  );
+  if (!movie) return null;
+
+  const digitalDate = extractEarliestDigitalDate(movie.release_dates, REGION);
+  if (!digitalDate || !isWithinReleaseWindow(digitalDate)) {
+    return null;
   }
 
-  // Fallback to TMDB main release_date if nothing else is found
-  if (!targetDate && movieJson?.release_date) {
-    targetDate = movieJson.release_date.slice(0, 10);
+  // Already released (<= today): require active US digital/VOD/streaming provider.
+  // Upcoming (today + 1 to +7 days): confirmed US digital date is sufficient
+  // since JustWatch/providers often populate on release day.
+  if (
+    digitalDate <= TODAY &&
+    !hasActiveDigitalProvider(movie["watch/providers"], REGION)
+  ) {
+    return null;
   }
 
-  return {
-    usDate: targetDate,
-    imdb_id: movieJson?.imdb_id || null,
-  };
+  return { digitalDate, movie };
 }
 
 // ===============================
@@ -102,171 +111,143 @@ async function pMap(list, fn, concurrency = TMDB_CONCURRENCY) {
   const out = new Array(list.length);
   let i = 0;
 
-  const workers = Array(concurrency)
-    .fill(0)
-    .map(async () => {
-      while (true) {
-        const idx = i++;
-        if (idx >= list.length) break;
-        try {
-          out[idx] = await fn(list[idx], idx);
-        } catch {
-          out[idx] = null;
-        }
+  const workers = Array.from({ length: concurrency }, async () => {
+    while (true) {
+      const idx = i++;
+      if (idx >= list.length) break;
+      try {
+        out[idx] = await fn(list[idx], idx);
+      } catch {
+        out[idx] = null;
       }
-    });
+    }
+  });
 
   await Promise.all(workers);
   return out;
 }
 
 // ===============================
-// FETCH MOVIES
+// FETCH DIGITAL / VOD / STREAMING MOVIES
 // ===============================
 async function fetchMovies() {
-  const all = [];
+  const discovered = [];
 
   for (let page = 1; page <= MAX_PAGES; page++) {
-    const url =
-      `https://api.themoviedb.org/3/discover/movie?` +
-      `api_key=${TMDB_KEY}` +
-      `&language=en-US` +
-      `&with_original_language=en` +
-      `&region=US` +
-      `&vote_count.gte=${MIN_VOTE_COUNT}` +
-      `&sort_by=primary_release_date.desc` +
-      `&primary_release_date.gte=${DATE_FROM}` +
-      `&primary_release_date.lte=${DATE_TO}` +
-      `&without_genres=27` +
-      `&page=${page}`;
+    const params = new URLSearchParams({
+      api_key: TMDB_KEY,
+      language: "en-US",
+      with_original_language: "en",
+      region: REGION,
+      with_release_type: String(DIGITAL_RELEASE_TYPE),
+      "release_date.gte": DATE_FROM,
+      "release_date.lte": DATE_TO,
+      "vote_count.gte": String(MIN_VOTE_COUNT),
+      without_genres: "27",
+      sort_by: "release_date.desc",
+      page: String(page),
+    });
 
-    const j = await fetchJSON(url);
+    const j = await fetchJSON(
+      `https://api.themoviedb.org/3/discover/movie?${params.toString()}`
+    );
     if (!j?.results?.length) break;
 
-    all.push(...j.results);
+    discovered.push(...j.results);
     if (page >= j.total_pages) break;
   }
 
-  const mapped = await pMap(all, async (m) => {
-    if (!m?.id) return null;
+  const uniqueIds = [...new Set(discovered.map((m) => m?.id).filter(Boolean))];
 
-    const { usDate, imdb_id } = await fetchMovieDetails(m.id);
+  const resolved = await pMap(uniqueIds, async (id) => {
+    const data = await fetchVerifiedDigitalMovie(id);
+    if (!data) return null;
 
-    // must have a valid release date
-    if (!usDate) return null;
-
-    // allow only past + next 2 days
-    if (!isAllowed(usDate)) return null;
-
-    // Use IMDb ID if available so stream addons recognize it instantly, fallback to tmdb:id
-    const itemId = imdb_id || `tmdb:${m.id}`;
+    const { digitalDate, movie } = data;
+    const itemId = movie.imdb_id || `tmdb:${movie.id}`;
+    const title = movie.title || movie.original_title || `Movie ${movie.id}`;
+    const poster = movie.poster_path
+      ? `https://image.tmdb.org/t/p/w500${movie.poster_path}`
+      : null;
 
     return {
-      id: itemId,
-      type: "movie",
-      name: m.title || m.original_title || `Movie ${m.id}`,
-      description: m.overview || "",
-      poster: m.poster_path
-        ? `https://image.tmdb.org/t/p/w500${m.poster_path}`
-        : null,
-      releaseInfo: usDate,
+      catalogEntry: {
+        id: itemId,
+        type: "movie",
+        name: title,
+        description: movie.overview || "",
+        poster,
+        releaseInfo: digitalDate,
+      },
+      meta: {
+        meta: {
+          id: itemId,
+          type: "movie",
+          name: title,
+          description: movie.overview || "",
+          poster,
+          background: movie.backdrop_path
+            ? `https://image.tmdb.org/t/p/original${movie.backdrop_path}`
+            : null,
+          released: digitalDate,
+          imdb_id: movie.imdb_id || null,
+          imdb: movie.imdb_id || null,
+        },
+      },
     };
   });
 
-  const seen = new Set();
-  const out = [];
+  const seenIds = new Set();
+  const catalog = [];
+  const metasById = new Map();
 
-  for (const item of mapped) {
-    if (!item) continue;
-    if (seen.has(item.id)) continue;
-    seen.add(item.id);
-    out.push(item);
+  for (const entry of resolved) {
+    if (!entry) continue;
+    const { catalogEntry, meta } = entry;
+    if (seenIds.has(catalogEntry.id)) continue;
+    seenIds.add(catalogEntry.id);
+    catalog.push(catalogEntry);
+    metasById.set(catalogEntry.id, meta);
   }
 
-  // newest first
-  return out.sort((a, b) => {
-    return new Date(b.releaseInfo) - new Date(a.releaseInfo);
-  });
-}
+  catalog.sort((a, b) => b.releaseInfo.localeCompare(a.releaseInfo));
 
-// ===============================
-// META BUILDER
-// ===============================
-async function buildMeta(id) {
-  const tmdbId = id.startsWith("tmdb:") ? id.split(":")[1] : null;
-
-  let movie = null;
-  if (tmdbId) {
-    movie = await fetchJSON(
-      `https://api.themoviedb.org/3/movie/${tmdbId}?api_key=${TMDB_KEY}&language=en-US`
-    );
-  } else {
-    // If id is an IMDb ID (tt...), find TMDB ID first
-    const findJson = await fetchJSON(
-      `https://api.themoviedb.org/3/find/${id}?api_key=${TMDB_KEY}&external_source=imdb_id`
-    );
-    const tmdbMovieResult = findJson?.movie_results?.[0];
-    if (tmdbMovieResult) {
-      movie = await fetchJSON(
-        `https://api.themoviedb.org/3/movie/${tmdbMovieResult.id}?api_key=${TMDB_KEY}&language=en-US`
-      );
-    }
-  }
-
-  if (!movie) return null;
-
-  const primaryId = movie.imdb_id || `tmdb:${movie.id}`;
-
-  return {
-    meta: {
-      id: primaryId,
-      type: "movie",
-      name: movie.title,
-      description: movie.overview || "",
-      poster: movie.poster_path
-        ? `https://image.tmdb.org/t/p/w500${movie.poster_path}`
-        : null,
-      background: movie.backdrop_path
-        ? `https://image.tmdb.org/t/p/original${movie.backdrop_path}`
-        : null,
-      released: movie.release_date
-        ? movie.release_date.slice(0, 10)
-        : null,
-      imdb_id: movie.imdb_id || null,
-      imdb: movie.imdb_id || null,
-    },
-  };
+  return { catalog, metasById };
 }
 
 // ===============================
 // BUILD
 // ===============================
 async function build() {
-  console.log("Fetching movies…");
+  console.log(
+    `Fetching ${REGION} digital/VOD/streaming releases (${DATE_FROM} to ${DATE_TO}, +${DAYS_AHEAD}d lookahead)…`
+  );
 
-  const movies = await fetchMovies();
+  const { catalog, metasById } = await fetchMovies();
 
   fs.mkdirSync("./catalog/movie", { recursive: true });
   fs.mkdirSync("./meta/movie", { recursive: true });
 
   fs.writeFileSync(
     "./catalog/movie/new_releases.json",
-    JSON.stringify({ metas: movies }, null, 2)
+    JSON.stringify({ metas: catalog }, null, 2)
   );
 
-  for (const m of movies) {
-    const meta = await buildMeta(m.id);
-    if (!meta) continue;
+  await pMap(catalog, async (item) => {
+    const meta = metasById.get(item.id);
+    if (!meta) return;
 
-    const safeFilename = m.id.includes(":") ? m.id.replace(":", "_") : m.id;
+    const safeFilename = item.id.includes(":")
+      ? item.id.replace(":", "_")
+      : item.id;
 
     fs.writeFileSync(
       `./meta/movie/${safeFilename}.json`,
       JSON.stringify(meta, null, 2)
     );
-  }
+  });
 
-  console.log("Done.");
+  console.log(`Done. Wrote ${catalog.length} digital releases.`);
 }
 
 build();
