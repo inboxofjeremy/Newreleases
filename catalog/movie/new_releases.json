@@ -48,6 +48,20 @@
       "background": "https://image.tmdb.org/t/p/original/sl5NJ1vtyhP9Vr88bB4blULsJYp.jpg"
     },
     {
+      "id": "tt44766123",
+      "imdb_id": "tt44766123",
+      "tmdb_id": 1755291,
+      "type": "movie",
+      "name": "NAZA",
+      "genres": [
+        "Documentary"
+      ],
+      "releaseInfo": "2026-12-07",
+      "description": "Filmed at night from Tel Aviv rooftops, this investigative documentary examines the civilian casualties of Israel's military operations in Gaza and the systems behind targeted killings of Palestinians.",
+      "poster": "https://image.tmdb.org/t/p/w500/cbxiZ1l21KUATu2KKQQ8J8fJhpe.jpg",
+      "background": "https://image.tmdb.org/t/p/original/5Dh4KSTZ0kz5cSyxrJT3YgOrEAf.jpg"
+    },
+    {
       "id": "tt40657922",
       "imdb_id": "tt40657922",
       "tmdb_id": 1796104,
@@ -200,6 +214,21 @@
       "background": "https://image.tmdb.org/t/p/original/sqsOmG3dTCFvzY14vDPiHkxyu4d.jpg"
     },
     {
+      "id": "tt43677787",
+      "imdb_id": "tt43677787",
+      "tmdb_id": 1827764,
+      "type": "movie",
+      "name": "Family Guy The Peter Clause",
+      "genres": [
+        "Comedy",
+        "Animation"
+      ],
+      "releaseInfo": "2026-11-30",
+      "description": "Peter and his friends compete to become Quahog's official town Santa. When Peter loses the competition, he decides to create a memorable spectacle instead of accepting it maturely.",
+      "poster": "https://image.tmdb.org/t/p/w500/rlpYUS3wS75R05z3Mf1J6h3RJR1.jpg",
+      "background": "https://image.tmdb.org/t/p/original/m3x3TS4Oe2Q6lw9Fgyg4fY7ueex.jpg"
+    },
+    {
       "id": "tt39126701",
       "imdb_id": "tt39126701",
       "tmdb_id": 1594516,
@@ -234,6 +263,21 @@
       "background": "https://image.tmdb.org/t/p/original/sqkwlQgZnrCI99I4wFFphhI0CY4.jpg"
     },
     {
+      "id": "tt43675661",
+      "imdb_id": "tt43675661",
+      "tmdb_id": 1741419,
+      "type": "movie",
+      "name": "WWE Survivor Series: WarGames 2026",
+      "genres": [
+        "Action",
+        "Drama"
+      ],
+      "releaseInfo": "2026-11-28",
+      "description": "The 2026 Survivor Series: WarGames was a professional wrestling premium live event produced by WWE. It was the 40th annual Survivor Series event, and the fifth annual branded as \"WarGames\", and took place during Thanksgiving weekend on Saturday, November 28, 2026, at Daikin Park in Houston, Texas. It was the second Survivor Series to be held in Houston, after 2017. The event also celebrated the 30th anniversary of Dwayne \"The Rock\" Johnson's debut at the 1996 Survivor Series.",
+      "poster": "https://image.tmdb.org/t/p/w500/bd0RIvxejjzn3aaromB6MXNDmVP.jpg",
+      "background": "https://image.tmdb.org/t/p/original/gr4teF7IqC2HWuoEzo8OtdDIaW5.jpg"
+    },
+    {
       "id": "tt39367834",
       "imdb_id": "tt39367834",
       "tmdb_id": 1824693,
@@ -246,6 +290,22 @@
       "description": "Comedian Bobby Lee is releasing his first-ever hour-long stand-up comedy special, Bobby Lee: Finally, after more than 30 years in comedy.",
       "poster": "https://image.tmdb.org/t/p/w500/ahQKkfWgg4mJv9hIZIdC4cXObSA.jpg",
       "background": "https://image.tmdb.org/t/p/original/z9xWewzdJmH2ewuFcBkLywzAGyL.jpg"
+    },
+    {
+      "id": "tt44937438",
+      "imdb_id": "tt44937438",
+      "tmdb_id": 1760194,
+      "type": "movie",
+      "name": "Optimus Prime Awakening",
+      "genres": [
+        "Animation",
+        "Action",
+        "Science Fiction"
+      ],
+      "releaseInfo": "2026-11-27",
+      "description": "After his death, Optimus Prime faces a spiritual trial in the afterlife.",
+      "poster": "https://image.tmdb.org/t/p/w500/2hPh4j6ISRtaRwg57HmMrnzTW7O.jpg",
+      "background": "https://image.tmdb.org/t/p/original/xpHOtAIpLw5p2tIqyXjkiPFVrLv.jpg"
     },
     {
       "id": "tt44866108",
@@ -805,6 +865,20 @@
       "description": "Scrappy, defiant, and done being treated like a burden, Judy Heumann turns her outrage into a revolution. In 1977, she and more than 100 disability rights protestors send a very loud message: The system is broken—not us.",
       "poster": "https://image.tmdb.org/t/p/w500/ouGH1PS0xjDyfTQOhppn7QzJqQZ.jpg",
       "background": "https://image.tmdb.org/t/p/original/25aB8RXP4mfQLFRSuEEhk0d0sTC.jpg"
+    },
+    {
+      "id": "tt46082332",
+      "imdb_id": "tt46082332",
+      "tmdb_id": 1772726,
+      "type": "movie",
+      "name": "Confession",
+      "genres": [
+        "Drama"
+      ],
+      "releaseInfo": "2026-11-11",
+      "description": "In 1938, in Stalin's Moscow, a disillusioned professor, Alexei, faces brutal interrogation by his former student, Vladimir, in Lubyanka Prison. Refusing to confess, he confronts his past sins and finds redemption through faith, sacrificing himself to save others in a haunting tale of morality and resistance.",
+      "poster": "https://image.tmdb.org/t/p/w500/kPId5qdaCPVOSeZYHaYXFYQmEFy.jpg",
+      "background": "https://image.tmdb.org/t/p/original/kLs8iYrujY0IhTSag1wkiiAFpKl.jpg"
     },
     {
       "id": "tt41593493",
@@ -2076,6 +2150,20 @@
       "background": "https://image.tmdb.org/t/p/original/fLbIKWdltZ4AkK0tittjbUzPXdR.jpg"
     },
     {
+      "id": "tt43651150",
+      "imdb_id": "tt43651150",
+      "tmdb_id": 1728084,
+      "type": "movie",
+      "name": "AEW All Out 2026",
+      "genres": [
+        "Action"
+      ],
+      "releaseInfo": "2026-09-26",
+      "description": "The 2026 All Out was a professional wrestling pay-per-view (PPV) event produced by All Elite Wrestling (AEW) that took place on September 26, 2026, at the NOW Arena in Hoffman Estates, Illinois, USA. The show was headlined by an AEW World Title match between current Champion Will Ospreay and challenger Jon Moxley.",
+      "poster": "https://image.tmdb.org/t/p/w500/mkwyrn8Iil8zXiIUZKsLTZBwIYo.jpg",
+      "background": "https://image.tmdb.org/t/p/original/1adCxnMGqjCuYwFx2llQbG54GOp.jpg"
+    },
+    {
       "id": "tt43596978",
       "imdb_id": "tt43596978",
       "tmdb_id": 1715598,
@@ -2302,6 +2390,21 @@
       "description": "When Gordon needs help, Thomas takes on extra work alone to prove himself. But a busy day on Sodor shows that even useful engines need their friends.",
       "poster": "https://image.tmdb.org/t/p/w500/kuQldt0mSpQswKvQgdqB6CZ3WHH.jpg",
       "background": "https://image.tmdb.org/t/p/original/kTH0lBNzU8Jnhusr019VIUwL3KL.jpg"
+    },
+    {
+      "id": "tt40231163",
+      "imdb_id": "tt40231163",
+      "tmdb_id": 1643135,
+      "type": "movie",
+      "name": "Run Hide Fight: Infidels",
+      "genres": [
+        "Action",
+        "Thriller"
+      ],
+      "releaseInfo": "2026-09-16",
+      "description": "When radical Islamist terrorists hijack a liberal college's pro-Palestine encampment, a ragtag band of red-blooded students, a security guard, and a Delta Force vet must arm up to save their clueless peers.",
+      "poster": "https://image.tmdb.org/t/p/w500/gkVq1Pd46NF7AP5XQZfRHjQfCXX.jpg",
+      "background": "https://image.tmdb.org/t/p/original/xSrMnN6IBmNgQqAbECRPZO8Ielv.jpg"
     },
     {
       "id": "tt39052963",
@@ -2592,6 +2695,21 @@
       "description": "Set in a near future society ruled by sentient A.I., a private eye investigates a murder case only to discover a rebel group capable of undermining the digital overlord. As the detective's identity slowly unravels, his world enters a state of hypnotic meltdown.",
       "poster": "https://image.tmdb.org/t/p/w500/42egzT6e4CIEdrEo4Xc31DKyGjA.jpg",
       "background": "https://image.tmdb.org/t/p/original/mATo9RWAc7IWGVbetpmmKJqWDiJ.jpg"
+    },
+    {
+      "id": "tt43600387",
+      "imdb_id": "tt43600387",
+      "tmdb_id": 1748550,
+      "type": "movie",
+      "name": "WWE Sunday Night's Main Event",
+      "genres": [
+        "Action",
+        "Drama"
+      ],
+      "releaseInfo": "2026-09-06",
+      "description": "The first ever WWE Sunday Night's Main Event takes place on Sunday, September 6, 2026, live from the State Farm Arena in Atlanta, Georgia during Labor Day weekend. The special television event streams live in the U.S. on Peacock starting at 8 p.m. ET.",
+      "poster": "https://image.tmdb.org/t/p/w500/vwYCaSIi4D5TGa0bdRhnTBK4sqZ.jpg",
+      "background": "https://image.tmdb.org/t/p/original/6cb2WyORlZArPGMrObSMUdytC9j.jpg"
     },
     {
       "id": "tt44942157",
@@ -2932,6 +3050,18 @@
       "description": "President Ronald Reagan races against time to salvage a deal with Soviet leader Mikhail Gorbachev that could dismantle nuclear arsenals—or ignite disaster. With pressure mounting on all sides, every word spoken brings the world closer to peace... or destruction.",
       "poster": "https://image.tmdb.org/t/p/w500/vCIQeQ2ynVqEjIvtbOXGnKtcgAX.jpg",
       "background": "https://image.tmdb.org/t/p/original/E812GNXYQqjJwN0cVPY3icHpaj.jpg"
+    },
+    {
+      "id": "tt38066519",
+      "imdb_id": "tt38066519",
+      "tmdb_id": 1519320,
+      "type": "movie",
+      "name": "AEW All In 2026: London",
+      "genres": [],
+      "releaseInfo": "2026-08-30",
+      "description": "All In 2026, also promoted as All In London, was a professional wrestling pay-per-view produced by All Elite Wrestling (AEW) that took place on August 30, 2026, at Wembley Stadium in London, England. The event featured AEW Men's and Women's World Championship matches earned by the winners of the 2026 Owen Hart Foundation Tournament.",
+      "poster": "https://image.tmdb.org/t/p/w500/y0GWktbAm0KZolM1Yv3H1crDWIw.jpg",
+      "background": "https://image.tmdb.org/t/p/original/39avbouEle1TkOAJMn3oqmV8qyR.jpg"
     },
     {
       "id": "tt11561116",
@@ -3449,6 +3579,97 @@
       "background": "https://image.tmdb.org/t/p/original/mj3RFamNUleZB94zMWgGnJkQCAH.jpg"
     },
     {
+      "id": "tt21442952",
+      "imdb_id": "tt21442952",
+      "tmdb_id": 1241405,
+      "type": "movie",
+      "name": "Unspoken",
+      "genres": [
+        "Drama"
+      ],
+      "releaseInfo": "2026-08-04",
+      "description": "Noam Stein is a closeted teenager in a religious community who discovers he might not be alone. When he finds a love letter written to his grandfather by another man before the Holocaust, he sets out to find this mysterious person and uncover both his grandfather's identity as well as his own.",
+      "poster": "https://image.tmdb.org/t/p/w500/u3T9sNwoValm42Jw1kQB1IkHQlP.jpg",
+      "background": "https://image.tmdb.org/t/p/original/xHm23ogmjuTZloe8lHVffeO0bVC.jpg"
+    },
+    {
+      "id": "tt1562926",
+      "imdb_id": "tt1562926",
+      "tmdb_id": 153599,
+      "type": "movie",
+      "name": "Wisdom Teeth",
+      "genres": [
+        "Comedy",
+        "Animation"
+      ],
+      "releaseInfo": "2026-08-04",
+      "description": "Nigel does his best to help with his friend's simple request.",
+      "poster": "https://image.tmdb.org/t/p/w500/t19Ntxg7As7XqFW6MZ97QLKr9lo.jpg",
+      "background": "https://image.tmdb.org/t/p/original/aBtiF5yuKTQWY5EwPKREhnmCAOi.jpg"
+    },
+    {
+      "id": "tt0440972",
+      "imdb_id": "tt0440972",
+      "tmdb_id": 32539,
+      "type": "movie",
+      "name": "The Meaning of Life",
+      "genres": [
+        "Animation",
+        "Science Fiction"
+      ],
+      "releaseInfo": "2026-08-04",
+      "description": "A sprawling look at the evolution of humankind, over the course of a billion years.",
+      "poster": "https://image.tmdb.org/t/p/w500/sSh08d2Kfl6WrHqWDDcpa9EdOk3.jpg",
+      "background": "https://image.tmdb.org/t/p/original/jazNj2nho1IfOVctpfqfjF3ghXd.jpg"
+    },
+    {
+      "id": "tt0234588",
+      "imdb_id": "tt0234588",
+      "tmdb_id": 32536,
+      "type": "movie",
+      "name": "Rejected",
+      "genres": [
+        "Animation",
+        "Comedy"
+      ],
+      "releaseInfo": "2026-08-04",
+      "description": "In the spring of 1999, the Family Learning Channel commissioned animator Don Hertzfeldt to produce promotional segments for their network. The cartoons were completed in five weeks. The Family Learning Channel rejected all of them upon review, and they were never aired...",
+      "poster": "https://image.tmdb.org/t/p/w500/vbci2t9eg4l7fmPzyBaa0OFiyYP.jpg",
+      "background": "https://image.tmdb.org/t/p/original/lCuYmk0j1TIJxAOSqUOK7tHCy5o.jpg"
+    },
+    {
+      "id": "tt0123970",
+      "imdb_id": "tt0123970",
+      "tmdb_id": 32535,
+      "type": "movie",
+      "name": "Lily and Jim",
+      "genres": [
+        "Animation",
+        "Comedy",
+        "Romance"
+      ],
+      "releaseInfo": "2026-08-04",
+      "description": "A blind date ends in disaster.",
+      "poster": "https://image.tmdb.org/t/p/w500/cppPUQD7xhZhOSxxAfOkpfg3FBz.jpg",
+      "background": "https://image.tmdb.org/t/p/original/2BnfqJIsWt4KLQEVdi0F2MfsEgR.jpg"
+    },
+    {
+      "id": "tt0163982",
+      "imdb_id": "tt0163982",
+      "tmdb_id": 32531,
+      "type": "movie",
+      "name": "Billy's Balloon",
+      "genres": [
+        "Animation",
+        "Comedy",
+        "Thriller"
+      ],
+      "releaseInfo": "2026-08-04",
+      "description": "A boy and his balloon.",
+      "poster": "https://image.tmdb.org/t/p/w500/gXzYkuy5UTiRij8RSP2aQn0A0BI.jpg",
+      "background": "https://image.tmdb.org/t/p/original/7gpiLBsfHK4OyIW3bIyHOtxHms1.jpg"
+    },
+    {
       "id": "tt43729889",
       "imdb_id": "tt43729889",
       "tmdb_id": 1740877,
@@ -3462,6 +3683,36 @@
       "description": "As a big storm approaches, Elmo and friends work together to get ready. After it passes, Sesame Street looks different — and everyone pitches in to help.",
       "poster": "https://image.tmdb.org/t/p/w500/okvOQKSkMKmGt9LRV4eJ7ejikQv.jpg",
       "background": "https://image.tmdb.org/t/p/original/ewuZpFd7zoB8xCtwlRGUU3E599s.jpg"
+    },
+    {
+      "id": "tt43732886",
+      "imdb_id": "tt43732886",
+      "tmdb_id": 1741545,
+      "type": "movie",
+      "name": "WWE SummerSlam 2026: Sunday",
+      "genres": [
+        "Action",
+        "Drama"
+      ],
+      "releaseInfo": "2026-08-02",
+      "description": "The 2026 SummerSlam, also promoted as SummerSlam: Minnesota, is a professional wrestling pay-per-view (PPV) and livestreaming event produced by WWE. It is the 39th annual SummerSlam and took place as a two-night event on August 1st and 2nd at U.S. Bank Stadium in Minneapolis, Minnesota.",
+      "poster": "https://image.tmdb.org/t/p/w500/vBBZSRVB6X1dcVJq74E5WPege3N.jpg",
+      "background": "https://image.tmdb.org/t/p/original/yvNrzX1j3mhkIs3BTu2IJqOlBkm.jpg"
+    },
+    {
+      "id": "tt43732885",
+      "imdb_id": "tt43732885",
+      "tmdb_id": 1741109,
+      "type": "movie",
+      "name": "WWE SummerSlam 2026: Saturday",
+      "genres": [
+        "Action",
+        "Drama"
+      ],
+      "releaseInfo": "2026-08-01",
+      "description": "The 2026 SummerSlam, also promoted as SummerSlam: Minnesota, is a professional wrestling pay-per-view (PPV) and livestreaming event produced by WWE. It is the 39th annual SummerSlam and took place as a two-night event on August 1st and 2nd at U.S. Bank Stadium in Minneapolis, Minnesota.",
+      "poster": "https://image.tmdb.org/t/p/w500/mASBuCwVd01yqacg4dFBAwsWMAh.jpg",
+      "background": "https://image.tmdb.org/t/p/original/vwPm8u0rSNaBJwuw7nU5J7VAJed.jpg"
     },
     {
       "id": "tt39163015",
@@ -3940,6 +4191,21 @@
       "background": "https://image.tmdb.org/t/p/original/ouEdGbvYnhAnHJYLYDkISs3X9yJ.jpg"
     },
     {
+      "id": "tt25274490",
+      "imdb_id": "tt25274490",
+      "tmdb_id": 1097699,
+      "type": "movie",
+      "name": "The Room: A Tribute",
+      "genres": [
+        "Drama",
+        "Romance"
+      ],
+      "releaseInfo": "2026-07-08",
+      "description": "Johnny is a successful banker with great respect for and dedication to the people in his life, especially his future wife Lisa. The happy-go-lucky guy sees his world being torn apart when his friends begin to betray him one-by-one.",
+      "poster": "https://image.tmdb.org/t/p/w500/epsWTP2zoY9KpJ7vgSgWiQQcn6N.jpg",
+      "background": "https://image.tmdb.org/t/p/original/fERkF0zpAg2ZSYdLXpTWFLyQBs2.jpg"
+    },
+    {
       "id": "tt42669039",
       "imdb_id": "tt42669039",
       "tmdb_id": 1727577,
@@ -4165,6 +4431,20 @@
       "background": "https://image.tmdb.org/t/p/original/9Bv4Oki9u3aKZxDCNDcU4N2mttb.jpg"
     },
     {
+      "id": "tt0023132",
+      "imdb_id": "tt0023132",
+      "tmdb_id": 162064,
+      "type": "movie",
+      "name": "Letty Lynton",
+      "genres": [
+        "Drama"
+      ],
+      "releaseInfo": "2026-06-30",
+      "description": "Socialite Letty Lynton is returning to New York, abandoning one-time lover Emile Renaul in South America, when she strikes up a shipboard romance with Jerry Darrow. Renault is waiting for her in New York and will not leave her alone, so she poisons him. When detectives take her to the D.A.'s office, Jerry cooks up an alibi.",
+      "poster": "https://image.tmdb.org/t/p/w500/1Sx9mRtdzW3M61134h72NjWHiJ4.jpg",
+      "background": "https://image.tmdb.org/t/p/original/8GtQyEYJmZp3bu1I2nPObDfmrCN.jpg"
+    },
+    {
       "id": "tt39045499",
       "imdb_id": "tt39045499",
       "tmdb_id": 1585580,
@@ -4178,6 +4458,33 @@
       "description": "Melbourne is the last bastion of \"The Progressives,\" a society shielded from the outside world by a glowing rainbow \"virtue signal.\" When the shield begins to fail, an Aboriginal elder named Murray reveals the truth: the culture war was lost long ago, and only the legendary Victimhood can save them. Tasked with retrieving it is Pete, a downtrodden white man treated as the lowest rung of society. Joined by Murray, the vain Princess Stacey, and Social Justice Warrior Lance, Pete ventures into the \"real\" Australia for the first time, discovering it's nothing like he was told — while Prime Minister Pauline Hanson races to reach the weapon first.",
       "poster": "https://image.tmdb.org/t/p/w500/iHqvrXObO2RD27qdY2FrdZdlIGs.jpg",
       "background": "https://image.tmdb.org/t/p/original/atF22WebvvvMaED3Imuj5QsPaFy.jpg"
+    },
+    {
+      "id": "tt41859611",
+      "imdb_id": "tt41859611",
+      "tmdb_id": 1673179,
+      "type": "movie",
+      "name": "AEW x NJPW x CMLL x Stardom Present Forbidden Door 2026",
+      "genres": [],
+      "releaseInfo": "2026-06-28",
+      "description": "The 2026 Forbidden Door was a professional wrestling pay-per-view (PPV) event and supershow co-produced by the American promotion All Elite Wrestling (AEW), Mexican promotion Consejo Mundial de Lucha Libre (CMLL) and the Japanese promotions New Japan Pro-Wrestling (NJPW) and World Wonder Ring Stardom (Stardom). It was the fifth annual Forbidden Door event and took place on June 28, 2026 at SAP Center at San Jose in San Jose, California, USA.",
+      "poster": "https://image.tmdb.org/t/p/w500/wpLMH4rzHzeal7aWxyn9DM2k6mj.jpg",
+      "background": "https://image.tmdb.org/t/p/original/ex19p6cqhOkTJOU9Rk5LNCGuvnK.jpg"
+    },
+    {
+      "id": "tt42089279",
+      "imdb_id": "tt42089279",
+      "tmdb_id": 1720282,
+      "type": "movie",
+      "name": "WWE Night of Champions 2026",
+      "genres": [
+        "Action",
+        "Drama"
+      ],
+      "releaseInfo": "2026-06-27",
+      "description": "The 2026 Night of Champions, also promoted as Night of Champions: Riyadh, was a professional wrestling premium live event produced by World Wrestling Entertainment (WWE) that took place on June 27, 2026, at Kingdom Arena in Riyadh, Saudi Arabia. The event featured the finals of the 2026 King and Queen of the Ring tournaments, along with championship matches for the WWE United States Championship and WWE Women's United States Championship. It was headlined by an Undisputed WWE Championship Triple Threat match between champion Cody Rhodes, Sami Zayn, and Gunther.",
+      "poster": "https://image.tmdb.org/t/p/w500/jPWp1JcSLLcnhjOTFU3iUeURxph.jpg",
+      "background": "https://image.tmdb.org/t/p/original/4UYsMJPIVCbVaA0FE0AEQzKRsy3.jpg"
     },
     {
       "id": "tt38283916",
