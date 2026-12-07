@@ -83,7 +83,7 @@ function removeMetaDirIfPresent() {
 }
 
 // ===============================
-// DIGITAL + WATCH PROVIDER CHECK
+// DIGITAL RELEASE CHECK
 // ===============================
 function extractEarliestDigitalDate(releaseDatesBlock, region = REGION) {
   const regionEntry = releaseDatesBlock?.results?.find(
@@ -100,36 +100,13 @@ function extractEarliestDigitalDate(releaseDatesBlock, region = REGION) {
   return digitalDates[0] || null;
 }
 
-function getActiveDigitalProviders(watchProvidersBlock, region = REGION) {
-  const usProviders = watchProvidersBlock?.results?.[region];
-  if (!usProviders) return [];
-
-  const buckets = [
-    ["flatrate", usProviders.flatrate || []],
-    ["rent", usProviders.rent || []],
-    ["buy", usProviders.buy || []],
-    ["free", usProviders.free || []],
-    ["ads", usProviders.ads || []],
-  ];
-
-  const found = [];
-  for (const [channel, list] of buckets) {
-    for (const p of list) {
-      if (p?.provider_name) {
-        found.push(`${p.provider_name} (${channel})`);
-      }
-    }
-  }
-  return found;
-}
-
 async function evaluateMovie(candidate) {
   const tmdbId = candidate.id;
   const fallbackTitle =
     candidate.title || candidate.original_title || `Movie ${tmdbId}`;
 
   const movie = await fetchJSON(
-    `https://api.themoviedb.org/3/movie/${tmdbId}?api_key=${TMDB_KEY}&language=en-US&append_to_response=release_dates,watch/providers`
+    `https://api.themoviedb.org/3/movie/${tmdbId}?api_key=${TMDB_KEY}&language=en-US&append_to_response=release_dates`
   );
 
   if (!movie) {
@@ -138,7 +115,6 @@ async function evaluateMovie(candidate) {
       tmdbId,
       title: fallbackTitle,
       digitalDate: "-",
-      providersCount: 0,
       reason: "Excluded: TMDB detail fetch failed",
     };
   }
@@ -154,7 +130,6 @@ async function evaluateMovie(candidate) {
       id: itemId,
       title,
       digitalDate: "-",
-      providersCount: 0,
       reason: `Excluded: No ${REGION} digital release date (type ${DIGITAL_RELEASE_TYPE})`,
     };
   }
@@ -170,29 +145,14 @@ async function evaluateMovie(candidate) {
       id: itemId,
       title,
       digitalDate,
-      providersCount: 0,
       reason: `Excluded: ${boundaryReason}`,
     };
   }
 
-  const providers = getActiveDigitalProviders(movie["watch/providers"], REGION);
   const isUpcoming = digitalDate > TODAY;
-
-  if (!isUpcoming && providers.length === 0) {
-    return {
-      kept: false,
-      tmdbId,
-      id: itemId,
-      title,
-      digitalDate,
-      providersCount: 0,
-      reason: `Excluded: Released (${digitalDate}), no active ${REGION} digital/VOD/streaming providers`,
-    };
-  }
-
   const detail = isUpcoming
     ? `Upcoming ${REGION} digital release (+${DAYS_AHEAD}d window)`
-    : `Verified ${REGION} digital/VOD/streaming (${providers.slice(0, 3).join(", ")}${providers.length > 3 ? ` +${providers.length - 3}` : ""})`;
+    : `Confirmed ${REGION} digital release`;
 
   return {
     kept: true,
@@ -200,15 +160,13 @@ async function evaluateMovie(candidate) {
     id: itemId,
     title,
     digitalDate,
-    providers,
-    providersCount: providers.length,
     detail,
     movie,
   };
 }
 
 // ===============================
-// FETCH DIGITAL / VOD / STREAMING MOVIES
+// FETCH DIGITAL MOVIES
 // ===============================
 async function fetchMovies() {
   const startedAt = Date.now();
@@ -252,7 +210,6 @@ async function fetchMovies() {
         status: "DROPPED",
         digitalDate: isValidYmd(m.release_date) ? m.release_date : "-",
         poster: m.poster_path ? "yes" : "no",
-        providers: 0,
         detail: `Excluded: Duplicate TMDB discovery ID (${m.id})`,
       });
       continue;
@@ -262,7 +219,7 @@ async function fetchMovies() {
   }
 
   console.log(
-    `Discovered ${uniqueCandidates.length} unique candidate movies in ${((Date.now() - startedAt) / 1000).toFixed(1)}s. Evaluating digital & provider status...`
+    `Discovered ${uniqueCandidates.length} unique candidate movies in ${((Date.now() - startedAt) / 1000).toFixed(1)}s. Evaluating US digital release dates...`
   );
 
   let completed = 0;
@@ -308,7 +265,6 @@ async function fetchMovies() {
         status: "DROPPED",
         digitalDate: res.digitalDate || "-",
         poster: poster ? "yes" : "no",
-        providers: res.providersCount ?? 0,
         detail: res.reason,
       });
       continue;
@@ -320,7 +276,6 @@ async function fetchMovies() {
         status: "DROPPED",
         digitalDate: res.digitalDate || "-",
         poster: poster ? "yes" : "no",
-        providers: res.providersCount ?? 0,
         detail: `Excluded: Duplicate catalog ID (${res.id})`,
       });
       continue;
@@ -351,7 +306,6 @@ async function fetchMovies() {
       status: "KEPT",
       digitalDate,
       poster: poster ? "yes" : "no",
-      providers: res.providersCount,
       detail: res.detail,
     });
   }
