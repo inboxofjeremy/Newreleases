@@ -19,7 +19,7 @@ const META_DIR = path.join(__dirname, "meta", "movie");
 const REGION = "US";
 const DAYS_BACK = 180;
 const DAYS_AHEAD = 7;
-const MAX_PAGES = 20;
+const MAX_PAGES = 100; // TMDB discover max is 500; 100 covers up to 2,000 candidates
 const TMDB_CONCURRENCY = 8;
 const MIN_VOTE_COUNT = 5;
 const DIGITAL_RELEASE_TYPE = 4; // TMDB: 4 = Digital
@@ -176,6 +176,8 @@ async function fetchMovies() {
     `Discovering ${REGION} digital movies from TMDB (${DATE_FROM} to ${TODAY}, +${DAYS_AHEAD}d lookahead -> ${DATE_TO})...`
   );
 
+  let totalPagesAvailable = 1;
+
   for (let page = 1; page <= MAX_PAGES; page++) {
     const params = new URLSearchParams({
       api_key: TMDB_KEY,
@@ -196,8 +198,20 @@ async function fetchMovies() {
     );
     if (!j?.results?.length) break;
 
+    if (page === 1) {
+      totalPagesAvailable = j.total_pages || 1;
+      console.log(
+        `TMDB discover matched ${j.total_results} raw results across ${totalPagesAvailable} pages (fetching up to ${Math.min(totalPagesAvailable, MAX_PAGES)} pages)...`
+      );
+      if (totalPagesAvailable > MAX_PAGES) {
+        console.warn(
+          `WARNING: Results truncated at MAX_PAGES=${MAX_PAGES} (${totalPagesAvailable - MAX_PAGES} pages skipped).`
+        );
+      }
+    }
+
     discovered.push(...j.results);
-    if (page >= j.total_pages) break;
+    if (page >= totalPagesAvailable) break;
   }
 
   const uniqueCandidates = [];
