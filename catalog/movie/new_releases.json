@@ -73,6 +73,14 @@
       "releaseInfo": "2026-12-04"
     },
     {
+      "id": "tt9219630",
+      "type": "movie",
+      "name": "November 1963",
+      "description": "Prior to the election of John F. Kennedy in 1960, his father Joe Kennedy asked for a favor from mob boss Sam Giancana and the Chicago Outfit to ensure a win for the younger Kennedy. However, during the presidency, the national organized crime syndicate came under heavy fire from Attorney General Bobby Kennedy. The mob answered this perceived betrayal with the ultimate revenge: the assassination of the 35th President of the United States on November 22, 1963. The events are depicted through the perspective of Sam Giancana's brother, Pepe, who was present during the critical planning stages, detailing the intricate circumstances and the mob's direct involvement in setting up the assassination.",
+      "poster": "https://image.tmdb.org/t/p/w500/aJdGySccVwjH0F4QMbNziOnIukZ.jpg",
+      "releaseInfo": "2026-12-04"
+    },
+    {
       "id": "tt32321285",
       "type": "movie",
       "name": "Josephine",
@@ -622,14 +630,6 @@
       "name": "Jimmy",
       "description": "A look into the life of American actor James Stewart, whose inspiring tale of valor, purpose and faith will win over everyone.",
       "poster": "https://image.tmdb.org/t/p/w500/xcMiTqj4kvSnUHhSLZ1WUvI9rzH.jpg",
-      "releaseInfo": "2026-11-06"
-    },
-    {
-      "id": "tt39219651",
-      "type": "movie",
-      "name": "The 12 Dates of Christmas",
-      "description": "Christina Walker, a successful shop owner who has devoted her energy to her career at the expense of her dating life, goes on 12 dates in the 12 weeks leading up to Christmas hoping to find Mr. Right.",
-      "poster": "https://image.tmdb.org/t/p/w500/w82vKEoYNZ9SxYxvccxO85CnZKE.jpg",
       "releaseInfo": "2026-11-06"
     },
     {
@@ -1835,7 +1835,7 @@
     {
       "id": "tt34268352",
       "type": "movie",
-      "name": "Duch i broń",
+      "name": "The Ghost and the Gun",
       "description": "In 1948 Malaya, WWII vets Iz and Abe face vengeful ex-ally Chin Liu, who betrayed them during the war and now leads terrorists to their village. Haunted by past trauma, Iz must confront both his demons and Chin Liu's deadly advance.",
       "poster": "https://image.tmdb.org/t/p/w500/z8ibQURkeHIO0KZN8GeKvxN7d0v.jpg",
       "releaseInfo": "2026-08-28"
