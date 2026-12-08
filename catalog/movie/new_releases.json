@@ -1,6 +1,22 @@
 {
   "metas": [
     {
+      "id": "tt34385689",
+      "imdb_id": "tt34385689",
+      "tmdb_id": 1381273,
+      "type": "movie",
+      "name": "Paper Tiger",
+      "genres": [
+        "Crime",
+        "Drama",
+        "Thriller"
+      ],
+      "releaseInfo": "2026-12-15",
+      "description": "Two brothers become entangled in a scheme that turns out to be too good to be true. As they try to navigate their way through the dangerous world of the Russian mafia, family bonds begin to fray with life-altering consequences.",
+      "poster": "https://image.tmdb.org/t/p/w500/p6oLmq5KmuWY6uRXBQBL2q30jia.jpg",
+      "background": "https://image.tmdb.org/t/p/original/w1Sudg2NKOO8hSiSa2IehObEHGt.jpg"
+    },
+    {
       "id": "tt11995650",
       "imdb_id": "tt11995650",
       "tmdb_id": 1286656,
@@ -30,6 +46,22 @@
       "description": "As America’s fight for independence begins, a young drummer boy, an enslaved woman, and a divided family search for freedom. Through battle and loss, music carries hope in a deeply human story of faith and forgiveness.",
       "poster": "https://image.tmdb.org/t/p/w500/bhjdgMm2fFrysSzVqv5RwRwIbVf.jpg",
       "background": "https://image.tmdb.org/t/p/original/5KF459N6jOfRV7kV9XV7ZQdCLKK.jpg"
+    },
+    {
+      "id": "tt35866986",
+      "imdb_id": "tt35866986",
+      "tmdb_id": 1437511,
+      "type": "movie",
+      "name": "How to Rob a Bank",
+      "genres": [
+        "Action",
+        "Crime",
+        "Thriller"
+      ],
+      "releaseInfo": "2026-12-08",
+      "description": "A crew of social media-savvy bank robbers broadcasts their daring heists, unaware that their growing viral fame has put them in the crosshairs of a veteran FBI agent and a brilliant software engineer. Despite the unlikely duo closing in, the crime ring pushes past their limits, putting everything on the line for their most ambitious heist yet.",
+      "poster": "https://image.tmdb.org/t/p/w500/ifYDZkr2qkHFz87TNVvlxajOxl5.jpg",
+      "background": "https://image.tmdb.org/t/p/original/u8pxIGImNTfTFscsBuAxru7HMSF.jpg"
     },
     {
       "id": "tt14371256",
@@ -121,6 +153,20 @@
       "description": "With the stress of the holidays fast approaching, the Heffley family—to Greg's dismay—makes a last-minute decision to escape to an all-inclusive island resort for some much-needed rest and relaxation. As hilarious hijinks ensue, the Heffleys soon discover that paradise may not be everything it's cracked up to be.",
       "poster": "https://image.tmdb.org/t/p/w500/aHHIMSaXLnHZlWW15cZx9bBc0kq.jpg",
       "background": "https://image.tmdb.org/t/p/original/11duoXZ23yJPBSUdfyhK7FtZKlD.jpg"
+    },
+    {
+      "id": "tt50662545",
+      "imdb_id": "tt50662545",
+      "tmdb_id": 1818957,
+      "type": "movie",
+      "name": "Gianmarco Soresi: God Forbid",
+      "genres": [
+        "Comedy"
+      ],
+      "releaseInfo": "2026-12-03",
+      "description": "Gianmarco Soresi makes his Netflix debut with sharp wit and offbeat insights, from the sanctity of the group chat to arguing as a love language.",
+      "poster": "https://image.tmdb.org/t/p/w500/5XPrQ0Ls5UNNyaK0SOn4na4kM8g.jpg",
+      "background": "https://image.tmdb.org/t/p/original/zpbDxSp80rM8gx1tUIiC5xshyLq.jpg"
     },
     {
       "id": "tt39151344",
@@ -381,7 +427,7 @@
         "Romance"
       ],
       "releaseInfo": "2026-11-26",
-      "description": "USC quarterback Drayton Lahey lands in New York City as a Heisman hopeful, but it may turn out he’s not just there for football. Somewhere in the city is his former high school sweetheart, Dallas Bryan, who is building her new career, navigating her love life alongside Skyler, chasing her dreams, and not looking back. Now, in the city that never sleeps and with everything on the line, Drayton has one shot to prove he’s not just chasing a trophy, he’s chasing the one who got away.",
+      "description": "A rising college football star arrives in New York as a Heisman hopeful, but his visit takes a personal turn when he reconnects with his former high school sweetheart, who is focused on building a new life without him.",
       "poster": "https://image.tmdb.org/t/p/w500/kAATwaStExqqeAWTEuC5xzdEGx4.jpg",
       "background": "https://image.tmdb.org/t/p/original/504d0Q9TpwPFlCTIa4OY0F2DVX.jpg"
     },
@@ -634,7 +680,7 @@
       ],
       "releaseInfo": "2026-11-20",
       "description": "Out-of-work weatherman Troy Tipton has one Christmas mission: retrieve the beloved teddy bear he pawned for holiday cash. With wife Becca, mother-in-law Dawn, and the kids in tow, Troy hits the road from Ohio to Florida in his old news van. But the family road trip gets even wilder when they discover the cherished bear is actually a priceless Teddy Roosevelt antique worth millions.",
-      "poster": "https://image.tmdb.org/t/p/w500/8GFwwkwj4X7a5ejPlsRGuWSZ6PU.jpg",
+      "poster": "https://image.tmdb.org/t/p/w500/lrp3lkpupcNYI6ckLa3mcBCYmWI.jpg",
       "background": "https://image.tmdb.org/t/p/original/l5F9srTwYesGHzhPdBZDrktWYk1.jpg"
     },
     {
@@ -681,7 +727,7 @@
       "releaseInfo": "2026-11-18",
       "description": "When a no-nonsense bodyguard is assigned to protect a charming action star over the holidays, sparks fly, secrets unravel, and Christmas gets a whole lot more complicated.",
       "poster": "https://image.tmdb.org/t/p/w500/5bsXFYXOlbzHBpl9mPaxmOPIQJ9.jpg",
-      "background": "https://image.tmdb.org/t/p/original/qHvap0vpfTBIbv7cnR0OyBRqQHG.jpg"
+      "background": "https://image.tmdb.org/t/p/original/7s1ysyCATVEiDGLCRLWuC74U7K9.jpg"
     },
     {
       "id": "tt24818230",
@@ -3091,7 +3137,7 @@
       ],
       "releaseInfo": "2026-08-28",
       "description": "When his young son vanishes, a widower enlists help from his estranged father, a retired detective who put away the serial killer now linked to the case.",
-      "poster": "https://image.tmdb.org/t/p/w500/ndRs5lADYm0PeVjuOxaMcInY0o2.jpg",
+      "poster": "https://image.tmdb.org/t/p/w500/6UqflU8Qqkz7Dq4swJPqs0ZJjY4.jpg",
       "background": "https://image.tmdb.org/t/p/original/uauoVKKCkNA9iWjgJCL8TdSfLf5.jpg"
     },
     {
@@ -3561,7 +3607,7 @@
       "releaseInfo": "2026-08-11",
       "description": "Joe and Angela's marriage is on thin ice. When they invite their enigmatic upstairs neighbors for a dinner party, the night spirals into unexpected places. Have they reignited the spark or lit the match that burns it all down?",
       "poster": "https://image.tmdb.org/t/p/w500/b7Dr8Chzse8VagexAporUu2RtLx.jpg",
-      "background": "https://image.tmdb.org/t/p/original/lEwqBGNR65KZv6Ej5ufcmhZu2y2.jpg"
+      "background": "https://image.tmdb.org/t/p/original/ifOExsweHnEn5j1e76wo3p86Cqd.jpg"
     },
     {
       "id": "tt43657327",
@@ -4026,7 +4072,7 @@
       "releaseInfo": "2026-07-21",
       "description": "A family of six's fresh start on 1990s Vancouver Island unravels as their youngest child, Sasha, witnesses the increasingly dangerous behavior of her older brother, Jeremy.",
       "poster": "https://image.tmdb.org/t/p/w500/4hfMbVbYc2gsMnSE1K8Oc9LQH4j.jpg",
-      "background": "https://image.tmdb.org/t/p/original/t62n8FPCo4kJZYnsxkcLojgThJF.jpg"
+      "background": "https://image.tmdb.org/t/p/original/tHsys2z7hn1UexGwEiQ3UbF3y4n.jpg"
     },
     {
       "id": "tt28638842",
