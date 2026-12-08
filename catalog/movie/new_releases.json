@@ -1,6 +1,21 @@
 {
   "metas": [
     {
+      "id": "tt11995650",
+      "imdb_id": "tt11995650",
+      "tmdb_id": 1286656,
+      "type": "movie",
+      "name": "I Play Rocky",
+      "genres": [
+        "Drama",
+        "History"
+      ],
+      "releaseInfo": "2026-12-15",
+      "description": "The electrifying true story about an unknown actor with an unshakable belief that he wasn't just meant to write Rocky—he was meant to be Rocky Balboa. Told \"no\" at every turn, Sylvester Stallone bets everything on himself, holding the line on playing the lead against seemingly impossible odds.",
+      "poster": "https://image.tmdb.org/t/p/w500/xE5tY3lppZUyG7WKKThsuYHuAHr.jpg",
+      "background": "https://image.tmdb.org/t/p/original/1lnnjBCRLZzKRhQipK5zm61YkPe.jpg"
+    },
+    {
       "id": "tt10098420",
       "imdb_id": "tt10098420",
       "tmdb_id": 1697911,
@@ -29,7 +44,7 @@
       "releaseInfo": "2026-12-08",
       "description": "When Klara, an Artificial Friend who wants nothing more than to find the perfect home, meets Josie, each immediately senses a kindred spirit in the other. Josie has a fraught relationship with her mother and they've suffered great loss, but Klara's innocent wonder and unwavering loyalty begin to heal the family and bring light to Josie's complicated world.",
       "poster": "https://image.tmdb.org/t/p/w500/xqovj2p6HRsgHxN81qYAYF4StgM.jpg",
-      "background": "https://image.tmdb.org/t/p/original/2Zk5jRXUlrfkU3RsutMPMHey1Y.jpg"
+      "background": "https://image.tmdb.org/t/p/original/wxggaclXGNdO0U8u8zd8Vn0A5lV.jpg"
     },
     {
       "id": "tt2056785",
@@ -2192,7 +2207,7 @@
       "releaseInfo": "2026-09-25",
       "description": "Follow Ted Kaczynski's transformation from Harvard prodigy into the infamous Unabomber. Subjected to controversial psychological experiments by Professor Henry Murray, Kaczynski's troubled past resurfaces decades later when his manhunt, led by FBI agent Joanne Miller, brings to light the chilling consequences of ambition and isolation.",
       "poster": "https://image.tmdb.org/t/p/w500/39aMkR8Y5vhCG9dTkjiqRl8AVqp.jpg",
-      "background": "https://image.tmdb.org/t/p/original/58D9nalUYW5L5K0guw7hcpsEJBH.jpg"
+      "background": "https://image.tmdb.org/t/p/original/fADahnU1BPuErlIcALx65eJdtQo.jpg"
     },
     {
       "id": "tt29494959",
@@ -4776,6 +4791,200 @@
       "description": "Nearly two decades after a devastating tornado abruptly cut their senior year short, a group of mid-30s adults must return to their hometown high school to complete their remaining requirements and finally graduate.",
       "poster": "https://image.tmdb.org/t/p/w500/yuNToCHZyZybJQ89HSiAR91JEiI.jpg",
       "background": "https://image.tmdb.org/t/p/original/bfJ2MvS4wixkQ7tQX0a87q1XYlE.jpg"
+    },
+    {
+      "id": "tt35309713",
+      "imdb_id": "tt35309713",
+      "tmdb_id": 1413976,
+      "type": "movie",
+      "name": "Citizen Vigilante",
+      "genres": [
+        "Crime",
+        "Action"
+      ],
+      "releaseInfo": "2026-06-19",
+      "description": "A man takes justice into his own hands, hunting down criminals. His vigilante crusade makes him a social media star but puts him at odds with the local police chief.",
+      "poster": "https://image.tmdb.org/t/p/w500/6LmJD3Wohe0g4U62wgi7RyJqfE4.jpg",
+      "background": "https://image.tmdb.org/t/p/original/zUninC7dOHfzwcgCqQMLQjlMtiy.jpg"
+    },
+    {
+      "id": "tt32150360",
+      "imdb_id": "tt32150360",
+      "tmdb_id": 1276013,
+      "type": "movie",
+      "name": "Color Book",
+      "genres": [
+        "Drama"
+      ],
+      "releaseInfo": "2026-06-19",
+      "description": "Following the passing of his wife, a devoted father is learning to raise his son with Down Syndrome as a single parent. While adjusting to their new reality, the two embark on a journey through Metro Atlanta to attend their first baseball game.",
+      "poster": "https://image.tmdb.org/t/p/w500/wQEVvXJpJL5ixw63Ir4ESbx9RYW.jpg",
+      "background": "https://image.tmdb.org/t/p/original/zBXfCaN0YQMyQppccsEn3q04Ka4.jpg"
+    },
+    {
+      "id": "tt10375624",
+      "imdb_id": "tt10375624",
+      "tmdb_id": 614945,
+      "type": "movie",
+      "name": "Voicemails for Isabelle",
+      "genres": [
+        "Romance",
+        "Comedy",
+        "Drama"
+      ],
+      "releaseInfo": "2026-06-19",
+      "description": "A young woman's hilariously confessional voicemails to her late sister are unknowingly redirected to a stranger, who begins to fall in love from afar.",
+      "poster": "https://image.tmdb.org/t/p/w500/canZTWSxACSnAluir3dCtMxKpA1.jpg",
+      "background": "https://image.tmdb.org/t/p/original/2WU6Y6aonzD6uAaCmNnEFlesxxJ.jpg"
+    },
+    {
+      "id": "tt43140112",
+      "imdb_id": "tt43140112",
+      "tmdb_id": 1716513,
+      "type": "movie",
+      "name": "Extreme Makeover: Homer Edition",
+      "genres": [
+        "Animation",
+        "Comedy"
+      ],
+      "releaseInfo": "2026-06-17",
+      "description": "Homer and Marge's fun couples' date night goes off the rails when Marge learns Homer left the kids unsupervised with only the doorbell camera as a babysitter. Frustrated with her imperfect husband, a tipsy Marge stirs up a trilogy of fantasies of a different Homer.",
+      "poster": "https://image.tmdb.org/t/p/w500/vim76mMXig00YRxN2iGYJASoGkP.jpg",
+      "background": "https://image.tmdb.org/t/p/original/4bW2662ZiJhJmK4IseCReVzgZ3C.jpg"
+    },
+    {
+      "id": "tt36958376",
+      "imdb_id": "tt36958376",
+      "tmdb_id": 1477317,
+      "type": "movie",
+      "name": "Your Fault: London",
+      "genres": [
+        "Romance",
+        "Drama"
+      ],
+      "releaseInfo": "2026-06-17",
+      "description": "Nick and Noah are both embarking on life-changing adventures that are threatening to pull them apart—Nick in business with his father and Noah starting a fresh chapter at Oxford University. Now living separate lives, and meeting new people, they find themselves entangled in temptations, rivalries, and betrayals and their bond is tested like never before. As secrets unravel and temptation rises, they must fight to hold onto each other—or risk losing everything.",
+      "poster": "https://image.tmdb.org/t/p/w500/nLxu237EJAisFCYKK48hN9Plobx.jpg",
+      "background": "https://image.tmdb.org/t/p/original/wQOhbCP6H8bO5ddlXDZT207orew.jpg"
+    },
+    {
+      "id": "tt34705112",
+      "imdb_id": "tt34705112",
+      "tmdb_id": 1391074,
+      "type": "movie",
+      "name": "Busboys",
+      "genres": [
+        "Comedy"
+      ],
+      "releaseInfo": "2026-06-16",
+      "description": "A pair of idiot friends believe that if they become waiters, all of their problems will be solved. They aren't entirely wrong, but they aren't entirely right.",
+      "poster": "https://image.tmdb.org/t/p/w500/1mwbQcpjKQfJGBdtEXVgtWENUnH.jpg",
+      "background": "https://image.tmdb.org/t/p/original/ctUt397YPPr7CeN4xijFXj9TREO.jpg"
+    },
+    {
+      "id": "tt32547691",
+      "imdb_id": "tt32547691",
+      "tmdb_id": 1318413,
+      "type": "movie",
+      "name": "Pressure",
+      "genres": [
+        "Thriller",
+        "History",
+        "War"
+      ],
+      "releaseInfo": "2026-06-16",
+      "description": "In the tense 72 hours before D-Day, and the fate of the free world hanging in the balance, General Dwight D. Eisenhower and Captain James Stagg face an impossible choice—launch the largest and most dangerous seaborne invasion in history or risk losing the war altogether.",
+      "poster": "https://image.tmdb.org/t/p/w500/gFjEggtrejCN79r6SXRjM269OtG.jpg",
+      "background": "https://image.tmdb.org/t/p/original/apfyLCPVFttB8oXcsLJ7q0NSFLx.jpg"
+    },
+    {
+      "id": "tt42863533",
+      "imdb_id": "tt42863533",
+      "tmdb_id": 1699155,
+      "type": "movie",
+      "name": "Maternal Instinct",
+      "genres": [
+        "Documentary",
+        "Crime"
+      ],
+      "releaseInfo": "2026-06-12",
+      "description": "Police pull over a woman who claims she just gave birth. But the baby — and the blood — aren't hers. Twisted lies unravel in this true-crime documentary.",
+      "poster": "https://image.tmdb.org/t/p/w500/dOWWCLSwXS1MBtGEFeItbloiUEN.jpg",
+      "background": "https://image.tmdb.org/t/p/original/oGD1dZvojZssnd9Ua6RUalEEHQu.jpg"
+    },
+    {
+      "id": "tt41635253",
+      "imdb_id": "tt41635253",
+      "tmdb_id": 1698874,
+      "type": "movie",
+      "name": "New Toy Story",
+      "genres": [
+        "Animation",
+        "Family",
+        "Adventure"
+      ],
+      "releaseInfo": "2026-06-12",
+      "description": "When a new action figure accidentally knocks a princess doll over the backyard fence, a group of mismatched toys must work together to bring her home before dark.",
+      "poster": "https://image.tmdb.org/t/p/w500/lY4GSWvOGquJMZEY0e20v7i7Om4.jpg",
+      "background": "https://image.tmdb.org/t/p/original/wIUjx3YT2SRBpH2b1CYrsIFAFzZ.jpg"
+    },
+    {
+      "id": "tt34915693",
+      "imdb_id": "tt34915693",
+      "tmdb_id": 1398655,
+      "type": "movie",
+      "name": "Blue Film",
+      "genres": [
+        "Drama"
+      ],
+      "releaseInfo": "2026-06-12",
+      "description": "Drawn by the promise of easy money and anonymous sex, queer camboy Aaron Eagle is shocked to discover a personal connection with the mysterious stranger who has paid for his company.",
+      "poster": "https://image.tmdb.org/t/p/w500/7yqMtaRMPgntGcDtYySv7XfTsDB.jpg",
+      "background": "https://image.tmdb.org/t/p/original/blzqBnnWP8e5Z93t5tccXUrQoSW.jpg"
+    },
+    {
+      "id": "tt18546840",
+      "imdb_id": "tt18546840",
+      "tmdb_id": 1357922,
+      "type": "movie",
+      "name": "Broken Land",
+      "genres": [
+        "Drama"
+      ],
+      "releaseInfo": "2026-06-12",
+      "description": "An embittered Texas border rancher mistakenly shoots a young migrant woman as she crosses his property and must decide whether to help her, risking discovery by his estranged son, a Border Patrol Agent.",
+      "poster": "https://image.tmdb.org/t/p/w500/V2yneoQag5UYPuVdOKDHObQIpS.jpg",
+      "background": "https://image.tmdb.org/t/p/original/eeqi8ox1Ca1v3tv9m01LgesNVwW.jpg"
+    },
+    {
+      "id": "tt32275326",
+      "imdb_id": "tt32275326",
+      "tmdb_id": 1283636,
+      "type": "movie",
+      "name": "Find Your Friends",
+      "genres": [
+        "Thriller",
+        "Crime"
+      ],
+      "releaseInfo": "2026-06-12",
+      "description": "A sinister spin on twenty-something party culture, revealing the darkness beneath the carefree facade. What starts as a wild girls trip turns dangerous when hostile locals escalate tensions and Amber's past trauma surfaces. As the group fractures under toxic dynamics, their fun getaway transforms into a revenge-fueled nightmare.",
+      "poster": "https://image.tmdb.org/t/p/w500/uFdpiH5zh8wMnOckYtwvVDM0SDE.jpg",
+      "background": "https://image.tmdb.org/t/p/original/vGVWjxlWRzevTG5R7E2HziDjueA.jpg"
+    },
+    {
+      "id": "tt30796568",
+      "imdb_id": "tt30796568",
+      "tmdb_id": 1226834,
+      "type": "movie",
+      "name": "This Tempting Madness",
+      "genres": [
+        "Thriller",
+        "Drama"
+      ],
+      "releaseInfo": "2026-06-12",
+      "description": "After awakening from a coma with no memory and her husband under arrest, an injured woman pieces together her past, only to suspect she may be responsible for the tragedy.",
+      "poster": "https://image.tmdb.org/t/p/w500/eycVPsYXsLMRXgAPGqJTzKvnlzX.jpg",
+      "background": "https://image.tmdb.org/t/p/original/fsogRNuRdI7wBv8Ur1UwE0Yd6HC.jpg"
     }
   ]
 }
