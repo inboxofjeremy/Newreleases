@@ -155,20 +155,6 @@
       "background": "https://image.tmdb.org/t/p/original/fe0ZtJD6DdT776olIMbHKpDSW5y.jpg"
     },
     {
-      "id": "tt50662545",
-      "imdb_id": "tt50662545",
-      "tmdb_id": 1818957,
-      "type": "movie",
-      "name": "Gianmarco Soresi: God Forbid",
-      "genres": [
-        "Comedy"
-      ],
-      "releaseInfo": "2026-12-03",
-      "description": "Gianmarco Soresi makes his Netflix debut with sharp wit and offbeat insights, from the sanctity of the group chat to arguing as a love language.",
-      "poster": "https://image.tmdb.org/t/p/w500/5XPrQ0Ls5UNNyaK0SOn4na4kM8g.jpg",
-      "background": "https://image.tmdb.org/t/p/original/zpbDxSp80rM8gx1tUIiC5xshyLq.jpg"
-    },
-    {
       "id": "tt39151344",
       "imdb_id": "tt39151344",
       "tmdb_id": 1596248,
@@ -243,6 +229,21 @@
       "description": "Following the death of his father, Jay Gardiner goes diving off the central Coast of California in search of his remains, but is swallowed by a massive sperm whale. While trapped inside its belly with only one hour of oxygen left, Jay comes to realize that the hard-earned lessons his father imparted may be the key to his escape.",
       "poster": "https://image.tmdb.org/t/p/w500/vjTYUTgh9nO88i6HZ4YPRhiFL05.jpg",
       "background": "https://image.tmdb.org/t/p/original/uCA9Uz9Iq7PxCc21S5cRrjyEn2x.jpg"
+    },
+    {
+      "id": "tt31456607",
+      "imdb_id": "tt31456607",
+      "tmdb_id": 1249202,
+      "type": "movie",
+      "name": "Trust Me, I'm a Doctor",
+      "genres": [
+        "Drama",
+        "Comedy"
+      ],
+      "releaseInfo": "2026-12-01",
+      "description": "The life of Dr. Sandeep Kapoor was turned upside down when he's implicated in the wrongful death trial of one-time Playboy centerfold Anna Nicole Smith.",
+      "poster": "https://image.tmdb.org/t/p/w500/gUJezWJqMeeTH6rH91j9lzUfwPH.jpg",
+      "background": "https://image.tmdb.org/t/p/original/r2Le4uxaKXxvg1Sf3nod6MQIMqM.jpg"
     },
     {
       "id": "tt27419420",
@@ -758,7 +759,7 @@
       "releaseInfo": "2026-11-17",
       "description": "Odysseus, the legendary King of Ithaca, embarks on a long and perilous journey home following the Trojan War. Throughout his voyage, he is forced to confront the whims of gods, mythological monsters, and trials that stretch both his cunning and his humanity to the breaking point.",
       "poster": "https://image.tmdb.org/t/p/w500/5rhTDKUhPYvpdQIijFIs5VoWsON.jpg",
-      "background": "https://image.tmdb.org/t/p/original/CB00q3rBf09v8OC0FVNPlBtwmN.jpg"
+      "background": "https://image.tmdb.org/t/p/original/n3D2Lmwomtbc4SZFO8hLtLL0b5q.jpg"
     },
     {
       "id": "tt33184695",
@@ -850,21 +851,6 @@
       "description": "From comedy stardom to a criminal trial, inside voices and archive footage charts British comedian Russell Brand's meteoric rise and steep fall following allegations of sexual offences.",
       "poster": "https://image.tmdb.org/t/p/w500/rYhOUFkNRwD4ETV7BFcsID53yyi.jpg",
       "background": "https://image.tmdb.org/t/p/original/sdYU5S9SMWk9Wr3IMP0538k341l.jpg"
-    },
-    {
-      "id": "tt50880016",
-      "imdb_id": "tt50880016",
-      "tmdb_id": 1807995,
-      "type": "movie",
-      "name": "Postcards for Christmas",
-      "genres": [
-        "Romance",
-        "TV Movie"
-      ],
-      "releaseInfo": "2026-11-13",
-      "description": "Hannah Norton moves to Mistletoe Valley for the holidays to work at the post office alongside her best friend from college. She discovers that the post office is full of undeliverable mail, including several love letters from the same man. Hannah sets out to solve the mystery - with the help of Ford Montgomery, a DJ at a local radio station.",
-      "poster": "https://image.tmdb.org/t/p/w500/aC3i0Dnm3hEDKuqVnMVPbP76rRg.jpg",
-      "background": "https://image.tmdb.org/t/p/original/aZSp5uEKlPuMTTKn30ywMMCSBKr.jpg"
     },
     {
       "id": "tt38213251",
@@ -1952,6 +1938,21 @@
       "description": "Jamie Foxx delivers honest self-care comedy in \"Take Care of Yourself.\" He joins the \"Hularious\" lineup with Hannah Berner, Ralph Barbosa, Bill Burr, Chris Distefano, Jim Gaffigan, Zarna Garg, Nikki Glaser, Ilana Glazer and more.",
       "poster": "https://image.tmdb.org/t/p/w500/lVMY9gUcGpYozb4WVEJTNuUG2fN.jpg",
       "background": "https://image.tmdb.org/t/p/original/9dP8mdJrdvvYLDNw75ioarb2SlZ.jpg"
+    },
+    {
+      "id": "tt9859238",
+      "imdb_id": "tt9859238",
+      "tmdb_id": 1756138,
+      "type": "movie",
+      "name": "Who Is Martin Mull?",
+      "genres": [
+        "Documentary",
+        "Comedy"
+      ],
+      "releaseInfo": "2026-10-07",
+      "description": "Discover Martin Mull's restless reinvention from smoky folk clubs to primetime sitcoms to gallery walls, told in his own words and by the friends who watched it happen, including Steve Martin, Tom Waits, David Alan Grier and others.",
+      "poster": "https://image.tmdb.org/t/p/w500/gQjXr8XxVpskubxVACnRLHx5xIS.jpg",
+      "background": "https://image.tmdb.org/t/p/original/hWqHYFw8cFkKKHzlMAHk0htDvaE.jpg"
     },
     {
       "id": "tt29008864",
@@ -3607,7 +3608,7 @@
       "releaseInfo": "2026-08-11",
       "description": "Joe and Angela's marriage is on thin ice. When they invite their enigmatic upstairs neighbors for a dinner party, the night spirals into unexpected places. Have they reignited the spark or lit the match that burns it all down?",
       "poster": "https://image.tmdb.org/t/p/w500/b7Dr8Chzse8VagexAporUu2RtLx.jpg",
-      "background": "https://image.tmdb.org/t/p/original/ifOExsweHnEn5j1e76wo3p86Cqd.jpg"
+      "background": "https://image.tmdb.org/t/p/original/w83IdXDgD2g82cWqJnbiYf8UQTR.jpg"
     },
     {
       "id": "tt43657327",
@@ -4013,7 +4014,7 @@
       "releaseInfo": "2026-07-22",
       "description": "After being separated for 15 years, the Sword of Power leads Prince Adam back to Eternia, where he discovers his home shattered under the fiendish rule of Skeletor. To save his family and his world, Adam must join forces with his closest allies, Teela and Duncan/Man-At-Arms, and embrace his true destiny as He-Man — the most powerful man in the universe.",
       "poster": "https://image.tmdb.org/t/p/w500/oRuyGUHdoaQxWP3SDfafGkStxTC.jpg",
-      "background": "https://image.tmdb.org/t/p/original/5MUMB3aPEPEQPCIAaygXFUTWE9Y.jpg"
+      "background": "https://image.tmdb.org/t/p/original/piV2OnzTZCyGBP9JCjlHIgKGlfo.jpg"
     },
     {
       "id": "tt15047880",
@@ -4942,95 +4943,6 @@
       "description": "In the tense 72 hours before D-Day, and the fate of the free world hanging in the balance, General Dwight D. Eisenhower and Captain James Stagg face an impossible choice—launch the largest and most dangerous seaborne invasion in history or risk losing the war altogether.",
       "poster": "https://image.tmdb.org/t/p/w500/gFjEggtrejCN79r6SXRjM269OtG.jpg",
       "background": "https://image.tmdb.org/t/p/original/apfyLCPVFttB8oXcsLJ7q0NSFLx.jpg"
-    },
-    {
-      "id": "tt42863533",
-      "imdb_id": "tt42863533",
-      "tmdb_id": 1699155,
-      "type": "movie",
-      "name": "Maternal Instinct",
-      "genres": [
-        "Documentary",
-        "Crime"
-      ],
-      "releaseInfo": "2026-06-12",
-      "description": "Police pull over a woman who claims she just gave birth. But the baby — and the blood — aren't hers. Twisted lies unravel in this true-crime documentary.",
-      "poster": "https://image.tmdb.org/t/p/w500/dOWWCLSwXS1MBtGEFeItbloiUEN.jpg",
-      "background": "https://image.tmdb.org/t/p/original/oGD1dZvojZssnd9Ua6RUalEEHQu.jpg"
-    },
-    {
-      "id": "tt41635253",
-      "imdb_id": "tt41635253",
-      "tmdb_id": 1698874,
-      "type": "movie",
-      "name": "New Toy Story",
-      "genres": [
-        "Animation",
-        "Family",
-        "Adventure"
-      ],
-      "releaseInfo": "2026-06-12",
-      "description": "When a new action figure accidentally knocks a princess doll over the backyard fence, a group of mismatched toys must work together to bring her home before dark.",
-      "poster": "https://image.tmdb.org/t/p/w500/lY4GSWvOGquJMZEY0e20v7i7Om4.jpg",
-      "background": "https://image.tmdb.org/t/p/original/wIUjx3YT2SRBpH2b1CYrsIFAFzZ.jpg"
-    },
-    {
-      "id": "tt34915693",
-      "imdb_id": "tt34915693",
-      "tmdb_id": 1398655,
-      "type": "movie",
-      "name": "Blue Film",
-      "genres": [
-        "Drama"
-      ],
-      "releaseInfo": "2026-06-12",
-      "description": "Drawn by the promise of easy money and anonymous sex, queer camboy Aaron Eagle is shocked to discover a personal connection with the mysterious stranger who has paid for his company.",
-      "poster": "https://image.tmdb.org/t/p/w500/7yqMtaRMPgntGcDtYySv7XfTsDB.jpg",
-      "background": "https://image.tmdb.org/t/p/original/blzqBnnWP8e5Z93t5tccXUrQoSW.jpg"
-    },
-    {
-      "id": "tt18546840",
-      "imdb_id": "tt18546840",
-      "tmdb_id": 1357922,
-      "type": "movie",
-      "name": "Broken Land",
-      "genres": [
-        "Drama"
-      ],
-      "releaseInfo": "2026-06-12",
-      "description": "An embittered Texas border rancher mistakenly shoots a young migrant woman as she crosses his property and must decide whether to help her, risking discovery by his estranged son, a Border Patrol Agent.",
-      "poster": "https://image.tmdb.org/t/p/w500/V2yneoQag5UYPuVdOKDHObQIpS.jpg",
-      "background": "https://image.tmdb.org/t/p/original/eeqi8ox1Ca1v3tv9m01LgesNVwW.jpg"
-    },
-    {
-      "id": "tt32275326",
-      "imdb_id": "tt32275326",
-      "tmdb_id": 1283636,
-      "type": "movie",
-      "name": "Find Your Friends",
-      "genres": [
-        "Thriller",
-        "Crime"
-      ],
-      "releaseInfo": "2026-06-12",
-      "description": "A sinister spin on twenty-something party culture, revealing the darkness beneath the carefree facade. What starts as a wild girls trip turns dangerous when hostile locals escalate tensions and Amber's past trauma surfaces. As the group fractures under toxic dynamics, their fun getaway transforms into a revenge-fueled nightmare.",
-      "poster": "https://image.tmdb.org/t/p/w500/uFdpiH5zh8wMnOckYtwvVDM0SDE.jpg",
-      "background": "https://image.tmdb.org/t/p/original/vGVWjxlWRzevTG5R7E2HziDjueA.jpg"
-    },
-    {
-      "id": "tt30796568",
-      "imdb_id": "tt30796568",
-      "tmdb_id": 1226834,
-      "type": "movie",
-      "name": "This Tempting Madness",
-      "genres": [
-        "Thriller",
-        "Drama"
-      ],
-      "releaseInfo": "2026-06-12",
-      "description": "After awakening from a coma with no memory and her husband under arrest, an injured woman pieces together her past, only to suspect she may be responsible for the tragedy.",
-      "poster": "https://image.tmdb.org/t/p/w500/eycVPsYXsLMRXgAPGqJTzKvnlzX.jpg",
-      "background": "https://image.tmdb.org/t/p/original/fsogRNuRdI7wBv8Ur1UwE0Yd6HC.jpg"
     }
   ]
 }
