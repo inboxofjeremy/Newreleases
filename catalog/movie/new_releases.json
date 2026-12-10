@@ -106,7 +106,7 @@
       "releaseInfo": "2026-12-07",
       "description": "Filmed at night from Tel Aviv rooftops, this investigative documentary examines the civilian casualties of Israel's military operations in Gaza and the systems behind targeted killings of Palestinians.",
       "poster": "https://image.tmdb.org/t/p/w500/cbxiZ1l21KUATu2KKQQ8J8fJhpe.jpg",
-      "background": "https://image.tmdb.org/t/p/original/5Dh4KSTZ0kz5cSyxrJT3YgOrEAf.jpg"
+      "background": "https://image.tmdb.org/t/p/original/inju8joDtL7KHtlFEGjFZ2UuqFa.jpg"
     },
     {
       "id": "tt40657922",
@@ -231,21 +231,6 @@
       "background": "https://image.tmdb.org/t/p/original/uCA9Uz9Iq7PxCc21S5cRrjyEn2x.jpg"
     },
     {
-      "id": "tt31456607",
-      "imdb_id": "tt31456607",
-      "tmdb_id": 1249202,
-      "type": "movie",
-      "name": "Trust Me, I'm a Doctor",
-      "genres": [
-        "Drama",
-        "Comedy"
-      ],
-      "releaseInfo": "2026-12-01",
-      "description": "The life of Dr. Sandeep Kapoor was turned upside down when he's implicated in the wrongful death trial of one-time Playboy centerfold Anna Nicole Smith.",
-      "poster": "https://image.tmdb.org/t/p/w500/gUJezWJqMeeTH6rH91j9lzUfwPH.jpg",
-      "background": "https://image.tmdb.org/t/p/original/r2Le4uxaKXxvg1Sf3nod6MQIMqM.jpg"
-    },
-    {
       "id": "tt27419420",
       "imdb_id": "tt27419420",
       "tmdb_id": 1153576,
@@ -352,6 +337,21 @@
       "description": "Comedian Bobby Lee is releasing his first-ever hour-long stand-up comedy special, Bobby Lee: Finally, after more than 30 years in comedy.",
       "poster": "https://image.tmdb.org/t/p/w500/ahQKkfWgg4mJv9hIZIdC4cXObSA.jpg",
       "background": "https://image.tmdb.org/t/p/original/z9xWewzdJmH2ewuFcBkLywzAGyL.jpg"
+    },
+    {
+      "id": "tt50307351",
+      "imdb_id": "tt50307351",
+      "tmdb_id": 1811599,
+      "type": "movie",
+      "name": "Tyson Fury",
+      "genres": [
+        "Documentary",
+        "Drama"
+      ],
+      "releaseInfo": "2026-11-27",
+      "description": "Discover the man beneath the Fury in this feature length documentary from Lucy Wilcox. With exclusive access to Paris, Tyson and John Fury, this film charts the rise, fall and redemption of the one and only Gypsy King.",
+      "poster": "https://image.tmdb.org/t/p/w500/1EfhxWfgf5y1xEjzUcQYfpWLb0g.jpg",
+      "background": "https://image.tmdb.org/t/p/original/6bmg6cWBM6PzHM3ibeLDCNskABq.jpg"
     },
     {
       "id": "tt44937438",
@@ -670,19 +670,19 @@
       "background": "https://image.tmdb.org/t/p/original/g1bEboMx1a8JCg1jXeDCh24RtgW.jpg"
     },
     {
-      "id": "tt36303063",
-      "imdb_id": "tt36303063",
-      "tmdb_id": 1458249,
+      "id": "tt31183803",
+      "imdb_id": "tt31183803",
+      "tmdb_id": 1241046,
       "type": "movie",
-      "name": "Unbearable Christmas",
+      "name": "A Prayer for the Dying",
       "genres": [
-        "Comedy",
-        "Family"
+        "Drama",
+        "Thriller"
       ],
       "releaseInfo": "2026-11-20",
-      "description": "Out-of-work weatherman Troy Tipton has one Christmas mission: retrieve the beloved teddy bear he pawned for holiday cash. With wife Becca, mother-in-law Dawn, and the kids in tow, Troy hits the road from Ohio to Florida in his old news van. But the family road trip gets even wilder when they discover the cherished bear is actually a priceless Teddy Roosevelt antique worth millions.",
-      "poster": "https://image.tmdb.org/t/p/w500/lrp3lkpupcNYI6ckLa3mcBCYmWI.jpg",
-      "background": "https://image.tmdb.org/t/p/original/l5F9srTwYesGHzhPdBZDrktWYk1.jpg"
+      "description": "Set in the aftermath of the American Civil War during the 1870s, a traumatized veteran turns sheriff in the small town of Friendship, Wisconsin - only to find himself confronting a deadly new threat that could destroy everything he has fought to rebuild. As danger closes in, he must choose between protecting his growing family and defending the community that offered him a second chance. Haunted by the shadows of his own dark past and tested by the brutal forces of nature, he is drawn into a struggle for survival. ​",
+      "poster": "https://image.tmdb.org/t/p/w500/kSxGXegvxbi1HArfrjx6956J3H5.jpg",
+      "background": "https://image.tmdb.org/t/p/original/yMqBFMvAGPw5aM4azNN07kSjNM0.jpg"
     },
     {
       "id": "tt0085334",
@@ -1225,6 +1225,21 @@
       "description": "Firefight Dean enlists illustrator Laura to help plan a holiday party for his firehouse. As they plan the epic party, both begin to question their views on romance and the possibility of love at first spark.",
       "poster": "https://image.tmdb.org/t/p/w500/imbX2GqQgeX1mAKI297qHdxRlMa.jpg",
       "background": "https://image.tmdb.org/t/p/original/oQyFYI8HdaKkB1gNaehbs8D0dIP.jpg"
+    },
+    {
+      "id": "tt46066911",
+      "imdb_id": "tt46066911",
+      "tmdb_id": 1773368,
+      "type": "movie",
+      "name": "A Danish Christmas",
+      "genres": [
+        "Romance",
+        "TV Movie"
+      ],
+      "releaseInfo": "2026-11-02",
+      "description": "Marie helps her family's Copenhagen inn at Christmas when Ryan arrives, and she mistakes him for a travel writer. She curates a tour in search of hygge and the two find a connection as well.",
+      "poster": "https://image.tmdb.org/t/p/w500/1fdNNzXLhFW0uXfbK88bJGUi8HP.jpg",
+      "background": "https://image.tmdb.org/t/p/original/v9Fl90gwiw1OoQlyXpoaAMULyik.jpg"
     },
     {
       "id": "tt45922240",
