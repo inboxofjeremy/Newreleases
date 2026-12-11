@@ -1,6 +1,53 @@
 {
   "metas": [
     {
+      "id": "tt37957361",
+      "imdb_id": "tt37957361",
+      "tmdb_id": 1481529,
+      "type": "movie",
+      "name": "Frostbite",
+      "genres": [
+        "Adventure",
+        "Thriller"
+      ],
+      "releaseInfo": "2026-12-18",
+      "description": "A \"controlled” avalanche blast goes terribly wrong, and environmental officer Martia and her family find themselves trapped under the ice in a crashed cable car. Battling their wounds, the cold, and inner demons, they soon learn that, just as bad as they want out, something wants in.",
+      "poster": "https://image.tmdb.org/t/p/w500/bo0H9q5bKJNmdmx1dupzuOQQrir.jpg",
+      "background": "https://image.tmdb.org/t/p/original/fiMhHTj1BcYBdM15hRLbSNg3hBs.jpg"
+    },
+    {
+      "id": "tt30057115",
+      "imdb_id": "tt30057115",
+      "tmdb_id": 1213643,
+      "type": "movie",
+      "name": "Killing Castro",
+      "genres": [
+        "Drama",
+        "History"
+      ],
+      "releaseInfo": "2026-12-18",
+      "description": "In 1960, Fidel Castro comes to America to speak at the UN. He is invited by Malcolm X to stay in Harlem at the famous Hotel Theresa. Unsure of his intentions, the FBI, CIA and the Mafia, all attempt to eliminate him by any means necessary.",
+      "poster": "https://image.tmdb.org/t/p/w500/pxiUYMlevGn56mnfPqfADdvo9ab.jpg",
+      "background": "https://image.tmdb.org/t/p/original/ilTcnOBtYq5M7gMrVKvQHNitkOq.jpg"
+    },
+    {
+      "id": "tt18270542",
+      "imdb_id": "tt18270542",
+      "tmdb_id": 940009,
+      "type": "movie",
+      "name": "Ray Gunn",
+      "genres": [
+        "Animation",
+        "Science Fiction",
+        "Crime",
+        "Mystery"
+      ],
+      "releaseInfo": "2026-12-18",
+      "description": "In Metropia, a gigantic city in an alternate future as seen from 1939, private eye Raymond Gunn is drawn into a case involving aliens, murder and a multimedia star named Venus Nova.",
+      "poster": "https://image.tmdb.org/t/p/w500/rpP29aOKpHy1FhX8OZQdUICEs2j.jpg",
+      "background": "https://image.tmdb.org/t/p/original/hhBoWDKmq9u8V2qi0Rtm3XGiydn.jpg"
+    },
+    {
       "id": "tt34385689",
       "imdb_id": "tt34385689",
       "tmdb_id": 1381273,
@@ -105,7 +152,7 @@
       ],
       "releaseInfo": "2026-12-07",
       "description": "Filmed at night from Tel Aviv rooftops, this investigative documentary examines the civilian casualties of Israel's military operations in Gaza and the systems behind targeted killings of Palestinians.",
-      "poster": "https://image.tmdb.org/t/p/w500/cbxiZ1l21KUATu2KKQQ8J8fJhpe.jpg",
+      "poster": "https://image.tmdb.org/t/p/w500/AguwqW48n0hHonbZxm9HVJVB9Xy.jpg",
       "background": "https://image.tmdb.org/t/p/original/inju8joDtL7KHtlFEGjFZ2UuqFa.jpg"
     },
     {
@@ -500,7 +547,7 @@
       ],
       "releaseInfo": "2026-11-24",
       "description": "Thirty-four days before she's sent to prison, notorious Silicon Valley founder Elizabeth Holmes invites a skeptical film crew to document her every move. What begins as an intimate portrait of an enigmatic felon becomes a mind-bending three-year journey into the abyss.",
-      "poster": "https://image.tmdb.org/t/p/w500/1CfIdJEAm3m1bgZ0jgjmZRxiCi5.jpg",
+      "poster": "https://image.tmdb.org/t/p/w500/mVh3qkw2NUFxWWyF0G1hg2Wh0K5.jpg",
       "background": "https://image.tmdb.org/t/p/original/fnIcdPVaO4JAzfLhv8OVEqFK6a7.jpg"
     },
     {
@@ -573,7 +620,7 @@
       "releaseInfo": "2026-11-24",
       "description": "Jake is an injured Navy SEAL who becomes a mentor for his shy, struggling nephew Marc. Using the principles of his military training, Jake teaches Marc how to be a Warrior Kid as he enters high school.",
       "poster": "https://image.tmdb.org/t/p/w500/atI81xXKNVah7PJFBo3aXqQKtnG.jpg",
-      "background": "https://image.tmdb.org/t/p/original/vOByLZRhCIIItlSlCT7bYbI9MYL.jpg"
+      "background": "https://image.tmdb.org/t/p/original/tF878APStScPbRUuse1VT3x7FgX.jpg"
     },
     {
       "id": "tt29611136",
@@ -759,7 +806,7 @@
       "releaseInfo": "2026-11-17",
       "description": "Odysseus, the legendary King of Ithaca, embarks on a long and perilous journey home following the Trojan War. Throughout his voyage, he is forced to confront the whims of gods, mythological monsters, and trials that stretch both his cunning and his humanity to the breaking point.",
       "poster": "https://image.tmdb.org/t/p/w500/5rhTDKUhPYvpdQIijFIs5VoWsON.jpg",
-      "background": "https://image.tmdb.org/t/p/original/n3D2Lmwomtbc4SZFO8hLtLL0b5q.jpg"
+      "background": "https://image.tmdb.org/t/p/original/CB00q3rBf09v8OC0FVNPlBtwmN.jpg"
     },
     {
       "id": "tt33184695",
@@ -771,8 +818,8 @@
         "Comedy"
       ],
       "releaseInfo": "2026-11-17",
-      "description": "Desperate to reconnect with his distant son, a father secretly takes him to the chaos of Rolling Loud, only to plunge into a wild, frantic search across the massive hip-hop festival when the 13-year-old vanishes into the crowd.",
-      "poster": "https://image.tmdb.org/t/p/w500/kx4ippA15v1Qc1xZjsjrb2r8NQZ.jpg",
+      "description": "Desperate to reconnect with his 13-year-old son, Hank secretly takes him to Rolling Loud against his wife's wishes. When Zion disappears inside the massive festival, Hank teams with two unlikely allies and plunges into an increasingly insane search.",
+      "poster": "https://image.tmdb.org/t/p/w500/nLQwi4N8rAD450TscJirYe4pVhG.jpg",
       "background": "https://image.tmdb.org/t/p/original/eQC3h5fyEjNhSULe7yQlFaDkSub.jpg"
     },
     {
@@ -925,7 +972,7 @@
       "releaseInfo": "2026-11-11",
       "description": "In 1938, in Stalin's Moscow, a disillusioned professor, Alexei, faces brutal interrogation by his former student, Vladimir, in Lubyanka Prison. Refusing to confess, he confronts his past sins and finds redemption through faith, sacrificing himself to save others in a haunting tale of morality and resistance.",
       "poster": "https://image.tmdb.org/t/p/w500/kPId5qdaCPVOSeZYHaYXFYQmEFy.jpg",
-      "background": "https://image.tmdb.org/t/p/original/kLs8iYrujY0IhTSag1wkiiAFpKl.jpg"
+      "background": "https://image.tmdb.org/t/p/original/p5z1JZByiIzGph3m1LIAYe6At5f.jpg"
     },
     {
       "id": "tt41593493",
@@ -2025,7 +2072,7 @@
       "releaseInfo": "2026-10-06",
       "description": "Fighting crime full-time as Spider-Man in a world that doesn't remember him—and the pressure of seeing his old friends move on without him—sparks a change in Peter Parker he may not have the power to control. But that transformation might also be the only thing that can stop a shocking new threat to the city and those he loves - a powerful villain no one can even see.",
       "poster": "https://image.tmdb.org/t/p/w500/bjiS5ipwxb9JFy3XRRN4OAilSeX.jpg",
-      "background": "https://image.tmdb.org/t/p/original/r08LxMJCbf1SiJIWeyH9aJmdqwC.jpg"
+      "background": "https://image.tmdb.org/t/p/original/subj7knTn4DeS6KS7qI66EQKe9i.jpg"
     },
     {
       "id": "tt4902012",
