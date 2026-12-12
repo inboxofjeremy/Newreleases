@@ -7,8 +7,8 @@
       "type": "movie",
       "name": "Frostbite",
       "genres": [
-        "Adventure",
-        "Thriller"
+        "Thriller",
+        "Adventure"
       ],
       "releaseInfo": "2026-12-18",
       "description": "A \"controlled” avalanche blast goes terribly wrong, and environmental officer Martia and her family find themselves trapped under the ice in a crashed cable car. Battling their wounds, the cold, and inner demons, they soon learn that, just as bad as they want out, something wants in.",
@@ -61,7 +61,7 @@
       "releaseInfo": "2026-12-15",
       "description": "Two brothers become entangled in a scheme that turns out to be too good to be true. As they try to navigate their way through the dangerous world of the Russian mafia, family bonds begin to fray with life-altering consequences.",
       "poster": "https://image.tmdb.org/t/p/w500/p6oLmq5KmuWY6uRXBQBL2q30jia.jpg",
-      "background": "https://image.tmdb.org/t/p/original/w1Sudg2NKOO8hSiSa2IehObEHGt.jpg"
+      "background": "https://image.tmdb.org/t/p/original/7QshsnWS3NIZp60qMgcYm1C6dxm.jpg"
     },
     {
       "id": "tt11995650",
@@ -77,6 +77,34 @@
       "description": "The electrifying true story about an unknown actor with an unshakable belief that he wasn't just meant to write Rocky—he was meant to be Rocky Balboa. Told \"no\" at every turn, Sylvester Stallone bets everything on himself, holding the line on playing the lead against seemingly impossible odds.",
       "poster": "https://image.tmdb.org/t/p/w500/xE5tY3lppZUyG7WKKThsuYHuAHr.jpg",
       "background": "https://image.tmdb.org/t/p/original/1lnnjBCRLZzKRhQipK5zm61YkPe.jpg"
+    },
+    {
+      "id": "tt37593192",
+      "imdb_id": "tt37593192",
+      "tmdb_id": 1515392,
+      "type": "movie",
+      "name": "Bad Day",
+      "genres": [
+        "Comedy"
+      ],
+      "releaseInfo": "2026-12-11",
+      "description": "On one of the worst and wildest days of her life, single mom Joy fights to keep one little promise to her daughter.",
+      "poster": "https://image.tmdb.org/t/p/w500/3fyvYNmYKlMBscYnmlMJ5BaXyAQ.jpg",
+      "background": "https://image.tmdb.org/t/p/original/a1Vxv9ExM4LyyQukguWqlQrx8xe.jpg"
+    },
+    {
+      "id": "tt27541205",
+      "imdb_id": "tt27541205",
+      "tmdb_id": 1021848,
+      "type": "movie",
+      "name": "Queen at Sea",
+      "genres": [
+        "Drama"
+      ],
+      "releaseInfo": "2026-12-11",
+      "description": "As advanced dementia erodes an older woman's ability to communicate her inner life, her husband and daughter struggle to act in her best interests, navigating love and the fragile boundaries between care, protection and autonomy.",
+      "poster": "https://image.tmdb.org/t/p/w500/i9EQdDVMnV6YROJmu1Vw3PNC6HB.jpg",
+      "background": "https://image.tmdb.org/t/p/original/308iVAhH5ByQb0wvaJmY3o79apn.jpg"
     },
     {
       "id": "tt10098420",
@@ -200,6 +228,22 @@
       "description": "With the stress of the holidays fast approaching, the Heffley family—to Greg's dismay—makes a last-minute decision to escape to an all-inclusive island resort for some much-needed rest and relaxation. As hilarious hijinks ensue, the Heffleys soon discover that paradise may not be everything it's cracked up to be.",
       "poster": "https://image.tmdb.org/t/p/w500/aHHIMSaXLnHZlWW15cZx9bBc0kq.jpg",
       "background": "https://image.tmdb.org/t/p/original/fe0ZtJD6DdT776olIMbHKpDSW5y.jpg"
+    },
+    {
+      "id": "tt50901529",
+      "imdb_id": "tt50901529",
+      "tmdb_id": 1801852,
+      "type": "movie",
+      "name": "Fraggle Rock: A Holiday Gift",
+      "genres": [
+        "Comedy",
+        "Family",
+        "Music"
+      ],
+      "releaseInfo": "2026-12-03",
+      "description": "It's the holiday season in Fraggle Rock, and Wembley can't wait to spread cheer as the Spirit Captain. But when the festive spirit starts fading, Wembley sets out to discover what truly makes the season special.",
+      "poster": "https://image.tmdb.org/t/p/w500/5u4JvPjA7Uv4ArGtVQ5XiOGBAoq.jpg",
+      "background": "https://image.tmdb.org/t/p/original/72GEYmf40psyPIQIRkjQKkv3900.jpg"
     },
     {
       "id": "tt39151344",
@@ -506,7 +550,7 @@
       "releaseInfo": "2026-11-25",
       "description": "In the aftermath of Pearl Harbor, four college football stars enlist in the US Marines, discovering the strength of brotherhood and the cost of war.",
       "poster": "https://image.tmdb.org/t/p/w500/wf5oOf7Em9bBoXniXiXvnGtZ6qs.jpg",
-      "background": "https://image.tmdb.org/t/p/original/nfcXn5yvBejpbljQIBrTlOMQZoC.jpg"
+      "background": "https://image.tmdb.org/t/p/original/rtrWdS4UrhqnH9wNEWOgrMBsmSa.jpg"
     },
     {
       "id": "tt50828463",
@@ -1260,6 +1304,21 @@
       "background": "https://image.tmdb.org/t/p/original/4E5RVsSUG1A4Adwbqupu5w6kofZ.jpg"
     },
     {
+      "id": "tt27172706",
+      "imdb_id": "tt27172706",
+      "tmdb_id": 1221946,
+      "type": "movie",
+      "name": "Bloodstained Ivory",
+      "genres": [
+        "Drama",
+        "Thriller"
+      ],
+      "releaseInfo": "2026-11-03",
+      "description": "In his final year of music school, an aspiring concert pianist goes to extreme lengths that slowly destroy his relationships and end in violence.",
+      "poster": "https://image.tmdb.org/t/p/w500/bvatbJxHHeF0hFzhfQgqA4pbx4b.jpg",
+      "background": "https://image.tmdb.org/t/p/original/5sC27aTYmaM1t8hIP46TS906RDM.jpg"
+    },
+    {
       "id": "tt41611921",
       "imdb_id": "tt41611921",
       "tmdb_id": 1796880,
@@ -1522,6 +1581,21 @@
       "description": "When a giant T-Rex threatens Hot Wheels City, it's up to Coop and his friends to race to the rescue and save the day.",
       "poster": "https://image.tmdb.org/t/p/w500/iIc0OkYnf06kv5Zp0IYVwuvffgh.jpg",
       "background": "https://image.tmdb.org/t/p/original/dK69ml1Y34MrEovK4ZyizRiWbEH.jpg"
+    },
+    {
+      "id": "tt31457111",
+      "imdb_id": "tt31457111",
+      "tmdb_id": 1629356,
+      "type": "movie",
+      "name": "Capturing Bigfoot",
+      "genres": [
+        "Documentary",
+        "Mystery"
+      ],
+      "releaseInfo": "2026-10-20",
+      "description": "On October 20, 1967, Roger Patterson captured 60 seconds of film showing a creature walking through the Northern California woods—footage that became the most analyzed and debated in history. Fifty-seven years later, a reel of 16mm film discovered in a safe changes everything, revealing the untold story behind the world's greatest mystery, told for the first time by Patterson's own son and the people who were there.",
+      "poster": "https://image.tmdb.org/t/p/w500/t1ACTBkvJu6RrSmWIwOvmGvDbi1.jpg",
+      "background": "https://image.tmdb.org/t/p/original/tFP1ckHdNhrv8NK3nXF7L5sNngm.jpg"
     },
     {
       "id": "tt37775809",
@@ -4564,7 +4638,7 @@
         "Drama"
       ],
       "releaseInfo": "2026-06-30",
-      "description": "Socialite Letty Lynton is returning to New York, abandoning one-time lover Emile Renaul in South America, when she strikes up a shipboard romance with Jerry Darrow. Renault is waiting for her in New York and will not leave her alone, so she poisons him. When detectives take her to the D.A.'s office, Jerry cooks up an alibi.",
+      "description": "Socialite Letty Lynton is returning to New York, abandoning one-time lover Emile Renaul in South America, when she strikes up a shipboard romance with Jerry Darrow. Renaul is waiting for her in New York and will not leave her alone, so she poisons him. When detectives take her to the D.A.'s office, Jerry cooks up an alibi.",
       "poster": "https://image.tmdb.org/t/p/w500/1Sx9mRtdzW3M61134h72NjWHiJ4.jpg",
       "background": "https://image.tmdb.org/t/p/original/8GtQyEYJmZp3bu1I2nPObDfmrCN.jpg"
     },
