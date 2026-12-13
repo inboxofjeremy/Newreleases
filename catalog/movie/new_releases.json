@@ -60,7 +60,7 @@
       ],
       "releaseInfo": "2026-12-15",
       "description": "Batman lies broken at the hands of the villainous mastermind Bane. With Bruce Wayne paralyzed from the waist down and unable to continue as Batman, a new successor must be chosen to defend Gotham City. Jean-Paul Valley, the man also known as Azrael, must take up the mantle of the Batman. But will his more violent methods be enough to stop Bane?",
-      "poster": "https://image.tmdb.org/t/p/w500/fCzWH8gImd5oAmT5d89fPw66IsA.jpg",
+      "poster": "https://image.tmdb.org/t/p/w500/nIc9dGVJAYtG3zMoHz8pWHmFC8B.jpg",
       "background": "https://image.tmdb.org/t/p/original/3yyo3GsKNYKoQ0MHYZGjsLTZyur.jpg"
     },
     {
@@ -90,7 +90,7 @@
         "History"
       ],
       "releaseInfo": "2026-12-15",
-      "description": "The electrifying true story about an unknown actor with an unshakable belief that he wasn't just meant to write Rocky—he was meant to be Rocky Balboa. Told \"no\" at every turn, Sylvester Stallone bets everything on himself, holding the line on playing the lead against seemingly impossible odds.",
+      "description": "A struggling actor with a partially paralyzed face and a speech impediment writes a script that a big movie studio wants to buy, but he refuses to sell it unless he gets to play the lead. Turning down an offer of life-changing money, he instead works for pennies to get the movie made with himself in the starring role.",
       "poster": "https://image.tmdb.org/t/p/w500/xE5tY3lppZUyG7WKKThsuYHuAHr.jpg",
       "background": "https://image.tmdb.org/t/p/original/1lnnjBCRLZzKRhQipK5zm61YkPe.jpg"
     },
@@ -105,7 +105,7 @@
       ],
       "releaseInfo": "2026-12-12",
       "description": "In Ariana Grande's long-awaited return to the stage, she journeys through the collapse of her reality, a cosmic rebirth, a reconnection with her inner child, and the memories that shaped her. She transforms the Eternal Sunshine Tour into a cinematic celebration of healing, connection, and the music that has defined her life.",
-      "poster": "https://image.tmdb.org/t/p/w500/o3tdDiS2Fkvs0Ci54ZZph2e5vNt.jpg",
+      "poster": "https://image.tmdb.org/t/p/w500/1wt4OrNcwtZnrYx0iC7jTZ2kH3o.jpg",
       "background": "https://image.tmdb.org/t/p/original/8y0M57UEaAnVBljFuYUHOFSIlpL.jpg"
     },
     {
@@ -135,6 +135,22 @@
       "description": "As advanced dementia erodes an older woman's ability to communicate her inner life, her husband and daughter struggle to act in her best interests, navigating love and the fragile boundaries between care, protection and autonomy.",
       "poster": "https://image.tmdb.org/t/p/w500/i9EQdDVMnV6YROJmu1Vw3PNC6HB.jpg",
       "background": "https://image.tmdb.org/t/p/original/308iVAhH5ByQb0wvaJmY3o79apn.jpg"
+    },
+    {
+      "id": "tt53142050",
+      "imdb_id": "tt53142050",
+      "tmdb_id": 1866031,
+      "type": "movie",
+      "name": "Sing: Holiday Dance-Off",
+      "genres": [
+        "Romance",
+        "Animation",
+        "Family"
+      ],
+      "releaseInfo": "2026-12-09",
+      "description": "Teenage Buster Moon directs a spectacular high school holiday concert, then works tirelessly to take the girl of his dreams and the star of his show to an exclusive dance-off. But an evening he imagined as a perfect first date turns into a painful public humiliation.",
+      "poster": "https://image.tmdb.org/t/p/w500/kDSK6gv47Z4WbZNqyZ5gSsM9lvb.jpg",
+      "background": "https://image.tmdb.org/t/p/original/5tjugOHNlHX3JHew207GG044nsJ.jpg"
     },
     {
       "id": "tt10098420",
@@ -352,6 +368,21 @@
       "background": "https://image.tmdb.org/t/p/original/uCA9Uz9Iq7PxCc21S5cRrjyEn2x.jpg"
     },
     {
+      "id": "tt31456607",
+      "imdb_id": "tt31456607",
+      "tmdb_id": 1249202,
+      "type": "movie",
+      "name": "Trust Me, I'm a Doctor",
+      "genres": [
+        "Drama",
+        "Comedy"
+      ],
+      "releaseInfo": "2026-12-01",
+      "description": "The life of Dr. Sandeep Kapoor was turned upside down when he's implicated in the wrongful death trial of one-time Playboy centerfold Anna Nicole Smith.",
+      "poster": "https://image.tmdb.org/t/p/w500/gUJezWJqMeeTH6rH91j9lzUfwPH.jpg",
+      "background": "https://image.tmdb.org/t/p/original/r2Le4uxaKXxvg1Sf3nod6MQIMqM.jpg"
+    },
+    {
       "id": "tt27419420",
       "imdb_id": "tt27419420",
       "tmdb_id": 1153576,
@@ -364,7 +395,7 @@
       "releaseInfo": "2026-12-01",
       "description": "In 1993, estranged Street Fighters Ryu and Ken Masters are thrown back into combat when the mysterious Chun-Li recruits them for the next World Warrior Tournament: a brutal clash of fists, fate, and fury. But behind this battle royale lies a deadly conspiracy that forces them to face off against each other and the demons of their past. And if they don't, it's GAME OVER!",
       "poster": "https://image.tmdb.org/t/p/w500/dJPT2Uf12X6aFg8i5N67NTpIZ9t.jpg",
-      "background": "https://image.tmdb.org/t/p/original/4ZQoQ5OeTHI2gsKMwRhb6UStG6y.jpg"
+      "background": "https://image.tmdb.org/t/p/original/9vNW8ysMKIbefbEQOFEZIKpMqwZ.jpg"
     },
     {
       "id": "tt30343084",
@@ -863,7 +894,7 @@
       ],
       "releaseInfo": "2026-11-18",
       "description": "When a no-nonsense bodyguard is assigned to protect a charming action star over the holidays, sparks fly, secrets unravel, and Christmas gets a whole lot more complicated.",
-      "poster": "https://image.tmdb.org/t/p/w500/5bsXFYXOlbzHBpl9mPaxmOPIQJ9.jpg",
+      "poster": "https://image.tmdb.org/t/p/w500/mZcYrgNoEqmLexNiP3bcRHQc3NK.jpg",
       "background": "https://image.tmdb.org/t/p/original/7s1ysyCATVEiDGLCRLWuC74U7K9.jpg"
     },
     {
@@ -895,7 +926,7 @@
       "releaseInfo": "2026-11-17",
       "description": "Odysseus, the legendary King of Ithaca, embarks on a long and perilous journey home following the Trojan War. Throughout his voyage, he is forced to confront the whims of gods, mythological monsters, and trials that stretch both his cunning and his humanity to the breaking point.",
       "poster": "https://image.tmdb.org/t/p/w500/5rhTDKUhPYvpdQIijFIs5VoWsON.jpg",
-      "background": "https://image.tmdb.org/t/p/original/CB00q3rBf09v8OC0FVNPlBtwmN.jpg"
+      "background": "https://image.tmdb.org/t/p/original/n3D2Lmwomtbc4SZFO8hLtLL0b5q.jpg"
     },
     {
       "id": "tt33184695",
@@ -1182,6 +1213,20 @@
       "background": "https://image.tmdb.org/t/p/original/x0jpUyJ5ETwRn5LmAKvDzEVHgb7.jpg"
     },
     {
+      "id": "tt19499670",
+      "imdb_id": "tt19499670",
+      "tmdb_id": 1578488,
+      "type": "movie",
+      "name": "Merry Christmas Aubrey Flint",
+      "genres": [
+        "Comedy"
+      ],
+      "releaseInfo": "2026-11-06",
+      "description": "An amateur production of A Christmas Carol at a retirement home is reluctantly directed by a reclusive man on community service.",
+      "poster": "https://image.tmdb.org/t/p/w500/taVz0AaGDTKIZ8GWYvbsLW5ueWW.jpg",
+      "background": "https://image.tmdb.org/t/p/original/y1qwFKNJhdlsknjpTI3Eob8yLvd.jpg"
+    },
+    {
       "id": "tt27041231",
       "imdb_id": "tt27041231",
       "tmdb_id": 1096228,
@@ -1253,7 +1298,7 @@
       "releaseInfo": "2026-11-03",
       "description": "With his memories gone and his past a blur, ex-cop Steven Bay seeks treatment for his amnesia while working on an isolated farm. Instead, he's met with rising hostility, strange surveillance, and instincts he can’t fully control. When the pressure becomes unbearable, Bay begins a desperate hunt for the truth behind his fractured reality.",
       "poster": "https://image.tmdb.org/t/p/w500/7SE0LBwgqiqZzkm9gKVbBAbcNQL.jpg",
-      "background": "https://image.tmdb.org/t/p/original/mC5Y5jmodmTp7T7eyQ8tTBnQRg5.jpg"
+      "background": "https://image.tmdb.org/t/p/original/jwNH0YUhtClIxtbNtUQEPXXHtuA.jpg"
     },
     {
       "id": "tt37542993",
