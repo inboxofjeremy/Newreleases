@@ -48,6 +48,22 @@
       "background": "https://image.tmdb.org/t/p/original/hhBoWDKmq9u8V2qi0Rtm3XGiydn.jpg"
     },
     {
+      "id": "tt38807532",
+      "imdb_id": "tt38807532",
+      "tmdb_id": 1389765,
+      "type": "movie",
+      "name": "Batman: Knightfall Part 2: Knightquest",
+      "genres": [
+        "Animation",
+        "Action",
+        "Adventure"
+      ],
+      "releaseInfo": "2026-12-15",
+      "description": "Batman lies broken at the hands of the villainous mastermind Bane. With Bruce Wayne paralyzed from the waist down and unable to continue as Batman, a new successor must be chosen to defend Gotham City. Jean-Paul Valley, the man also known as Azrael, must take up the mantle of the Batman. But will his more violent methods be enough to stop Bane?",
+      "poster": "https://image.tmdb.org/t/p/w500/fCzWH8gImd5oAmT5d89fPw66IsA.jpg",
+      "background": "https://image.tmdb.org/t/p/original/3yyo3GsKNYKoQ0MHYZGjsLTZyur.jpg"
+    },
+    {
       "id": "tt34385689",
       "imdb_id": "tt34385689",
       "tmdb_id": 1381273,
@@ -77,6 +93,20 @@
       "description": "The electrifying true story about an unknown actor with an unshakable belief that he wasn't just meant to write Rocky—he was meant to be Rocky Balboa. Told \"no\" at every turn, Sylvester Stallone bets everything on himself, holding the line on playing the lead against seemingly impossible odds.",
       "poster": "https://image.tmdb.org/t/p/w500/xE5tY3lppZUyG7WKKThsuYHuAHr.jpg",
       "background": "https://image.tmdb.org/t/p/original/1lnnjBCRLZzKRhQipK5zm61YkPe.jpg"
+    },
+    {
+      "id": "tt42694116",
+      "imdb_id": "tt42694116",
+      "tmdb_id": 1841136,
+      "type": "movie",
+      "name": "the eternal sunshine tour",
+      "genres": [
+        "Music"
+      ],
+      "releaseInfo": "2026-12-12",
+      "description": "In Ariana Grande's long-awaited return to the stage, she journeys through the collapse of her reality, a cosmic rebirth, a reconnection with her inner child, and the memories that shaped her. She transforms the Eternal Sunshine Tour into a cinematic celebration of healing, connection, and the music that has defined her life.",
+      "poster": "https://image.tmdb.org/t/p/w500/o3tdDiS2Fkvs0Ci54ZZph2e5vNt.jpg",
+      "background": "https://image.tmdb.org/t/p/original/8y0M57UEaAnVBljFuYUHOFSIlpL.jpg"
     },
     {
       "id": "tt37593192",
@@ -759,6 +789,21 @@
       "description": "After being blamed for disrupting the Royal Ball with a stolen magic wand, a misunderstood stepsister accidentally turns her sister into a frog and must team up with Cinderella and an unlikely ally to save the kingdom and rewrite their fairytale ending.",
       "poster": "https://image.tmdb.org/t/p/w500/jtfCcWZ3ZyKdgi0u7JVOxEOSSJP.jpg",
       "background": "https://image.tmdb.org/t/p/original/g1bEboMx1a8JCg1jXeDCh24RtgW.jpg"
+    },
+    {
+      "id": "tt36303063",
+      "imdb_id": "tt36303063",
+      "tmdb_id": 1458249,
+      "type": "movie",
+      "name": "Unbearable Christmas",
+      "genres": [
+        "Comedy",
+        "Family"
+      ],
+      "releaseInfo": "2026-11-20",
+      "description": "Out-of-work weatherman Troy Tipton has one Christmas mission: retrieve the beloved teddy bear he pawned for holiday cash. With wife Becca, mother-in-law Dawn, and the kids in tow, Troy hits the road from Ohio to Florida in his old news van. But the family road trip gets even wilder when they discover the cherished bear is actually a priceless Teddy Roosevelt antique worth millions.",
+      "poster": "https://image.tmdb.org/t/p/w500/8GFwwkwj4X7a5ejPlsRGuWSZ6PU.jpg",
+      "background": "https://image.tmdb.org/t/p/original/l5F9srTwYesGHzhPdBZDrktWYk1.jpg"
     },
     {
       "id": "tt31183803",
@@ -1667,7 +1712,7 @@
       ],
       "releaseInfo": "2026-10-20",
       "description": "In 1960s Mississippi, a young Black FBI agent is forced to partner with a notorious mafia hitman to investigate a wave of brutal civil rights murders.",
-      "poster": "https://image.tmdb.org/t/p/w500/uiMfhSn7Bu6GYoIuOUj1qb9Q9Pb.jpg",
+      "poster": "https://image.tmdb.org/t/p/w500/85CvGoeXAcSSWy6So2DRD8ItJAN.jpg",
       "background": "https://image.tmdb.org/t/p/original/1jANqIbqrWJZb8GM5Kb3L6U8iHi.jpg"
     },
     {
@@ -3713,24 +3758,6 @@
       "background": "https://image.tmdb.org/t/p/original/2xSg4ELiU3BAxHO2xVQjWxCMURJ.jpg"
     },
     {
-      "id": "tt32890033",
-      "imdb_id": "tt32890033",
-      "tmdb_id": 1315772,
-      "type": "movie",
-      "name": "Minions & Monsters",
-      "genres": [
-        "Adventure",
-        "Animation",
-        "Comedy",
-        "Family",
-        "Fantasy"
-      ],
-      "releaseInfo": "2026-08-11",
-      "description": "This is the rambunctious, ridiculous and totally true story of how the Minions conquered Hollywood, became movie stars, lost everything, unleashed monsters onto the world and then banded together to try and save the planet from the mayhem they had just created.",
-      "poster": "https://image.tmdb.org/t/p/w500/4LwvU9SZc8QQzW1X1FAPhNbXnEU.jpg",
-      "background": "https://image.tmdb.org/t/p/original/kkcwhgSFd81QDlXo8ytrpHPQjhy.jpg"
-    },
-    {
       "id": "tt14173636",
       "imdb_id": "tt14173636",
       "tmdb_id": 950028,
@@ -4106,7 +4133,7 @@
       "releaseInfo": "2026-07-23",
       "description": "Desperate to save a struggling country club and earn his father's respect, a washed-up tennis pro is compelled to break a sacred vow and do the unthinkable: play pickleball.",
       "poster": "https://image.tmdb.org/t/p/w500/8dq7vaUkXPqwqKxBFW4qJNBWeop.jpg",
-      "background": "https://image.tmdb.org/t/p/original/z1Z1vW3bu27UUXD70vyqAcCeXU1.jpg"
+      "background": "https://image.tmdb.org/t/p/original/xS9GNpeKexnJkqpf7bgA8Cf9Wzq.jpg"
     },
     {
       "id": "tt43660866",
@@ -4252,7 +4279,7 @@
       ],
       "releaseInfo": "2026-07-17",
       "description": "It's a new school year for the Truham-Higgs gang. As Nick and Charlie's relationship deepens, their thoughts turn to life after the last bell rings.",
-      "poster": "https://image.tmdb.org/t/p/w500/r4lVJVO1BeBb11cBcXBdbHc9e9k.jpg",
+      "poster": "https://image.tmdb.org/t/p/w500/msN87xAXVdHjIcL2aijzY08rOqO.jpg",
       "background": "https://image.tmdb.org/t/p/original/wG6yUcgv4xaj64KX7SSPEwBGXW0.jpg"
     },
     {
