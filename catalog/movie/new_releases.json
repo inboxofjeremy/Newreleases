@@ -1,6 +1,21 @@
 {
   "metas": [
     {
+      "id": "tt34888646",
+      "imdb_id": "tt34888646",
+      "tmdb_id": 1405769,
+      "type": "movie",
+      "name": "I Can Only Imagine 2",
+      "genres": [
+        "Music",
+        "Drama"
+      ],
+      "releaseInfo": "2026-12-21",
+      "description": "Following the breakout success of the song 'I Can Only Imagine', MercyMe's Bart Millard is living the dream—sold-out arenas, a devoted fanbase, and a thriving career. But behind the spotlight, Bart's past threatens the family he's built, especially the fragile bond with his son Sam. When hopeful newcomer Tim Timmons joins the band for their biggest tour yet, he unknowingly brings a renewed gratitude to Bart's life through their unlikely friendship. Bart soon discovers that Tim carries hardships—and secrets—of his own, forcing him to face his past and repair his relationships with Sam and his wife Shannon before fame costs him what matters most.",
+      "poster": "https://image.tmdb.org/t/p/w500/qYBCs9nBmdNCLduw5BTlendq89z.jpg",
+      "background": "https://image.tmdb.org/t/p/original/qHBnPZA3J6hSl9a3Q1JAQzDeo2L.jpg"
+    },
+    {
       "id": "tt37957361",
       "imdb_id": "tt37957361",
       "tmdb_id": 1481529,
@@ -48,22 +63,6 @@
       "background": "https://image.tmdb.org/t/p/original/hhBoWDKmq9u8V2qi0Rtm3XGiydn.jpg"
     },
     {
-      "id": "tt38807532",
-      "imdb_id": "tt38807532",
-      "tmdb_id": 1389765,
-      "type": "movie",
-      "name": "Batman: Knightfall Part 2: Knightquest",
-      "genres": [
-        "Animation",
-        "Action",
-        "Adventure"
-      ],
-      "releaseInfo": "2026-12-15",
-      "description": "Batman lies broken at the hands of the villainous mastermind Bane. With Bruce Wayne paralyzed from the waist down and unable to continue as Batman, a new successor must be chosen to defend Gotham City. Jean-Paul Valley, the man also known as Azrael, must take up the mantle of the Batman. But will his more violent methods be enough to stop Bane?",
-      "poster": "https://image.tmdb.org/t/p/w500/nIc9dGVJAYtG3zMoHz8pWHmFC8B.jpg",
-      "background": "https://image.tmdb.org/t/p/original/3yyo3GsKNYKoQ0MHYZGjsLTZyur.jpg"
-    },
-    {
       "id": "tt34385689",
       "imdb_id": "tt34385689",
       "tmdb_id": 1381273,
@@ -105,8 +104,23 @@
       ],
       "releaseInfo": "2026-12-12",
       "description": "In Ariana Grande's long-awaited return to the stage, she journeys through the collapse of her reality, a cosmic rebirth, a reconnection with her inner child, and the memories that shaped her. She transforms the Eternal Sunshine Tour into a cinematic celebration of healing, connection, and the music that has defined her life.",
-      "poster": "https://image.tmdb.org/t/p/w500/1wt4OrNcwtZnrYx0iC7jTZ2kH3o.jpg",
+      "poster": "https://image.tmdb.org/t/p/w500/bAOTzlBHygp7pw2XyyT6rEtMe74.jpg",
       "background": "https://image.tmdb.org/t/p/original/8y0M57UEaAnVBljFuYUHOFSIlpL.jpg"
+    },
+    {
+      "id": "tmdb:1876190",
+      "tmdb_id": 1876190,
+      "type": "movie",
+      "name": "Super Nick: The First Epik Movie",
+      "genres": [
+        "Action",
+        "Adventure",
+        "Science Fiction"
+      ],
+      "releaseInfo": "2026-12-11",
+      "description": "Following a devastating terrorist attack at the city's local middle school, Super Nick managed to prevent further injuries; unfortunately, he could not save someone dear to him. Consumed by grief, Super Nick disappeared, leaving his beloved Skye City to rely on its other heroes for sanctuary and protection. Five years later, Phoenix Winters lives an ordinary, peaceful life as a librarian until a sinister new villain, Doctor Dynasty, plots to take over Skye City and rule it alone. Super Nick must confront his past and identity and stop this evildoer before the city falls beneath the doctor's formidable might.",
+      "poster": "https://image.tmdb.org/t/p/w500/8blcTVSJ6S4TkZBjf0dveuwWSsP.jpg",
+      "background": "https://image.tmdb.org/t/p/original/4AOCFdB03NucIfUTBCHQEu8gTMq.jpg"
     },
     {
       "id": "tt37593192",
@@ -207,13 +221,13 @@
       "name": "Wildwood",
       "genres": [
         "Animation",
-        "Adventure",
-        "Fantasy"
+        "Fantasy",
+        "Adventure"
       ],
       "releaseInfo": "2026-12-08",
       "description": "Prue and her classmate Curtis are drawn into a magical forest filled with enchanted creatures, loyal allies, and formidable adversaries as they embark on a desperate quest to rescue Prue's abducted baby brother from a murder of crows led by a mysterious woman named Alexandra.",
       "poster": "https://image.tmdb.org/t/p/w500/snFM00mpNAfUzUtkdEW0uDEvXA0.jpg",
-      "background": "https://image.tmdb.org/t/p/original/sl5NJ1vtyhP9Vr88bB4blULsJYp.jpg"
+      "background": "https://image.tmdb.org/t/p/original/cf7cL3raEGYTGa3qT8LOas7QWgN.jpg"
     },
     {
       "id": "tt44766123",
@@ -5121,36 +5135,6 @@
       "description": "Nick and Noah are both embarking on life-changing adventures that are threatening to pull them apart—Nick in business with his father and Noah starting a fresh chapter at Oxford University. Now living separate lives, and meeting new people, they find themselves entangled in temptations, rivalries, and betrayals and their bond is tested like never before. As secrets unravel and temptation rises, they must fight to hold onto each other—or risk losing everything.",
       "poster": "https://image.tmdb.org/t/p/w500/nLxu237EJAisFCYKK48hN9Plobx.jpg",
       "background": "https://image.tmdb.org/t/p/original/wQOhbCP6H8bO5ddlXDZT207orew.jpg"
-    },
-    {
-      "id": "tt34705112",
-      "imdb_id": "tt34705112",
-      "tmdb_id": 1391074,
-      "type": "movie",
-      "name": "Busboys",
-      "genres": [
-        "Comedy"
-      ],
-      "releaseInfo": "2026-06-16",
-      "description": "A pair of idiot friends believe that if they become waiters, all of their problems will be solved. They aren't entirely wrong, but they aren't entirely right.",
-      "poster": "https://image.tmdb.org/t/p/w500/1mwbQcpjKQfJGBdtEXVgtWENUnH.jpg",
-      "background": "https://image.tmdb.org/t/p/original/ctUt397YPPr7CeN4xijFXj9TREO.jpg"
-    },
-    {
-      "id": "tt32547691",
-      "imdb_id": "tt32547691",
-      "tmdb_id": 1318413,
-      "type": "movie",
-      "name": "Pressure",
-      "genres": [
-        "Thriller",
-        "History",
-        "War"
-      ],
-      "releaseInfo": "2026-06-16",
-      "description": "In the tense 72 hours before D-Day, and the fate of the free world hanging in the balance, General Dwight D. Eisenhower and Captain James Stagg face an impossible choice—launch the largest and most dangerous seaborne invasion in history or risk losing the war altogether.",
-      "poster": "https://image.tmdb.org/t/p/w500/gFjEggtrejCN79r6SXRjM269OtG.jpg",
-      "background": "https://image.tmdb.org/t/p/original/apfyLCPVFttB8oXcsLJ7q0NSFLx.jpg"
     }
   ]
 }
