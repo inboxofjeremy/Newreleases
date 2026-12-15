@@ -1,6 +1,24 @@
 {
   "metas": [
     {
+      "id": "tt2321555",
+      "imdb_id": "tt2321555",
+      "tmdb_id": 1117898,
+      "type": "movie",
+      "name": "The Cat in the Hat",
+      "genres": [
+        "Animation",
+        "Fantasy",
+        "Adventure",
+        "Family",
+        "Comedy"
+      ],
+      "releaseInfo": "2026-12-22",
+      "description": "Assigned his toughest mission yet, the Cat must cheer up siblings Gabby and Sebastian as they adjust to life in a new town. Known for pushing boundaries, this agent of chaos must prove himself or risk losing his magical hat forever.",
+      "poster": "https://image.tmdb.org/t/p/w500/mWN6knIVJ2o7eGwSm7mOgSCwNUc.jpg",
+      "background": "https://image.tmdb.org/t/p/original/9QkFzfMS35nj21MMzqmLkfQq55a.jpg"
+    },
+    {
       "id": "tt34888646",
       "imdb_id": "tt34888646",
       "tmdb_id": 1405769,
@@ -60,7 +78,39 @@
       "releaseInfo": "2026-12-18",
       "description": "In Metropia, a gigantic city in an alternate future as seen from 1939, private eye Raymond Gunn is drawn into a case involving aliens, murder and a multimedia star named Venus Nova.",
       "poster": "https://image.tmdb.org/t/p/w500/rpP29aOKpHy1FhX8OZQdUICEs2j.jpg",
-      "background": "https://image.tmdb.org/t/p/original/hhBoWDKmq9u8V2qi0Rtm3XGiydn.jpg"
+      "background": "https://image.tmdb.org/t/p/original/fIasmgdkIAJVMrDsPtjVQJR8DsT.jpg"
+    },
+    {
+      "id": "tt36482679",
+      "imdb_id": "tt36482679",
+      "tmdb_id": 1458099,
+      "type": "movie",
+      "name": "The Only Living Pickpocket in New York",
+      "genres": [
+        "Crime",
+        "Drama",
+        "Thriller"
+      ],
+      "releaseInfo": "2026-12-15",
+      "description": "Harry Lehman is an aging pickpocket who plies his trade with ever-diminishing returns in a drastically changed New York. Wallets stuffed with cash have been replaced by easily cancelled credit cards, and Harry struggles to make ends meet as he cares for his disabled wife, Rosie. When he unwittingly purloins and fences a valuable USB stick, Harry finds himself in a race against time to return the loot or face the rage of a vengeful crime family.",
+      "poster": "https://image.tmdb.org/t/p/w500/pNdB9va2AEPQe9UfhKAdIt8nus9.jpg",
+      "background": "https://image.tmdb.org/t/p/original/oahXjJ0UxnkJthITntGMrXVXQsJ.jpg"
+    },
+    {
+      "id": "tt38807532",
+      "imdb_id": "tt38807532",
+      "tmdb_id": 1389765,
+      "type": "movie",
+      "name": "Batman: Knightfall Part 2: Knightquest",
+      "genres": [
+        "Animation",
+        "Action",
+        "Adventure"
+      ],
+      "releaseInfo": "2026-12-15",
+      "description": "Batman lies broken at the hands of the villainous mastermind Bane. With Bruce Wayne paralyzed from the waist down and unable to continue as Batman, a new successor must be chosen to defend Gotham City. Jean-Paul Valley, the man also known as Azrael, must take up the mantle of the Batman. But will his more violent methods be enough to stop Bane?",
+      "poster": "https://image.tmdb.org/t/p/w500/rS1v2H1q78oW5Q4oyudbvFmTWxx.jpg",
+      "background": "https://image.tmdb.org/t/p/original/3yyo3GsKNYKoQ0MHYZGjsLTZyur.jpg"
     },
     {
       "id": "tt34385689",
@@ -123,6 +173,21 @@
       "background": "https://image.tmdb.org/t/p/original/4AOCFdB03NucIfUTBCHQEu8gTMq.jpg"
     },
     {
+      "id": "tt52316149",
+      "imdb_id": "tt52316149",
+      "tmdb_id": 1842604,
+      "type": "movie",
+      "name": "the eternal sunshine diaries: the making of the tour",
+      "genres": [
+        "Documentary",
+        "Music"
+      ],
+      "releaseInfo": "2026-12-11",
+      "description": "The documentary follows Ariana Grande during the 30 days before the opening of her sold-out tour, capturing the intense preparations as she and her team work to bring the ambitious production to life. Alongside the tour preparations, Ariana is completing her eighth studio album, offering an intimate glimpse into her creative process during an important chapter of her career.",
+      "poster": "https://image.tmdb.org/t/p/w500/1axfahrNnrMKjDRzhPFPFwPlorv.jpg",
+      "background": "https://image.tmdb.org/t/p/original/vyZFySUnPX2M4gZXyvhxdZYFwQi.jpg"
+    },
+    {
       "id": "tt37593192",
       "imdb_id": "tt37593192",
       "tmdb_id": 1515392,
@@ -133,7 +198,7 @@
       ],
       "releaseInfo": "2026-12-11",
       "description": "On one of the worst and wildest days of her life, single mom Joy fights to keep one little promise to her daughter.",
-      "poster": "https://image.tmdb.org/t/p/w500/3fyvYNmYKlMBscYnmlMJ5BaXyAQ.jpg",
+      "poster": "https://image.tmdb.org/t/p/w500/73tLeWhmuXxpLvAIkhvy94h5HQ.jpg",
       "background": "https://image.tmdb.org/t/p/original/a1Vxv9ExM4LyyQukguWqlQrx8xe.jpg"
     },
     {
@@ -290,6 +355,20 @@
       "background": "https://image.tmdb.org/t/p/original/fe0ZtJD6DdT776olIMbHKpDSW5y.jpg"
     },
     {
+      "id": "tt50662545",
+      "imdb_id": "tt50662545",
+      "tmdb_id": 1818957,
+      "type": "movie",
+      "name": "Gianmarco Soresi: God Forbid",
+      "genres": [
+        "Comedy"
+      ],
+      "releaseInfo": "2026-12-03",
+      "description": "Gianmarco Soresi makes his Netflix debut with sharp wit and offbeat insights, from the sanctity of the group chat to arguing as a love language.",
+      "poster": "https://image.tmdb.org/t/p/w500/5XPrQ0Ls5UNNyaK0SOn4na4kM8g.jpg",
+      "background": "https://image.tmdb.org/t/p/original/zpbDxSp80rM8gx1tUIiC5xshyLq.jpg"
+    },
+    {
       "id": "tt50901529",
       "imdb_id": "tt50901529",
       "tmdb_id": 1801852,
@@ -353,6 +432,20 @@
       "background": "https://image.tmdb.org/t/p/original/7SGz2lSS2JC2vIsoyfjX9ubYntD.jpg"
     },
     {
+      "id": "tt39132432",
+      "imdb_id": "tt39132432",
+      "tmdb_id": 1596266,
+      "type": "movie",
+      "name": "Seized",
+      "genres": [
+        "Documentary"
+      ],
+      "releaseInfo": "2026-12-01",
+      "description": "When the small town of Marion, Kansas, is thrust into the international spotlight after a police raid on the Marion County Record and the death of its 98-year-old co-owner, a fierce debate ignites about the abuse of power, journalistic ethics, local journalism, and the United States Constitution.",
+      "poster": "https://image.tmdb.org/t/p/w500/urer0sUAMuerqJ5j8TxZPCyKCOW.jpg",
+      "background": "https://image.tmdb.org/t/p/original/wfegr3ygaiVoajN6oazXVxpuj4F.jpg"
+    },
+    {
       "id": "tt35995947",
       "imdb_id": "tt35995947",
       "tmdb_id": 1443151,
@@ -409,7 +502,7 @@
       "releaseInfo": "2026-12-01",
       "description": "In 1993, estranged Street Fighters Ryu and Ken Masters are thrown back into combat when the mysterious Chun-Li recruits them for the next World Warrior Tournament: a brutal clash of fists, fate, and fury. But behind this battle royale lies a deadly conspiracy that forces them to face off against each other and the demons of their past. And if they don't, it's GAME OVER!",
       "poster": "https://image.tmdb.org/t/p/w500/dJPT2Uf12X6aFg8i5N67NTpIZ9t.jpg",
-      "background": "https://image.tmdb.org/t/p/original/9vNW8ysMKIbefbEQOFEZIKpMqwZ.jpg"
+      "background": "https://image.tmdb.org/t/p/original/3BBjkQmdGacKYZtpmK2vIfuDmON.jpg"
     },
     {
       "id": "tt30343084",
@@ -693,7 +786,7 @@
         "Documentary"
       ],
       "releaseInfo": "2026-11-24",
-      "description": "A cherished drive-thru worker receives the day's proceeds as her going-away gift when the community queues up to bid her farewell on her last day in Gainesville.",
+      "description": "A Gainesville, Florida icon who built a 37-year legacy of joy from a burger drive-thru discovers how much she meant to her community.",
       "poster": "https://image.tmdb.org/t/p/w500/ept9ZKHko1JbYPHEUxMK9cf6tzy.jpg",
       "background": "https://image.tmdb.org/t/p/original/juUyC5Ku9oWOjSskvE0MVmeaUAD.jpg"
     },
@@ -739,7 +832,7 @@
       "releaseInfo": "2026-11-24",
       "description": "Jake is an injured Navy SEAL who becomes a mentor for his shy, struggling nephew Marc. Using the principles of his military training, Jake teaches Marc how to be a Warrior Kid as he enters high school.",
       "poster": "https://image.tmdb.org/t/p/w500/atI81xXKNVah7PJFBo3aXqQKtnG.jpg",
-      "background": "https://image.tmdb.org/t/p/original/tF878APStScPbRUuse1VT3x7FgX.jpg"
+      "background": "https://image.tmdb.org/t/p/original/hKw8dqVdqNRIuBJUAjUkyaWEnvs.jpg"
     },
     {
       "id": "tt29611136",
@@ -1667,8 +1760,8 @@
       ],
       "releaseInfo": "2026-10-23",
       "description": "It’s nighttime in LA: a pill-addled screenwriter struggles with writer’s block; across town, two young drifters with a lost dog search for their stolen car.",
-      "poster": "https://image.tmdb.org/t/p/w500/fyRoKPsLIZc4vNfaHxbAmY3cbX1.jpg",
-      "background": "https://image.tmdb.org/t/p/original/zMZvyVa0jQ8Citp0JCwfQ9LqjUl.jpg"
+      "poster": "https://image.tmdb.org/t/p/w500/2eZwRvxLENG4QmawVCR48LlT3xL.jpg",
+      "background": "https://image.tmdb.org/t/p/original/nMr0MRxGQPQADYBM25RAwDQrk4B.jpg"
     },
     {
       "id": "tt49317723",
@@ -2100,7 +2193,7 @@
       "releaseInfo": "2026-10-10",
       "description": "The 2026 Money in the Bank, also promoted as Money in the Bank: New Orleans, is an upcoming professional wrestling premium live event produced by WWE. It will be the 17th annual Money in the Bank event and will take place on Saturday, October 10, 2026, in New Orleans, Louisiana. This will be the first Money in the Bank to be held in October, making it the latest scheduled Money in the Bank in a calendar year, and the first one to be held after SummerSlam.",
       "poster": "https://image.tmdb.org/t/p/w500/wRFDnH3XzwDKV9QU3DTYNU8XX2R.jpg",
-      "background": "https://image.tmdb.org/t/p/original/vdwmT1oZcDgkjvmyu7OYw1z6GYx.jpg"
+      "background": "https://image.tmdb.org/t/p/original/cBdvNr1kLHeuXlNjlnnJFscPA42.jpg"
     },
     {
       "id": "tt33214716",
@@ -2250,7 +2343,7 @@
       "releaseInfo": "2026-10-06",
       "description": "Fighting crime full-time as Spider-Man in a world that doesn't remember him—and the pressure of seeing his old friends move on without him—sparks a change in Peter Parker he may not have the power to control. But that transformation might also be the only thing that can stop a shocking new threat to the city and those he loves - a powerful villain no one can even see.",
       "poster": "https://image.tmdb.org/t/p/w500/bjiS5ipwxb9JFy3XRRN4OAilSeX.jpg",
-      "background": "https://image.tmdb.org/t/p/original/subj7knTn4DeS6KS7qI66EQKe9i.jpg"
+      "background": "https://image.tmdb.org/t/p/original/r08LxMJCbf1SiJIWeyH9aJmdqwC.jpg"
     },
     {
       "id": "tt4902012",
@@ -2794,7 +2887,7 @@
       ],
       "releaseInfo": "2026-09-15",
       "description": "A 19-year-old Anthony Bourdain travels to Provincetown and stumbles into the chaotic world of a restaurant kitchen, setting off a summer that will shape the course of his life.",
-      "poster": "https://image.tmdb.org/t/p/w500/uwZF5guNR5EnXkjIVTk4UPTVGiS.jpg",
+      "poster": "https://image.tmdb.org/t/p/w500/6k9I5gJioRFXLTs3KEDGOmyLM89.jpg",
       "background": "https://image.tmdb.org/t/p/original/uQvz6NdyhoWE6dMurFn0BriLIv9.jpg"
     },
     {
@@ -4475,6 +4568,21 @@
       "background": "https://image.tmdb.org/t/p/original/ouEdGbvYnhAnHJYLYDkISs3X9yJ.jpg"
     },
     {
+      "id": "tt28806833",
+      "imdb_id": "tt28806833",
+      "tmdb_id": 1744393,
+      "type": "movie",
+      "name": "Cruel Love",
+      "genres": [
+        "Thriller",
+        "Drama"
+      ],
+      "releaseInfo": "2026-07-09",
+      "description": "After falling in love with Ivan, a stranger who once helped her, Julia marries him, but his suspicious behavior soon threatens their happiness.",
+      "poster": "https://image.tmdb.org/t/p/w500/7kV1a5KUaeh9QYHwjiMqeymrYLG.jpg",
+      "background": "https://image.tmdb.org/t/p/original/T6vpaiIyZm756ZtKIiUYOL3o84.jpg"
+    },
+    {
       "id": "tt25274490",
       "imdb_id": "tt25274490",
       "tmdb_id": 1097699,
@@ -4712,7 +4820,7 @@
       "releaseInfo": "2026-06-30",
       "description": "A nightclub owner is on the verge of leaving his dangerous past behind for retirement with his girlfriend. When masked gunmen rob him and he finds himself squeezed by ruthless cartels, a mysterious newcomer arrives with an interest in buying the business. With danger closing in from all sides, he must navigate a deadly web of deception, power, and survival  -  where escape may no longer be an option.",
       "poster": "https://image.tmdb.org/t/p/w500/zlkeH0s7dDxcnuPcHBqAyXFUxqN.jpg",
-      "background": "https://image.tmdb.org/t/p/original/9Bv4Oki9u3aKZxDCNDcU4N2mttb.jpg"
+      "background": "https://image.tmdb.org/t/p/original/mDVnHFcxxUJC9TQFVeKh1TJNBzh.jpg"
     },
     {
       "id": "tt0023132",
@@ -5105,36 +5213,6 @@
       "description": "A young woman's hilariously confessional voicemails to her late sister are unknowingly redirected to a stranger, who begins to fall in love from afar.",
       "poster": "https://image.tmdb.org/t/p/w500/canZTWSxACSnAluir3dCtMxKpA1.jpg",
       "background": "https://image.tmdb.org/t/p/original/2WU6Y6aonzD6uAaCmNnEFlesxxJ.jpg"
-    },
-    {
-      "id": "tt43140112",
-      "imdb_id": "tt43140112",
-      "tmdb_id": 1716513,
-      "type": "movie",
-      "name": "Extreme Makeover: Homer Edition",
-      "genres": [
-        "Animation",
-        "Comedy"
-      ],
-      "releaseInfo": "2026-06-17",
-      "description": "Homer and Marge's fun couples' date night goes off the rails when Marge learns Homer left the kids unsupervised with only the doorbell camera as a babysitter. Frustrated with her imperfect husband, a tipsy Marge stirs up a trilogy of fantasies of a different Homer.",
-      "poster": "https://image.tmdb.org/t/p/w500/vim76mMXig00YRxN2iGYJASoGkP.jpg",
-      "background": "https://image.tmdb.org/t/p/original/4bW2662ZiJhJmK4IseCReVzgZ3C.jpg"
-    },
-    {
-      "id": "tt36958376",
-      "imdb_id": "tt36958376",
-      "tmdb_id": 1477317,
-      "type": "movie",
-      "name": "Your Fault: London",
-      "genres": [
-        "Romance",
-        "Drama"
-      ],
-      "releaseInfo": "2026-06-17",
-      "description": "Nick and Noah are both embarking on life-changing adventures that are threatening to pull them apart—Nick in business with his father and Noah starting a fresh chapter at Oxford University. Now living separate lives, and meeting new people, they find themselves entangled in temptations, rivalries, and betrayals and their bond is tested like never before. As secrets unravel and temptation rises, they must fight to hold onto each other—or risk losing everything.",
-      "poster": "https://image.tmdb.org/t/p/w500/nLxu237EJAisFCYKK48hN9Plobx.jpg",
-      "background": "https://image.tmdb.org/t/p/original/wQOhbCP6H8bO5ddlXDZT207orew.jpg"
     }
   ]
 }
