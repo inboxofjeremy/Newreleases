@@ -47,7 +47,7 @@
       "releaseInfo": "2026-12-21",
       "description": "Following the breakout success of the song 'I Can Only Imagine', MercyMe's Bart Millard is living the dream—sold-out arenas, a devoted fanbase, and a thriving career. But behind the spotlight, Bart's past threatens the family he's built, especially the fragile bond with his son Sam. When hopeful newcomer Tim Timmons joins the band for their biggest tour yet, he unknowingly brings a renewed gratitude to Bart's life through their unlikely friendship. Bart soon discovers that Tim carries hardships—and secrets—of his own, forcing him to face his past and repair his relationships with Sam and his wife Shannon before fame costs him what matters most.",
       "poster": "https://image.tmdb.org/t/p/w500/qYBCs9nBmdNCLduw5BTlendq89z.jpg",
-      "background": "https://image.tmdb.org/t/p/original/qHBnPZA3J6hSl9a3Q1JAQzDeo2L.jpg"
+      "background": "https://image.tmdb.org/t/p/original/swiSakxuCsfEsReLf6eX9h6RxRW.jpg"
     },
     {
       "id": "tt37957361",
@@ -246,7 +246,7 @@
       "releaseInfo": "2026-12-11",
       "description": "On one of the worst and wildest days of her life, single mom Joy fights to keep one little promise to her daughter.",
       "poster": "https://image.tmdb.org/t/p/w500/73tLeWhmuXxpLvAIkhvy94h5HQ.jpg",
-      "background": "https://image.tmdb.org/t/p/original/a1Vxv9ExM4LyyQukguWqlQrx8xe.jpg"
+      "background": "https://image.tmdb.org/t/p/original/rjZyftXMGmrMMxvbULQpacqhkSi.jpg"
     },
     {
       "id": "tt27541205",
@@ -293,6 +293,20 @@
       "description": "As America’s fight for independence begins, a young drummer boy, an enslaved woman, and a divided family search for freedom. Through battle and loss, music carries hope in a deeply human story of faith and forgiveness.",
       "poster": "https://image.tmdb.org/t/p/w500/bhjdgMm2fFrysSzVqv5RwRwIbVf.jpg",
       "background": "https://image.tmdb.org/t/p/original/5KF459N6jOfRV7kV9XV7ZQdCLKK.jpg"
+    },
+    {
+      "id": "tt39196105",
+      "imdb_id": "tt39196105",
+      "tmdb_id": 1601652,
+      "type": "movie",
+      "name": "The Baddest Speechwriter of All",
+      "genres": [
+        "Documentary"
+      ],
+      "releaseInfo": "2026-12-08",
+      "description": "Clarence B. Jones, Martin Luther King Jr.'s lawyer and speechwriter, reflects on his sacrifices for activism and the surprising truths of making history.",
+      "poster": "https://image.tmdb.org/t/p/w500/4rkG2U0OOauyiYLYsBdfuikLlWY.jpg",
+      "background": "https://image.tmdb.org/t/p/original/qogDW73YJ46rk4YvX35oeTWiDNN.jpg"
     },
     {
       "id": "tt35866986",
@@ -493,21 +507,6 @@
       "background": "https://image.tmdb.org/t/p/original/wfegr3ygaiVoajN6oazXVxpuj4F.jpg"
     },
     {
-      "id": "tt35995947",
-      "imdb_id": "tt35995947",
-      "tmdb_id": 1443151,
-      "type": "movie",
-      "name": "Double Trouble",
-      "genres": [
-        "Action",
-        "Comedy"
-      ],
-      "releaseInfo": "2026-12-01",
-      "description": "Two witty sisters in Vegas get tangled in a holiday heist and join forces with an ex-MI6 guard to outmaneuver a master thief and recover a diamond gauntlet before Christmas.",
-      "poster": "https://image.tmdb.org/t/p/w500/2ecp59fHPF5Uq6vRQ6CJtyx4iAp.jpg",
-      "background": "https://image.tmdb.org/t/p/original/Aar97k3eDCtrzWWx9RJJQqegWUi.jpg"
-    },
-    {
       "id": "tt28535715",
       "imdb_id": "tt28535715",
       "tmdb_id": 1255833,
@@ -565,6 +564,21 @@
       "description": "Officer Sandra Perron resigns from the Canadian military after a controversial photo surfaces. Adapting to civilian life amidst an investigation, she denies abuse allegations despite evidence suggesting mistreatment within her unit.",
       "poster": "https://image.tmdb.org/t/p/w500/gQRaEoRd1fv1A3orWOA9AdSrIjz.jpg",
       "background": "https://image.tmdb.org/t/p/original/sqsOmG3dTCFvzY14vDPiHkxyu4d.jpg"
+    },
+    {
+      "id": "tt35995947",
+      "imdb_id": "tt35995947",
+      "tmdb_id": 1443151,
+      "type": "movie",
+      "name": "Double Trouble",
+      "genres": [
+        "Action",
+        "Comedy"
+      ],
+      "releaseInfo": "2026-12-01",
+      "description": "Two witty sisters in Vegas get tangled in a holiday heist and join forces with an ex-MI6 guard to outmaneuver a master thief and recover a diamond gauntlet before Christmas.",
+      "poster": "https://image.tmdb.org/t/p/w500/2ecp59fHPF5Uq6vRQ6CJtyx4iAp.jpg",
+      "background": "https://image.tmdb.org/t/p/original/Aar97k3eDCtrzWWx9RJJQqegWUi.jpg"
     },
     {
       "id": "tt43677787",
@@ -1172,21 +1186,6 @@
       "description": "From comedy stardom to a criminal trial, inside voices and archive footage charts British comedian Russell Brand's meteoric rise and steep fall following allegations of sexual offences.",
       "poster": "https://image.tmdb.org/t/p/w500/rYhOUFkNRwD4ETV7BFcsID53yyi.jpg",
       "background": "https://image.tmdb.org/t/p/original/sdYU5S9SMWk9Wr3IMP0538k341l.jpg"
-    },
-    {
-      "id": "tt50880016",
-      "imdb_id": "tt50880016",
-      "tmdb_id": 1807995,
-      "type": "movie",
-      "name": "Postcards for Christmas",
-      "genres": [
-        "Romance",
-        "TV Movie"
-      ],
-      "releaseInfo": "2026-11-13",
-      "description": "Hannah Norton moves to Mistletoe Valley for the holidays to work at the post office alongside her best friend from college. She discovers that the post office is full of undeliverable mail, including several love letters from the same man. Hannah sets out to solve the mystery - with the help of Ford Montgomery, a DJ at a local radio station.",
-      "poster": "https://image.tmdb.org/t/p/w500/aC3i0Dnm3hEDKuqVnMVPbP76rRg.jpg",
-      "background": "https://image.tmdb.org/t/p/original/aZSp5uEKlPuMTTKn30ywMMCSBKr.jpg"
     },
     {
       "id": "tt38213251",
@@ -1841,6 +1840,20 @@
       "background": "https://image.tmdb.org/t/p/original/dK69ml1Y34MrEovK4ZyizRiWbEH.jpg"
     },
     {
+      "id": "tt48933405",
+      "imdb_id": "tt48933405",
+      "tmdb_id": 1795934,
+      "type": "movie",
+      "name": "Theo Von: I'm Doing Fine",
+      "genres": [
+        "Comedy"
+      ],
+      "releaseInfo": "2026-10-20",
+      "description": "Comedian and chart-topping podcaster Theo Von returns to Netflix with his third stand-up special and his first in five years. The comedian opens up about the wild world that raised him, from his back-road upbringing to acid-filled adventures, in this revealing stand-up hour.",
+      "poster": "https://image.tmdb.org/t/p/w500/vsi8ZKYKXmoQDFuZ9HJu92jrQei.jpg",
+      "background": "https://image.tmdb.org/t/p/original/15VQXwZNuWgNION6MKZ4CZzUlga.jpg"
+    },
+    {
       "id": "tt31457111",
       "imdb_id": "tt31457111",
       "tmdb_id": 1629356,
@@ -2404,7 +2417,7 @@
       "releaseInfo": "2026-10-06",
       "description": "Fighting crime full-time as Spider-Man in a world that doesn't remember him—and the pressure of seeing his old friends move on without him—sparks a change in Peter Parker he may not have the power to control. But that transformation might also be the only thing that can stop a shocking new threat to the city and those he loves - a powerful villain no one can even see.",
       "poster": "https://image.tmdb.org/t/p/w500/bjiS5ipwxb9JFy3XRRN4OAilSeX.jpg",
-      "background": "https://image.tmdb.org/t/p/original/r08LxMJCbf1SiJIWeyH9aJmdqwC.jpg"
+      "background": "https://image.tmdb.org/t/p/original/subj7knTn4DeS6KS7qI66EQKe9i.jpg"
     },
     {
       "id": "tt4902012",
