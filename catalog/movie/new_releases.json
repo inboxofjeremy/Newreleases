@@ -1,6 +1,22 @@
 {
   "metas": [
     {
+      "id": "tt36408401",
+      "imdb_id": "tt36408401",
+      "tmdb_id": 1457866,
+      "type": "movie",
+      "name": "THE FURTHER MIS-ADVENTURES OF CLIFF BOOTH",
+      "genres": [
+        "Thriller",
+        "Crime",
+        "Comedy"
+      ],
+      "releaseInfo": "2026-12-23",
+      "description": "Eight years after the events of Once Upon a Time in... Hollywood, Cliff Booth returns to a changing Los Angeles. Now working as a fixer in the shadows of the Hollywood studio system, Cliff finds himself entangled in a dangerous web of secrets, crimes and betrayals that will test everything he knows about loyalty and survival.",
+      "poster": "https://image.tmdb.org/t/p/w500/5jO6rhfethzH7xdWl6KCOxCNCzQ.jpg",
+      "background": "https://image.tmdb.org/t/p/original/kfbJCBrhrC7eoFVyx0npbvMD9So.jpg"
+    },
+    {
       "id": "tt2321555",
       "imdb_id": "tt2321555",
       "tmdb_id": 1117898,
@@ -81,6 +97,22 @@
       "background": "https://image.tmdb.org/t/p/original/fIasmgdkIAJVMrDsPtjVQJR8DsT.jpg"
     },
     {
+      "id": "tt17055444",
+      "imdb_id": "tt17055444",
+      "tmdb_id": 1461490,
+      "type": "movie",
+      "name": "Hershey",
+      "genres": [
+        "Drama",
+        "History",
+        "Romance"
+      ],
+      "releaseInfo": "2026-12-15",
+      "description": "Based on the life of Milton Hershey, founder of the iconic Hershey chocolate company. Milton's grit and determination to conquer the world of candy-making propel him from bankruptcy to monumental success, and the love of his life, Kitty, helps him build a legacy sweeter than any candy bar. But when Kitty falls ill, Milton’s wild optimism teeters on the edge of destruction, and she sparks an even bolder dream: to leave their fortune in the hands of America’s children in need.",
+      "poster": "https://image.tmdb.org/t/p/w500/ojd8Gu2bPsOzdMz6Ip5AYDu4Vki.jpg",
+      "background": "https://image.tmdb.org/t/p/original/mFAalGTR6PBJPPNbjVklMJ6OhSB.jpg"
+    },
+    {
       "id": "tt36482679",
       "imdb_id": "tt36482679",
       "tmdb_id": 1458099,
@@ -142,6 +174,21 @@
       "description": "A struggling actor with a partially paralyzed face and a speech impediment writes a script that a big movie studio wants to buy, but he refuses to sell it unless he gets to play the lead. Turning down an offer of life-changing money, he instead works for pennies to get the movie made with himself in the starring role.",
       "poster": "https://image.tmdb.org/t/p/w500/xE5tY3lppZUyG7WKKThsuYHuAHr.jpg",
       "background": "https://image.tmdb.org/t/p/original/1lnnjBCRLZzKRhQipK5zm61YkPe.jpg"
+    },
+    {
+      "id": "tt8760666",
+      "imdb_id": "tt8760666",
+      "tmdb_id": 1281195,
+      "type": "movie",
+      "name": "Truly Naked",
+      "genres": [
+        "Drama",
+        "Romance"
+      ],
+      "releaseInfo": "2026-12-15",
+      "description": "An introverted teen, who has only ever experienced sex through the lens while working for his father’s pornography business, must step out from behind the camera when a feisty classmate challenges him to embrace a real connection.",
+      "poster": "https://image.tmdb.org/t/p/w500/y23B9EnC0LDw8zMKlpXJauyLH7k.jpg",
+      "background": "https://image.tmdb.org/t/p/original/mN5HuZwSIueiA62F0LS3wBCFj55.jpg"
     },
     {
       "id": "tt42694116",
@@ -594,7 +641,7 @@
       ],
       "releaseInfo": "2026-11-27",
       "description": "Comedian Bobby Lee is releasing his first-ever hour-long stand-up comedy special, Bobby Lee: Finally, after more than 30 years in comedy.",
-      "poster": "https://image.tmdb.org/t/p/w500/ahQKkfWgg4mJv9hIZIdC4cXObSA.jpg",
+      "poster": "https://image.tmdb.org/t/p/w500/E1BbYcYdzmHiVvu2FXnBX0MLk1.jpg",
       "background": "https://image.tmdb.org/t/p/original/z9xWewzdJmH2ewuFcBkLywzAGyL.jpg"
     },
     {
@@ -688,7 +735,7 @@
       ],
       "releaseInfo": "2026-11-26",
       "description": "A rising college football star arrives in New York as a Heisman hopeful, but his visit takes a personal turn when he reconnects with his former high school sweetheart, who is focused on building a new life without him.",
-      "poster": "https://image.tmdb.org/t/p/w500/kAATwaStExqqeAWTEuC5xzdEGx4.jpg",
+      "poster": "https://image.tmdb.org/t/p/w500/aFJ06nRgATIASqUQQU8NROJy7ll.jpg",
       "background": "https://image.tmdb.org/t/p/original/504d0Q9TpwPFlCTIa4OY0F2DVX.jpg"
     },
     {
@@ -1001,7 +1048,7 @@
       ],
       "releaseInfo": "2026-11-18",
       "description": "When a no-nonsense bodyguard is assigned to protect a charming action star over the holidays, sparks fly, secrets unravel, and Christmas gets a whole lot more complicated.",
-      "poster": "https://image.tmdb.org/t/p/w500/mZcYrgNoEqmLexNiP3bcRHQc3NK.jpg",
+      "poster": "https://image.tmdb.org/t/p/w500/jqgeN5KDzk3HPUrQotXcKQHGq2M.jpg",
       "background": "https://image.tmdb.org/t/p/original/7s1ysyCATVEiDGLCRLWuC74U7K9.jpg"
     },
     {
@@ -1125,6 +1172,21 @@
       "description": "From comedy stardom to a criminal trial, inside voices and archive footage charts British comedian Russell Brand's meteoric rise and steep fall following allegations of sexual offences.",
       "poster": "https://image.tmdb.org/t/p/w500/rYhOUFkNRwD4ETV7BFcsID53yyi.jpg",
       "background": "https://image.tmdb.org/t/p/original/sdYU5S9SMWk9Wr3IMP0538k341l.jpg"
+    },
+    {
+      "id": "tt50880016",
+      "imdb_id": "tt50880016",
+      "tmdb_id": 1807995,
+      "type": "movie",
+      "name": "Postcards for Christmas",
+      "genres": [
+        "Romance",
+        "TV Movie"
+      ],
+      "releaseInfo": "2026-11-13",
+      "description": "Hannah Norton moves to Mistletoe Valley for the holidays to work at the post office alongside her best friend from college. She discovers that the post office is full of undeliverable mail, including several love letters from the same man. Hannah sets out to solve the mystery - with the help of Ford Montgomery, a DJ at a local radio station.",
+      "poster": "https://image.tmdb.org/t/p/w500/aC3i0Dnm3hEDKuqVnMVPbP76rRg.jpg",
+      "background": "https://image.tmdb.org/t/p/original/aZSp5uEKlPuMTTKn30ywMMCSBKr.jpg"
     },
     {
       "id": "tt38213251",
@@ -1434,7 +1496,7 @@
       "releaseInfo": "2026-11-03",
       "description": "After attending a workshop on how to write and sell a Hallmark movie, filmmaker John Wilson tries to use the same formula to sell a documentary about concrete.",
       "poster": "https://image.tmdb.org/t/p/w500/2GWR1g1VdUNnNpLh6XfAQ6LVfyd.jpg",
-      "background": "https://image.tmdb.org/t/p/original/dsyJUsyrl2rBiF0k9RpSKT2YQzL.jpg"
+      "background": "https://image.tmdb.org/t/p/original/xHGzc5F3Ofh8C8L67HsVKMR3pza.jpg"
     },
     {
       "id": "tt13609648",
@@ -1458,7 +1520,6 @@
       "type": "movie",
       "name": "Your Mother Your Mother Your Mother",
       "genres": [
-        "Drama",
         "Crime",
         "Thriller"
       ],
@@ -3910,6 +3971,24 @@
       "background": "https://image.tmdb.org/t/p/original/2xSg4ELiU3BAxHO2xVQjWxCMURJ.jpg"
     },
     {
+      "id": "tt32890033",
+      "imdb_id": "tt32890033",
+      "tmdb_id": 1315772,
+      "type": "movie",
+      "name": "Minions & Monsters",
+      "genres": [
+        "Adventure",
+        "Animation",
+        "Comedy",
+        "Family",
+        "Fantasy"
+      ],
+      "releaseInfo": "2026-08-11",
+      "description": "This is the rambunctious, ridiculous and totally true story of how the Minions conquered Hollywood, became movie stars, lost everything, unleashed monsters onto the world and then banded together to try and save the planet from the mayhem they had just created.",
+      "poster": "https://image.tmdb.org/t/p/w500/4LwvU9SZc8QQzW1X1FAPhNbXnEU.jpg",
+      "background": "https://image.tmdb.org/t/p/original/kkcwhgSFd81QDlXo8ytrpHPQjhy.jpg"
+    },
+    {
       "id": "tt14173636",
       "imdb_id": "tt14173636",
       "tmdb_id": 950028,
@@ -4640,7 +4719,7 @@
       "releaseInfo": "2026-07-07",
       "description": "After her mother's passing, 17-year-old Coley navigates new feelings of intimacy with Sonya in rural Oregon, where both girls must overcome their mutual uncertainties and self-doubt to embrace their connection.",
       "poster": "https://image.tmdb.org/t/p/w500/gbP30EOIwUW0HZY9BwQMTRrk8uX.jpg",
-      "background": "https://image.tmdb.org/t/p/original/hSdK33Mjsdfb8TpoUTI3A3OE3RO.jpg"
+      "background": "https://image.tmdb.org/t/p/original/f1L2n701wbcjlJ80vx9acAWLRdY.jpg"
     },
     {
       "id": "tt43438551",
