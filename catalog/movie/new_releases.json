@@ -566,21 +566,6 @@
       "background": "https://image.tmdb.org/t/p/original/sqsOmG3dTCFvzY14vDPiHkxyu4d.jpg"
     },
     {
-      "id": "tt35995947",
-      "imdb_id": "tt35995947",
-      "tmdb_id": 1443151,
-      "type": "movie",
-      "name": "Double Trouble",
-      "genres": [
-        "Action",
-        "Comedy"
-      ],
-      "releaseInfo": "2026-12-01",
-      "description": "Two witty sisters in Vegas get tangled in a holiday heist and join forces with an ex-MI6 guard to outmaneuver a master thief and recover a diamond gauntlet before Christmas.",
-      "poster": "https://image.tmdb.org/t/p/w500/2ecp59fHPF5Uq6vRQ6CJtyx4iAp.jpg",
-      "background": "https://image.tmdb.org/t/p/original/Aar97k3eDCtrzWWx9RJJQqegWUi.jpg"
-    },
-    {
       "id": "tt43677787",
       "imdb_id": "tt43677787",
       "tmdb_id": 1827764,
@@ -1305,6 +1290,21 @@
       "description": "In her debut hour-long stand-up special, Janelle James sounds off on body counts, bank accounts and why women should wrestle men.",
       "poster": "https://image.tmdb.org/t/p/w500/zjASMxUqsye6BKLbW78FA9d64Yy.jpg",
       "background": "https://image.tmdb.org/t/p/original/okmLf17lLDfAjJdFjizyblCphrj.jpg"
+    },
+    {
+      "id": "tt35995947",
+      "imdb_id": "tt35995947",
+      "tmdb_id": 1443151,
+      "type": "movie",
+      "name": "Double Trouble",
+      "genres": [
+        "Action",
+        "Comedy"
+      ],
+      "releaseInfo": "2026-11-10",
+      "description": "Two witty sisters in Vegas get tangled in a holiday heist and join forces with an ex-MI6 guard to outmaneuver a master thief and recover a diamond gauntlet before Christmas.",
+      "poster": "https://image.tmdb.org/t/p/w500/2ecp59fHPF5Uq6vRQ6CJtyx4iAp.jpg",
+      "background": "https://image.tmdb.org/t/p/original/Aar97k3eDCtrzWWx9RJJQqegWUi.jpg"
     },
     {
       "id": "tt7526136",
@@ -4672,7 +4672,7 @@
       "releaseInfo": "2026-07-09",
       "description": "After falling in love with Ivan, a stranger who once helped her, Julia marries him, but his suspicious behavior soon threatens their happiness.",
       "poster": "https://image.tmdb.org/t/p/w500/7kV1a5KUaeh9QYHwjiMqeymrYLG.jpg",
-      "background": "https://image.tmdb.org/t/p/original/T6vpaiIyZm756ZtKIiUYOL3o84.jpg"
+      "background": "https://image.tmdb.org/t/p/original/7tuvj7DwcSbQbEkRWpvnVf8seRc.jpg"
     },
     {
       "id": "tt25274490",
@@ -5202,109 +5202,6 @@
       "description": "A group of shoplifters take aim at a cutthroat fashion maven by stealing from her stores and reselling them at a lower price — what they call 'fashion-forward philanthropy'.",
       "poster": "https://image.tmdb.org/t/p/w500/4pNKIUFy7tkZiBx0rnSmG9ysRy.jpg",
       "background": "https://image.tmdb.org/t/p/original/2fuXHiUrCMp100jC6e4k2H222Jn.jpg"
-    },
-    {
-      "id": "tt43596160",
-      "imdb_id": "tt43596160",
-      "tmdb_id": 1716370,
-      "type": "movie",
-      "name": "7 Piano Sketches",
-      "genres": [
-        "Music"
-      ],
-      "releaseInfo": "2026-06-19",
-      "description": "A piano tuner wanders through the streets of New York after dark, seeking artistic inspiration. Sketchbook in hand, he observes the city’s lovers, mourners, and giant ants from afar. But when a twist of fate brings him face-to-face with a kindred spirit, he finds what he was looking for all along.",
-      "poster": "https://image.tmdb.org/t/p/w500/3FTym5kbJ8Qc9cpFSz3WxskK5nV.jpg",
-      "background": "https://image.tmdb.org/t/p/original/4eotBLPqMKZIfN4VyafhUkyxxHD.jpg"
-    },
-    {
-      "id": "tt42941113",
-      "imdb_id": "tt42941113",
-      "tmdb_id": 1712326,
-      "type": "movie",
-      "name": "Land of Wolves",
-      "genres": [
-        "Action",
-        "War"
-      ],
-      "releaseInfo": "2026-06-19",
-      "description": "When a covert rescue mission goes wrong, four former Navy SEALs are captured and thrown into an underground death match. Watched by depraved billionaires, they are forced to fight in a brutal tournament. With no weapons and no way out, the team must rely on their training and unbreakable bond to survive the bloody arena, dismantle the entire operation and reclaim their freedom.",
-      "poster": "https://image.tmdb.org/t/p/w500/znWUESPFa1QlvHii4Zc6d0pUxmH.jpg",
-      "background": "https://image.tmdb.org/t/p/original/FGjyKdJbrrqABr8x4ZwQLGrmbs.jpg"
-    },
-    {
-      "id": "tt42353154",
-      "imdb_id": "tt42353154",
-      "tmdb_id": 1593151,
-      "type": "movie",
-      "name": "Stepfather",
-      "genres": [
-        "Drama",
-        "Thriller"
-      ],
-      "releaseInfo": "2026-06-19",
-      "description": "After years of eradicating any family that falls short of perfection, Darnell believes his new wife Asia and her daughters might finally be the real deal. That is, until tensions rise and they uncover his deadly pattern. Now, getting rid of them won’t be as easy as he planned.",
-      "poster": "https://image.tmdb.org/t/p/w500/71VH6ZNAKioFSSvGEmVwk3Egnto.jpg",
-      "background": "https://image.tmdb.org/t/p/original/vFC87TKPZwPR7E7a8gkrYLSBkVR.jpg"
-    },
-    {
-      "id": "tt37899019",
-      "imdb_id": "tt37899019",
-      "tmdb_id": 1558796,
-      "type": "movie",
-      "name": "Never Change!",
-      "genres": [
-        "Comedy"
-      ],
-      "releaseInfo": "2026-06-19",
-      "description": "Nearly two decades after a devastating tornado abruptly cut their senior year short, a group of mid-30s adults must return to their hometown high school to complete their remaining requirements and finally graduate.",
-      "poster": "https://image.tmdb.org/t/p/w500/yuNToCHZyZybJQ89HSiAR91JEiI.jpg",
-      "background": "https://image.tmdb.org/t/p/original/bfJ2MvS4wixkQ7tQX0a87q1XYlE.jpg"
-    },
-    {
-      "id": "tt35309713",
-      "imdb_id": "tt35309713",
-      "tmdb_id": 1413976,
-      "type": "movie",
-      "name": "Citizen Vigilante",
-      "genres": [
-        "Crime",
-        "Action"
-      ],
-      "releaseInfo": "2026-06-19",
-      "description": "A man takes justice into his own hands, hunting down criminals. His vigilante crusade makes him a social media star but puts him at odds with the local police chief.",
-      "poster": "https://image.tmdb.org/t/p/w500/6LmJD3Wohe0g4U62wgi7RyJqfE4.jpg",
-      "background": "https://image.tmdb.org/t/p/original/zUninC7dOHfzwcgCqQMLQjlMtiy.jpg"
-    },
-    {
-      "id": "tt32150360",
-      "imdb_id": "tt32150360",
-      "tmdb_id": 1276013,
-      "type": "movie",
-      "name": "Color Book",
-      "genres": [
-        "Drama"
-      ],
-      "releaseInfo": "2026-06-19",
-      "description": "Following the passing of his wife, a devoted father is learning to raise his son with Down Syndrome as a single parent. While adjusting to their new reality, the two embark on a journey through Metro Atlanta to attend their first baseball game.",
-      "poster": "https://image.tmdb.org/t/p/w500/wQEVvXJpJL5ixw63Ir4ESbx9RYW.jpg",
-      "background": "https://image.tmdb.org/t/p/original/zBXfCaN0YQMyQppccsEn3q04Ka4.jpg"
-    },
-    {
-      "id": "tt10375624",
-      "imdb_id": "tt10375624",
-      "tmdb_id": 614945,
-      "type": "movie",
-      "name": "Voicemails for Isabelle",
-      "genres": [
-        "Romance",
-        "Comedy",
-        "Drama"
-      ],
-      "releaseInfo": "2026-06-19",
-      "description": "A young woman's hilariously confessional voicemails to her late sister are unknowingly redirected to a stranger, who begins to fall in love from afar.",
-      "poster": "https://image.tmdb.org/t/p/w500/canZTWSxACSnAluir3dCtMxKpA1.jpg",
-      "background": "https://image.tmdb.org/t/p/original/2WU6Y6aonzD6uAaCmNnEFlesxxJ.jpg"
     }
   ]
 }
