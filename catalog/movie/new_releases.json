@@ -97,6 +97,20 @@
       "background": "https://image.tmdb.org/t/p/original/fIasmgdkIAJVMrDsPtjVQJR8DsT.jpg"
     },
     {
+      "id": "tt38884617",
+      "imdb_id": "tt38884617",
+      "tmdb_id": 1559982,
+      "type": "movie",
+      "name": "Give Me Some Sugah",
+      "genres": [
+        "Drama"
+      ],
+      "releaseInfo": "2026-12-16",
+      "description": "A Chicago bakery owner is stunned by a miraculous discovery that challenges her to reclaim lost time, heal old wounds, and find purpose in the unexpected.",
+      "poster": "https://image.tmdb.org/t/p/w500/vMKcxhnR9ZLpJZLADFsFA7D6TP8.jpg",
+      "background": "https://image.tmdb.org/t/p/original/5XVXXqwh4hTQuumWzALn3R3Yf89.jpg"
+    },
+    {
       "id": "tt17055444",
       "imdb_id": "tt17055444",
       "tmdb_id": 1461490,
@@ -119,9 +133,9 @@
       "type": "movie",
       "name": "The Only Living Pickpocket in New York",
       "genres": [
-        "Crime",
         "Drama",
-        "Thriller"
+        "Thriller",
+        "Crime"
       ],
       "releaseInfo": "2026-12-15",
       "description": "Harry Lehman is an aging pickpocket who plies his trade with ever-diminishing returns in a drastically changed New York. Wallets stuffed with cash have been replaced by easily cancelled credit cards, and Harry struggles to make ends meet as he cares for his disabled wife, Rosie. When he unwittingly purloins and fences a valuable USB stick, Harry finds himself in a race against time to return the loot or face the rage of a vengeful crime family.",
@@ -767,6 +781,21 @@
       "background": "https://image.tmdb.org/t/p/original/rtrWdS4UrhqnH9wNEWOgrMBsmSa.jpg"
     },
     {
+      "id": "tmdb:1876373",
+      "tmdb_id": 1876373,
+      "type": "movie",
+      "name": "Marvel's Doctor Doom vs. The Avengers: Most Powerful Villain Yet!",
+      "genres": [
+        "Animation",
+        "Action",
+        "Science Fiction"
+      ],
+      "releaseInfo": "2026-11-24",
+      "description": "The Avengers – Hulk, Iron Man, Captain America, Thor, and Black Panther – go up against one of their most powerful foes yet: Doctor Doom! After mysterious run-ins with dinosaurs across New York City and robotic Doombots in Avengers Tower, the Fantastic Four's Invisible Woman reveals the culprit and explains Victor Von Doom's backstory. An epic superhero-vs-villain battle ensues in Latveria! Can the Avengers defeat Doctor Doom or are they... doomed?",
+      "poster": "https://image.tmdb.org/t/p/w500/8DBvNEIrieDpRiOJnHD7VIDgHIw.jpg",
+      "background": "https://image.tmdb.org/t/p/original/iqEDOvhCJsdfR56UbmonUUsz868.jpg"
+    },
+    {
       "id": "tt50828463",
       "imdb_id": "tt50828463",
       "tmdb_id": 1824177,
@@ -1079,7 +1108,7 @@
       "releaseInfo": "2026-11-17",
       "description": "Odysseus, the legendary King of Ithaca, embarks on a long and perilous journey home following the Trojan War. Throughout his voyage, he is forced to confront the whims of gods, mythological monsters, and trials that stretch both his cunning and his humanity to the breaking point.",
       "poster": "https://image.tmdb.org/t/p/w500/5rhTDKUhPYvpdQIijFIs5VoWsON.jpg",
-      "background": "https://image.tmdb.org/t/p/original/n3D2Lmwomtbc4SZFO8hLtLL0b5q.jpg"
+      "background": "https://image.tmdb.org/t/p/original/r57L2UBLPKcHdZQYg8tagv9XqK2.jpg"
     },
     {
       "id": "tt33184695",
@@ -1336,6 +1365,20 @@
       "description": "During World War I, a group of British miners are recruited to tunnel underneath no man's land and set bombs from below the German front in hopes of breaking the deadly stalemate of the Battle of Messines.",
       "poster": "https://image.tmdb.org/t/p/w500/cdr6n7CuOyexmLUTynRgT3QRQSc.jpg",
       "background": "https://image.tmdb.org/t/p/original/5DS1YPuxnl6LK53uZ6xMMJM291q.jpg"
+    },
+    {
+      "id": "tt50806490",
+      "imdb_id": "tt50806490",
+      "tmdb_id": 1820101,
+      "type": "movie",
+      "name": "The Invisible Horse: A Disney Holiday Short",
+      "genres": [
+        "Fantasy"
+      ],
+      "releaseInfo": "2026-11-09",
+      "description": "Just when Jack begins to think he’s too old for Christmas, he ends up befriending an invisible creature that reminds him of what makes Christmas so magical.",
+      "poster": "https://image.tmdb.org/t/p/w500/rYVMhHqWYwzuuNpWFp4LZwIg4fj.jpg",
+      "background": "https://image.tmdb.org/t/p/original/opl2UOLSj7IiHidHm9NuIj2usla.jpg"
     },
     {
       "id": "tt34385184",
@@ -2434,6 +2477,20 @@
       "background": "https://image.tmdb.org/t/p/original/bBlCqswxOBnj1HpolbGJv9qqtGs.jpg"
     },
     {
+      "id": "tt36981462",
+      "imdb_id": "tt36981462",
+      "tmdb_id": 1482938,
+      "type": "movie",
+      "name": "Union County",
+      "genres": [
+        "Drama"
+      ],
+      "releaseInfo": "2026-10-02",
+      "description": "Assigned to a county-mandated drug court program, Cody Parsons embarks on the tenuous journey toward recovery amid the opioid epidemic in rural Ohio.",
+      "poster": "https://image.tmdb.org/t/p/w500/1HW5lVwsuLo6CHW3i9Cm240jLL2.jpg",
+      "background": "https://image.tmdb.org/t/p/original/xrSKUFhwZ6eughI0fYtLUFjnOLc.jpg"
+    },
+    {
       "id": "tt36429458",
       "imdb_id": "tt36429458",
       "tmdb_id": 1458857,
@@ -2815,6 +2872,20 @@
       "description": "Two rock-bottom drivers transport a wealthy teen to rehab, but their simple job spirals into a chaotic journey of drugs, danger, and crime as their passenger derails their plans.",
       "poster": "https://image.tmdb.org/t/p/w500/l1JFNC1SdgyXVr7BaD5ehaYBvOC.jpg",
       "background": "https://image.tmdb.org/t/p/original/lneqlgbg3XUjNaeGYk8arhgzczo.jpg"
+    },
+    {
+      "id": "tt16478058",
+      "imdb_id": "tt16478058",
+      "tmdb_id": 1514863,
+      "type": "movie",
+      "name": "Best of the Best",
+      "genres": [
+        "Comedy"
+      ],
+      "releaseInfo": "2026-09-18",
+      "description": "Two childhood besties join UCLA's competitive Bollywood-fusion dance team, only to find the road to the US championships is fiercer than they imagined.",
+      "poster": "https://image.tmdb.org/t/p/w500/9soOjsZ91vtMzypK2F3MC378JI5.jpg",
+      "background": "https://image.tmdb.org/t/p/original/5m1j7Wibh3HnZq5QHm97v8dI3GH.jpg"
     },
     {
       "id": "tt41007422",
