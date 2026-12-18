@@ -17,6 +17,21 @@
       "background": "https://image.tmdb.org/t/p/original/kfbJCBrhrC7eoFVyx0npbvMD9So.jpg"
     },
     {
+      "id": "tt38058097",
+      "imdb_id": "tt38058097",
+      "tmdb_id": 1585239,
+      "type": "movie",
+      "name": "Club Kid",
+      "genres": [
+        "Comedy",
+        "Drama"
+      ],
+      "releaseInfo": "2026-12-22",
+      "description": "A hard-partying New York City club promoter sees his whirlwind lifestyle upended by the arrival of the 10-year-old son he never knew he had.",
+      "poster": "https://image.tmdb.org/t/p/w500/o1qMU0ZB5XDX8IXJFFu3AkhOqjh.jpg",
+      "background": "https://image.tmdb.org/t/p/original/m5zcXuV4qR9fBgXjPndLIPOcasF.jpg"
+    },
+    {
       "id": "tt2321555",
       "imdb_id": "tt2321555",
       "tmdb_id": 1117898,
