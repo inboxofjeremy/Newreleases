@@ -124,7 +124,7 @@
       "releaseInfo": "2026-12-18",
       "description": "In Metropia, a gigantic city in an alternate future as seen from 1939, private eye Raymond Gunn is drawn into a case involving aliens, murder and a multimedia star named Venus Nova.",
       "poster": "https://image.tmdb.org/t/p/w500/rpP29aOKpHy1FhX8OZQdUICEs2j.jpg",
-      "background": "https://image.tmdb.org/t/p/original/fIasmgdkIAJVMrDsPtjVQJR8DsT.jpg"
+      "background": "https://image.tmdb.org/t/p/original/hhBoWDKmq9u8V2qi0Rtm3XGiydn.jpg"
     },
     {
       "id": "tt51547873",
@@ -216,7 +216,7 @@
       "releaseInfo": "2026-12-15",
       "description": "Two brothers become entangled in a scheme that turns out to be too good to be true. As they try to navigate their way through the dangerous world of the Russian mafia, family bonds begin to fray with life-altering consequences.",
       "poster": "https://image.tmdb.org/t/p/w500/p6oLmq5KmuWY6uRXBQBL2q30jia.jpg",
-      "background": "https://image.tmdb.org/t/p/original/7QshsnWS3NIZp60qMgcYm1C6dxm.jpg"
+      "background": "https://image.tmdb.org/t/p/original/rtnb10BltqPY1p1WFPMhy4tQNzr.jpg"
     },
     {
       "id": "tt11995650",
@@ -247,6 +247,21 @@
       "description": "An introverted teen, who has only ever experienced sex through the lens while working for his father’s pornography business, must step out from behind the camera when a feisty classmate challenges him to embrace a real connection.",
       "poster": "https://image.tmdb.org/t/p/w500/y23B9EnC0LDw8zMKlpXJauyLH7k.jpg",
       "background": "https://image.tmdb.org/t/p/original/mN5HuZwSIueiA62F0LS3wBCFj55.jpg"
+    },
+    {
+      "id": "tt13652154",
+      "imdb_id": "tt13652154",
+      "tmdb_id": 1241052,
+      "type": "movie",
+      "name": "Mouse",
+      "genres": [
+        "Drama",
+        "Comedy"
+      ],
+      "releaseInfo": "2026-12-15",
+      "description": "When an introverted high-schooler's life is suddenly upended at the start of the summer, she forms unexpected bonds while navigating the fraught, fragile, and often funny stages of grief.",
+      "poster": "https://image.tmdb.org/t/p/w500/1tbzK7hRU0ZBGfausD5xEZHp9ju.jpg",
+      "background": "https://image.tmdb.org/t/p/original/uzDm9yII1ex9ChMh5bydUKkqIa0.jpg"
     },
     {
       "id": "tt42694116",
@@ -317,7 +332,7 @@
       ],
       "releaseInfo": "2026-12-11",
       "description": "As advanced dementia erodes an older woman's ability to communicate her inner life, her husband and daughter struggle to act in her best interests, navigating love and the fragile boundaries between care, protection and autonomy.",
-      "poster": "https://image.tmdb.org/t/p/w500/i9EQdDVMnV6YROJmu1Vw3PNC6HB.jpg",
+      "poster": "https://image.tmdb.org/t/p/w500/ueYawr1nldKchzyP8Q9KJpn31SK.jpg",
       "background": "https://image.tmdb.org/t/p/original/308iVAhH5ByQb0wvaJmY3o79apn.jpg"
     },
     {
@@ -825,7 +840,8 @@
       "background": "https://image.tmdb.org/t/p/original/nfcXn5yvBejpbljQIBrTlOMQZoC.jpg"
     },
     {
-      "id": "tmdb:1876373",
+      "id": "tt53055982",
+      "imdb_id": "tt53055982",
       "tmdb_id": 1876373,
       "type": "movie",
       "name": "Marvel's Doctor Doom vs. The Avengers: Most Powerful Villain Yet!",
