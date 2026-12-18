@@ -1,6 +1,21 @@
 {
   "metas": [
     {
+      "id": "tt37304295",
+      "imdb_id": "tt37304295",
+      "tmdb_id": 1437696,
+      "type": "movie",
+      "name": "Fatherland",
+      "genres": [
+        "Drama",
+        "History"
+      ],
+      "releaseInfo": "2026-12-25",
+      "description": "In 1949, German writer Thomas Mann and his daughter Erika embark on a road trip across a Germany in ruins, from US-dominated Frankfurt to Soviet-controlled Weimar.",
+      "poster": "https://image.tmdb.org/t/p/w500/oNejN1l69nBF8LdQwy5FkAQZT44.jpg",
+      "background": "https://image.tmdb.org/t/p/original/zKoBjLggS4v22a9ZiCvmLaZrht7.jpg"
+    },
+    {
       "id": "tt36408401",
       "imdb_id": "tt36408401",
       "tmdb_id": 1457866,
@@ -76,7 +91,7 @@
       ],
       "releaseInfo": "2026-12-18",
       "description": "A \"controlled” avalanche blast goes terribly wrong, and environmental officer Martia and her family find themselves trapped under the ice in a crashed cable car. Battling their wounds, the cold, and inner demons, they soon learn that, just as bad as they want out, something wants in.",
-      "poster": "https://image.tmdb.org/t/p/w500/bo0H9q5bKJNmdmx1dupzuOQQrir.jpg",
+      "poster": "https://image.tmdb.org/t/p/w500/uevDoRZNE6mcJnIPCj9xfDUaB8.jpg",
       "background": "https://image.tmdb.org/t/p/original/fiMhHTj1BcYBdM15hRLbSNg3hBs.jpg"
     },
     {
@@ -110,6 +125,20 @@
       "description": "In Metropia, a gigantic city in an alternate future as seen from 1939, private eye Raymond Gunn is drawn into a case involving aliens, murder and a multimedia star named Venus Nova.",
       "poster": "https://image.tmdb.org/t/p/w500/rpP29aOKpHy1FhX8OZQdUICEs2j.jpg",
       "background": "https://image.tmdb.org/t/p/original/fIasmgdkIAJVMrDsPtjVQJR8DsT.jpg"
+    },
+    {
+      "id": "tt51547873",
+      "imdb_id": "tt51547873",
+      "tmdb_id": 1831555,
+      "type": "movie",
+      "name": "A Deadly Affair: The Pamela Smart Story",
+      "genres": [
+        "Documentary"
+      ],
+      "releaseInfo": "2026-12-16",
+      "description": "When Pamela Smart's husband is murdered, her relationship with a teenage student becomes central to a case that grips the nation.",
+      "poster": "https://image.tmdb.org/t/p/w500/4m2ZAKU3FBRHVjsjnDhZPF9FSZv.jpg",
+      "background": "https://image.tmdb.org/t/p/original/b8m1SMVRT6GgKwXfmPQ8i2Cm9xN.jpg"
     },
     {
       "id": "tt38884617",
@@ -304,7 +333,7 @@
       ],
       "releaseInfo": "2026-12-09",
       "description": "Teenage Buster Moon directs a spectacular high school holiday concert, then works tirelessly to take the girl of his dreams and the star of his show to an exclusive dance-off. But an evening he imagined as a perfect first date turns into a painful public humiliation.",
-      "poster": "https://image.tmdb.org/t/p/w500/kDSK6gv47Z4WbZNqyZ5gSsM9lvb.jpg",
+      "poster": "https://image.tmdb.org/t/p/w500/xGGzqJosYVNP9wNwaz5j4J61OPc.jpg",
       "background": "https://image.tmdb.org/t/p/original/5tjugOHNlHX3JHew207GG044nsJ.jpg"
     },
     {
@@ -793,7 +822,7 @@
       "releaseInfo": "2026-11-25",
       "description": "In the aftermath of Pearl Harbor, four college football stars enlist in the US Marines, discovering the strength of brotherhood and the cost of war.",
       "poster": "https://image.tmdb.org/t/p/w500/wf5oOf7Em9bBoXniXiXvnGtZ6qs.jpg",
-      "background": "https://image.tmdb.org/t/p/original/rtrWdS4UrhqnH9wNEWOgrMBsmSa.jpg"
+      "background": "https://image.tmdb.org/t/p/original/nfcXn5yvBejpbljQIBrTlOMQZoC.jpg"
     },
     {
       "id": "tmdb:1876373",
@@ -922,7 +951,7 @@
       "releaseInfo": "2026-11-24",
       "description": "Jake is an injured Navy SEAL who becomes a mentor for his shy, struggling nephew Marc. Using the principles of his military training, Jake teaches Marc how to be a Warrior Kid as he enters high school.",
       "poster": "https://image.tmdb.org/t/p/w500/atI81xXKNVah7PJFBo3aXqQKtnG.jpg",
-      "background": "https://image.tmdb.org/t/p/original/hKw8dqVdqNRIuBJUAjUkyaWEnvs.jpg"
+      "background": "https://image.tmdb.org/t/p/original/vOByLZRhCIIItlSlCT7bYbI9MYL.jpg"
     },
     {
       "id": "tt29611136",
@@ -1965,7 +1994,7 @@
       ],
       "releaseInfo": "2026-10-20",
       "description": "New York-based independent investigative journalist Amy Goodman has been reporting from hotspots around the world for decades: from East Timor to Morocco, Nigeria, and Gaza, and closer to home during 9/11 and the Iraq War. Goodman and a small group of colleagues present the daily online, TV, and radio news program Democracy Now!, which has been on the air since 1996 with no government funding, thanks to contributions from donors, foundations, and news consumers.",
-      "poster": "https://image.tmdb.org/t/p/w500/d7SqbT4URKiw1zmmZBSy0aTzD50.jpg",
+      "poster": "https://image.tmdb.org/t/p/w500/k2ErhhkdIcvdZpb0WbKhjBZWQi0.jpg",
       "background": "https://image.tmdb.org/t/p/original/3BJhWB2HAiMRbgYUEMA86Pf0By7.jpg"
     },
     {
@@ -2840,38 +2869,6 @@
       "description": "Four lifelong friends realize that somewhere between careers, relationships, families, and everyday responsibilities, they’ve forgotten how to take care of themselves and each other. Burned out and overdue for a break, the women escape to a luxury spa retreat for an unforgettable weekend dedicated to fun, laughter, and a lot of really bad decisions.",
       "poster": "https://image.tmdb.org/t/p/w500/uhx4YjT9YbSxrKVE7GWJdjI412J.jpg",
       "background": "https://image.tmdb.org/t/p/original/ftFf9sfJq69xJ0AuiaIuDKBtfzg.jpg"
-    },
-    {
-      "id": "tt12446086",
-      "imdb_id": "tt12446086",
-      "tmdb_id": 843352,
-      "type": "movie",
-      "name": "Legend of the White Dragon",
-      "genres": [
-        "Action",
-        "Fantasy",
-        "Science Fiction"
-      ],
-      "releaseInfo": "2026-09-22",
-      "description": "Forced to hide in the shadows, fugitive hero Erik Reed must clear his name to reunite with his family. Standing in his way is a mysterious villain obsessed with destroying the White Dragon for good.",
-      "poster": "https://image.tmdb.org/t/p/w500/k0L5ZQP4PjdNziVGvcOeaihXyCc.jpg",
-      "background": "https://image.tmdb.org/t/p/original/iBfpVJCn2nKSkuWjv1Wp4GTiqoG.jpg"
-    },
-    {
-      "id": "tt8820258",
-      "imdb_id": "tt8820258",
-      "tmdb_id": 675871,
-      "type": "movie",
-      "name": "Super Troopers 3",
-      "genres": [
-        "Comedy",
-        "Crime",
-        "Mystery"
-      ],
-      "releaseInfo": "2026-09-22",
-      "description": "When Farva’s wildly over-the-top Indian engagement to Thorny’s sister spirals into chaos, the Super Troopers must navigate Thorny’s schemes to break up the relationship, while trying to crack a pernicious new drug ring  — all to save the day and maybe the wedding itself.",
-      "poster": "https://image.tmdb.org/t/p/w500/VVU42nqsEmUtFpH1d9MHj5BIpF.jpg",
-      "background": "https://image.tmdb.org/t/p/original/riezFXKrSq1XNnRLJi3AKIwEV8d.jpg"
     },
     {
       "id": "tt6628920",
@@ -4462,7 +4459,7 @@
       ],
       "releaseInfo": "2026-07-22",
       "description": "A string of threatening emails escalates into a revenge plot involving a newly married US marshal and his ex-girlfriend.",
-      "poster": "https://image.tmdb.org/t/p/w500/9CmyFXKqQRVbGGxyJE6kp7fhrHa.jpg",
+      "poster": "https://image.tmdb.org/t/p/w500/bKrqQGLlIM8qjCjWhHTg6AhrlsY.jpg",
       "background": "https://image.tmdb.org/t/p/original/c3hLMqh2QqJd7m1ar6rxw9eio35.jpg"
     },
     {
@@ -4671,7 +4668,7 @@
       ],
       "releaseInfo": "2026-07-10",
       "description": "Never-before-seen footage and survivor accounts trace the 2012 shipwreck of a luxury cruise and the disaster that ensued, in this immersive documentary.",
-      "poster": "https://image.tmdb.org/t/p/w500/z9z9e5HgOTPuFVIVhxnHnbk89U2.jpg",
+      "poster": "https://image.tmdb.org/t/p/w500/v7QUXg1wLng3t6NSpt1zgdZxsuK.jpg",
       "background": "https://image.tmdb.org/t/p/original/n6TYhOl8NYSoIl8q6dI16IZiodB.jpg"
     },
     {
@@ -4685,7 +4682,7 @@
       ],
       "releaseInfo": "2026-07-10",
       "description": "A struggling filmmaker’s opportunity collides with chaos and compromise when Sharknado’s notorious studio, The Asylum, invites him to direct a \"mockbuster.\"",
-      "poster": "https://image.tmdb.org/t/p/w500/inH9HxbtPFZcUYcTI4AkCNOOxpx.jpg",
+      "poster": "https://image.tmdb.org/t/p/w500/wcjyHnvWtohsGrZHcNTEBwO2ooY.jpg",
       "background": "https://image.tmdb.org/t/p/original/jPHnzX5YzhkxMM46pmUYUrqzzjT.jpg"
     },
     {
@@ -4969,7 +4966,7 @@
       ],
       "releaseInfo": "2026-06-30",
       "description": "A nightclub owner is on the verge of leaving his dangerous past behind for retirement with his girlfriend. When masked gunmen rob him and he finds himself squeezed by ruthless cartels, a mysterious newcomer arrives with an interest in buying the business. With danger closing in from all sides, he must navigate a deadly web of deception, power, and survival  -  where escape may no longer be an option.",
-      "poster": "https://image.tmdb.org/t/p/w500/zlkeH0s7dDxcnuPcHBqAyXFUxqN.jpg",
+      "poster": "https://image.tmdb.org/t/p/w500/5y3ku1fN3CvuogIUnMszjr9zDRM.jpg",
       "background": "https://image.tmdb.org/t/p/original/mDVnHFcxxUJC9TQFVeKh1TJNBzh.jpg"
     },
     {
@@ -5212,38 +5209,6 @@
       "description": "A young woman, desperate to leave her small town, runs away with a charming con man, embarking on a crime and passion-filled journey through the Southeast to find her estranged mother.",
       "poster": "https://image.tmdb.org/t/p/w500/9Jkylw7Y5NQyi7C8IwXLBvVSrH2.jpg",
       "background": "https://image.tmdb.org/t/p/original/5dE3rixgMUTXOQLuO3zya4zSFav.jpg"
-    },
-    {
-      "id": "tt32166005",
-      "imdb_id": "tt32166005",
-      "tmdb_id": 1285951,
-      "type": "movie",
-      "name": "Chapter 51",
-      "genres": [
-        "Comedy",
-        "Crime",
-        "Mystery"
-      ],
-      "releaseInfo": "2026-06-23",
-      "description": "An elusive serial killer known as the Hollywood Killer turns a high-profile film production into a grisly crime scene, murdering three actresses and casting a dark shadow over the troubled project. As fear, speculation, and chaos spread behind the cameras, the production becomes forever linked to a case that shocks Hollywood and remains unresolved. Years later, former FBI agent Thomas Scott reopens the cold case, revisiting the events surrounding the murders and uncovering secrets that refuse to stay buried.",
-      "poster": "https://image.tmdb.org/t/p/w500/4EDvc5HG5f3PvRQp5DEnNAmsD5S.jpg",
-      "background": "https://image.tmdb.org/t/p/original/pZnl9VSYnsYLc0jg0Mk7d0LQG1E.jpg"
-    },
-    {
-      "id": "tt32267691",
-      "imdb_id": "tt32267691",
-      "tmdb_id": 1284016,
-      "type": "movie",
-      "name": "Power Ballad",
-      "genres": [
-        "Comedy",
-        "Music",
-        "Drama"
-      ],
-      "releaseInfo": "2026-06-23",
-      "description": "When Rick, a past-his-prime wedding singer, meets fading boy-band star Danny during a gig, the two bond over music and a late-night jam session. But when Danny turns one of Rick’s songs into the hit that reignites his career, Rick sets out to reclaim the recognition he believes he deserves - even if it means risking everything he cares about.",
-      "poster": "https://image.tmdb.org/t/p/w500/sGgX2K0SJqw90Ju8TONdhDVwlzT.jpg",
-      "background": "https://image.tmdb.org/t/p/original/euUEDjof7fVX2t3nYFvLLN9ADK2.jpg"
     },
     {
       "id": "tt30827810",
