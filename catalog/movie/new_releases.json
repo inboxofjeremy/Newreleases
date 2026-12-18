@@ -2871,6 +2871,38 @@
       "background": "https://image.tmdb.org/t/p/original/ftFf9sfJq69xJ0AuiaIuDKBtfzg.jpg"
     },
     {
+      "id": "tt12446086",
+      "imdb_id": "tt12446086",
+      "tmdb_id": 843352,
+      "type": "movie",
+      "name": "Legend of the White Dragon",
+      "genres": [
+        "Action",
+        "Fantasy",
+        "Science Fiction"
+      ],
+      "releaseInfo": "2026-09-22",
+      "description": "Forced to hide in the shadows, fugitive hero Erik Reed must clear his name to reunite with his family. Standing in his way is a mysterious villain obsessed with destroying the White Dragon for good.",
+      "poster": "https://image.tmdb.org/t/p/w500/k0L5ZQP4PjdNziVGvcOeaihXyCc.jpg",
+      "background": "https://image.tmdb.org/t/p/original/iBfpVJCn2nKSkuWjv1Wp4GTiqoG.jpg"
+    },
+    {
+      "id": "tt8820258",
+      "imdb_id": "tt8820258",
+      "tmdb_id": 675871,
+      "type": "movie",
+      "name": "Super Troopers 3",
+      "genres": [
+        "Comedy",
+        "Crime",
+        "Mystery"
+      ],
+      "releaseInfo": "2026-09-22",
+      "description": "When Farva’s wildly over-the-top Indian engagement to Thorny’s sister spirals into chaos, the Super Troopers must navigate Thorny’s schemes to break up the relationship, while trying to crack a pernicious new drug ring  — all to save the day and maybe the wedding itself.",
+      "poster": "https://image.tmdb.org/t/p/w500/VVU42nqsEmUtFpH1d9MHj5BIpF.jpg",
+      "background": "https://image.tmdb.org/t/p/original/riezFXKrSq1XNnRLJi3AKIwEV8d.jpg"
+    },
+    {
       "id": "tt6628920",
       "imdb_id": "tt6628920",
       "tmdb_id": 445466,
@@ -3311,7 +3343,7 @@
       "releaseInfo": "2026-09-04",
       "description": "An unexploded WWII bomb is discovered on a busy construction site in the centre of London. Chaos ensues as the military and police begin a mass evacuation against a ticking clock.",
       "poster": "https://image.tmdb.org/t/p/w500/oMFdQE5hMJ9JjhNORegwTo0GKmh.jpg",
-      "background": "https://image.tmdb.org/t/p/original/8wIaBCeGv3UhIn5CJOWQGHT1Cif.jpg"
+      "background": "https://image.tmdb.org/t/p/original/edQ6H75xr7yrtgDY8YBAtDY2mhg.jpg"
     },
     {
       "id": "tt0368226",
@@ -5211,6 +5243,38 @@
       "background": "https://image.tmdb.org/t/p/original/5dE3rixgMUTXOQLuO3zya4zSFav.jpg"
     },
     {
+      "id": "tt32166005",
+      "imdb_id": "tt32166005",
+      "tmdb_id": 1285951,
+      "type": "movie",
+      "name": "Chapter 51",
+      "genres": [
+        "Comedy",
+        "Crime",
+        "Mystery"
+      ],
+      "releaseInfo": "2026-06-23",
+      "description": "An elusive serial killer known as the Hollywood Killer turns a high-profile film production into a grisly crime scene, murdering three actresses and casting a dark shadow over the troubled project. As fear, speculation, and chaos spread behind the cameras, the production becomes forever linked to a case that shocks Hollywood and remains unresolved. Years later, former FBI agent Thomas Scott reopens the cold case, revisiting the events surrounding the murders and uncovering secrets that refuse to stay buried.",
+      "poster": "https://image.tmdb.org/t/p/w500/4EDvc5HG5f3PvRQp5DEnNAmsD5S.jpg",
+      "background": "https://image.tmdb.org/t/p/original/pZnl9VSYnsYLc0jg0Mk7d0LQG1E.jpg"
+    },
+    {
+      "id": "tt32267691",
+      "imdb_id": "tt32267691",
+      "tmdb_id": 1284016,
+      "type": "movie",
+      "name": "Power Ballad",
+      "genres": [
+        "Comedy",
+        "Music",
+        "Drama"
+      ],
+      "releaseInfo": "2026-06-23",
+      "description": "When Rick, a past-his-prime wedding singer, meets fading boy-band star Danny during a gig, the two bond over music and a late-night jam session. But when Danny turns one of Rick’s songs into the hit that reignites his career, Rick sets out to reclaim the recognition he believes he deserves - even if it means risking everything he cares about.",
+      "poster": "https://image.tmdb.org/t/p/w500/sGgX2K0SJqw90Ju8TONdhDVwlzT.jpg",
+      "background": "https://image.tmdb.org/t/p/original/euUEDjof7fVX2t3nYFvLLN9ADK2.jpg"
+    },
+    {
       "id": "tt30827810",
       "imdb_id": "tt30827810",
       "tmdb_id": 1227877,
@@ -5225,6 +5289,20 @@
       "description": "A group of shoplifters take aim at a cutthroat fashion maven by stealing from her stores and reselling them at a lower price — what they call 'fashion-forward philanthropy'.",
       "poster": "https://image.tmdb.org/t/p/w500/4pNKIUFy7tkZiBx0rnSmG9ysRy.jpg",
       "background": "https://image.tmdb.org/t/p/original/2fuXHiUrCMp100jC6e4k2H222Jn.jpg"
+    },
+    {
+      "id": "tt28682462",
+      "imdb_id": "tt28682462",
+      "tmdb_id": 1166599,
+      "type": "movie",
+      "name": "Love Is the Monster",
+      "genres": [
+        "Thriller"
+      ],
+      "releaseInfo": "2026-06-23",
+      "description": "A couple, Ana and Justin, rocked by infidelity, attend an exclusive couples retreat in Finland, under the golden rays of the summer’s midnight sun. They join other couples from other parts of the world to experience the transformative teachings of the shaman and healer, Tiina, inspired by the ancient Finnish goddess of love and fertility, Lempo. But the idyllic setting soon takes a turn...",
+      "poster": "https://image.tmdb.org/t/p/w500/94Y2I0LtJMuhThumYU4n22muE2e.jpg",
+      "background": "https://image.tmdb.org/t/p/original/94Tw82saLN9sNaYetsGqwsnm66R.jpg"
     }
   ]
 }
