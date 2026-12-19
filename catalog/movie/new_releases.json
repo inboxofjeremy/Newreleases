@@ -107,7 +107,7 @@
       "releaseInfo": "2026-12-18",
       "description": "In 1960, Fidel Castro comes to America to speak at the UN. He is invited by Malcolm X to stay in Harlem at the famous Hotel Theresa. Unsure of his intentions, the FBI, CIA and the Mafia, all attempt to eliminate him by any means necessary.",
       "poster": "https://image.tmdb.org/t/p/w500/pxiUYMlevGn56mnfPqfADdvo9ab.jpg",
-      "background": "https://image.tmdb.org/t/p/original/ilTcnOBtYq5M7gMrVKvQHNitkOq.jpg"
+      "background": "https://image.tmdb.org/t/p/original/nsmQDtAYtpICyaTR7cglWXHL4eZ.jpg"
     },
     {
       "id": "tt18270542",
@@ -183,7 +183,7 @@
       ],
       "releaseInfo": "2026-12-15",
       "description": "Harry Lehman is an aging pickpocket who plies his trade with ever-diminishing returns in a drastically changed New York. Wallets stuffed with cash have been replaced by easily cancelled credit cards, and Harry struggles to make ends meet as he cares for his disabled wife, Rosie. When he unwittingly purloins and fences a valuable USB stick, Harry finds himself in a race against time to return the loot or face the rage of a vengeful crime family.",
-      "poster": "https://image.tmdb.org/t/p/w500/pNdB9va2AEPQe9UfhKAdIt8nus9.jpg",
+      "poster": "https://image.tmdb.org/t/p/w500/zNh3rksFBTAGC426LBTwQlhehdB.jpg",
       "background": "https://image.tmdb.org/t/p/original/oahXjJ0UxnkJthITntGMrXVXQsJ.jpg"
     },
     {
@@ -394,7 +394,7 @@
       ],
       "releaseInfo": "2026-12-08",
       "description": "A crew of social media-savvy bank robbers broadcasts their daring heists, unaware that their growing viral fame has put them in the crosshairs of a veteran FBI agent and a brilliant software engineer. Despite the unlikely duo closing in, the crime ring pushes past their limits, putting everything on the line for their most ambitious heist yet.",
-      "poster": "https://image.tmdb.org/t/p/w500/ifYDZkr2qkHFz87TNVvlxajOxl5.jpg",
+      "poster": "https://image.tmdb.org/t/p/w500/8sMzu56Nok5WlEXCRdflEgshYQO.jpg",
       "background": "https://image.tmdb.org/t/p/original/u8pxIGImNTfTFscsBuAxru7HMSF.jpg"
     },
     {
@@ -1538,7 +1538,7 @@
       ],
       "releaseInfo": "2026-11-04",
       "description": "When a medical emergency pulls the Goss family apart, determined dog Winstead will do all he can to bring his humans back together before Christmas Eve.",
-      "poster": "https://image.tmdb.org/t/p/w500/zvsNAohDHRWcGvbPSD7r3WojpKb.jpg",
+      "poster": "https://image.tmdb.org/t/p/w500/6oDHMvftbOvaqL6q93hdm97gxL4.jpg",
       "background": "https://image.tmdb.org/t/p/original/hhQT0TySg3LXCE8BEPpfPJ5zJA2.jpg"
     },
     {
@@ -4315,6 +4315,20 @@
       "background": "https://image.tmdb.org/t/p/original/yPQA2LHKOzLb4e2iu5M0vj7F5H8.jpg"
     },
     {
+      "id": "tt43728611",
+      "imdb_id": "tt43728611",
+      "tmdb_id": 1741456,
+      "type": "movie",
+      "name": "Final Orbit",
+      "genres": [
+        "Science Fiction"
+      ],
+      "releaseInfo": "2026-07-31",
+      "description": "Across a dying Earth and the far reaches of space, humanity faces its final tests. Stranded astronauts, desperate survivors, conflicted pilots and an isolated diplomat must decide what is worth saving before time runs out.",
+      "poster": "https://image.tmdb.org/t/p/w500/t788CMPKujqQkXxgWc6WqDEb6Pi.jpg",
+      "background": "https://image.tmdb.org/t/p/original/1aMhmPeHMCQIwKDOlWXaGZJHUPt.jpg"
+    },
+    {
       "id": "tt37675037",
       "imdb_id": "tt37675037",
       "tmdb_id": 1517868,
@@ -4554,6 +4568,20 @@
       "description": "A cybersecurity expert becomes a whistleblower after uncovering secrets about aliens, putting him on the run from a corporation. Meanwhile, a meteorologist experiencing strange phenomena joins forces with him to prove there's life beyond our understanding.",
       "poster": "https://image.tmdb.org/t/p/w500/AnJ8IQJI23hNpYXVNaythu061Ru.jpg",
       "background": "https://image.tmdb.org/t/p/original/1e0KDRYKRPHiVNj8yQKYuU2jVyQ.jpg"
+    },
+    {
+      "id": "tt32093575",
+      "imdb_id": "tt32093575",
+      "tmdb_id": 1273221,
+      "type": "movie",
+      "name": "Scary Movie",
+      "genres": [
+        "Comedy"
+      ],
+      "releaseInfo": "2026-07-21",
+      "description": "Twenty-six years after outrunning a suspiciously familiar masked killer, the Core Four are back in the killer's crosshairs and no horror movie IP is safe.",
+      "poster": "https://image.tmdb.org/t/p/w500/znHT8peERZRWG1ME3r0Db0EV8k8.jpg",
+      "background": "https://image.tmdb.org/t/p/original/xWBiXclrRmTggQHMRsIn84YHavs.jpg"
     },
     {
       "id": "tt30825738",
