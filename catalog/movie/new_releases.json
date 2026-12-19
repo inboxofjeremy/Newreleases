@@ -62,7 +62,7 @@
       "releaseInfo": "2026-12-22",
       "description": "Assigned his toughest mission yet, the Cat must cheer up siblings Gabby and Sebastian as they adjust to life in a new town. Known for pushing boundaries, this agent of chaos must prove himself or risk losing his magical hat forever.",
       "poster": "https://image.tmdb.org/t/p/w500/mWN6knIVJ2o7eGwSm7mOgSCwNUc.jpg",
-      "background": "https://image.tmdb.org/t/p/original/9QkFzfMS35nj21MMzqmLkfQq55a.jpg"
+      "background": "https://image.tmdb.org/t/p/original/9y9o686DsQg0KzPtERzcW7Cf8IE.jpg"
     },
     {
       "id": "tt34888646",
@@ -1679,6 +1679,20 @@
       "background": "https://image.tmdb.org/t/p/original/5sC27aTYmaM1t8hIP46TS906RDM.jpg"
     },
     {
+      "id": "tt0214580",
+      "imdb_id": "tt0214580",
+      "tmdb_id": 477177,
+      "type": "movie",
+      "name": "Chef!",
+      "genres": [
+        "Documentary"
+      ],
+      "releaseInfo": "2026-11-03",
+      "description": "Documentarian Jean-Marie Teno -- originally from Cameroon but now living in France -- explores the sad state of human rights in his native land as Cameroon struggles against political corruption towards something resembling democracy in Chef!. As the film opens, Teno examines a pro-government rally in Bandjourn where a young man was nearly killed by a mob for stealing chickens. As we look deeper into \"justice\" in Cameroon, we discover vigilante murder is commonplace; wife beating is tolerated by the law; freedom of the press does not exist; those who violate the many \"laws\" on the books are faced with inhuman prison conditions; and bribery is the most common method of dealing with the authorities. While activists continue to battle for justice and peace, Chef! makes clear that the road before them is long and steep.",
+      "poster": "https://image.tmdb.org/t/p/w500/3u9mkNP29CRVjqD3jfjB0yWgXkW.jpg",
+      "background": null
+    },
+    {
       "id": "tt41611921",
       "imdb_id": "tt41611921",
       "tmdb_id": 1796880,
@@ -1955,6 +1969,21 @@
       "description": "Comedian and chart-topping podcaster Theo Von returns to Netflix with his third stand-up special and his first in five years. The comedian opens up about the wild world that raised him, from his back-road upbringing to acid-filled adventures, in this revealing stand-up hour.",
       "poster": "https://image.tmdb.org/t/p/w500/vsi8ZKYKXmoQDFuZ9HJu92jrQei.jpg",
       "background": "https://image.tmdb.org/t/p/original/15VQXwZNuWgNION6MKZ4CZzUlga.jpg"
+    },
+    {
+      "id": "tt31457111",
+      "imdb_id": "tt31457111",
+      "tmdb_id": 1629356,
+      "type": "movie",
+      "name": "Capturing Bigfoot",
+      "genres": [
+        "Documentary",
+        "Mystery"
+      ],
+      "releaseInfo": "2026-10-20",
+      "description": "On October 20, 1967, Roger Patterson captured 60 seconds of film showing a creature walking through the Northern California woods—footage that became the most analyzed and debated in history. Fifty-seven years later, a reel of 16mm film discovered in a safe changes everything, revealing the untold story behind the world's greatest mystery, told for the first time by Patterson's own son and the people who were there.",
+      "poster": "https://image.tmdb.org/t/p/w500/t1ACTBkvJu6RrSmWIwOvmGvDbi1.jpg",
+      "background": "https://image.tmdb.org/t/p/original/tFP1ckHdNhrv8NK3nXF7L5sNngm.jpg"
     },
     {
       "id": "tt37775809",
@@ -4525,20 +4554,6 @@
       "description": "A cybersecurity expert becomes a whistleblower after uncovering secrets about aliens, putting him on the run from a corporation. Meanwhile, a meteorologist experiencing strange phenomena joins forces with him to prove there's life beyond our understanding.",
       "poster": "https://image.tmdb.org/t/p/w500/AnJ8IQJI23hNpYXVNaythu061Ru.jpg",
       "background": "https://image.tmdb.org/t/p/original/1e0KDRYKRPHiVNj8yQKYuU2jVyQ.jpg"
-    },
-    {
-      "id": "tt32093575",
-      "imdb_id": "tt32093575",
-      "tmdb_id": 1273221,
-      "type": "movie",
-      "name": "Scary Movie",
-      "genres": [
-        "Comedy"
-      ],
-      "releaseInfo": "2026-07-21",
-      "description": "Twenty-six years after outrunning a suspiciously familiar masked killer, the Core Four are back in the killer's crosshairs and no horror movie IP is safe.",
-      "poster": "https://image.tmdb.org/t/p/w500/znHT8peERZRWG1ME3r0Db0EV8k8.jpg",
-      "background": "https://image.tmdb.org/t/p/original/xWBiXclrRmTggQHMRsIn84YHavs.jpg"
     },
     {
       "id": "tt30825738",
