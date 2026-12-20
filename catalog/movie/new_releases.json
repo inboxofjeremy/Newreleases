@@ -124,7 +124,7 @@
       "releaseInfo": "2026-12-18",
       "description": "In Metropia, a gigantic city in an alternate future as seen from 1939, private eye Raymond Gunn is drawn into a case involving aliens, murder and a multimedia star named Venus Nova.",
       "poster": "https://image.tmdb.org/t/p/w500/rpP29aOKpHy1FhX8OZQdUICEs2j.jpg",
-      "background": "https://image.tmdb.org/t/p/original/hhBoWDKmq9u8V2qi0Rtm3XGiydn.jpg"
+      "background": "https://image.tmdb.org/t/p/original/un5fEbM3dDqe4V5i0z7VjKX6kmA.jpg"
     },
     {
       "id": "tt51547873",
@@ -471,6 +471,20 @@
       "description": "Revolves around the equal protection and citizenship-focused 14th amendment, which was ratified in 1868 in the turbulent era of Reconstruction and has been a contentious part of the American body politic ever since.",
       "poster": "https://image.tmdb.org/t/p/w500/r40Ez6NORhNfjzcnsbpb1xDycuF.jpg",
       "background": "https://image.tmdb.org/t/p/original/jd7mhAT811iCpipXZNgq6sLRPgJ.jpg"
+    },
+    {
+      "id": "tt37969239",
+      "imdb_id": "tt37969239",
+      "tmdb_id": 1532787,
+      "type": "movie",
+      "name": "The Bend in the River",
+      "genres": [
+        "Documentary"
+      ],
+      "releaseInfo": "2026-12-04",
+      "description": "Filming five friends for nearly fifty-years—first as free-spirited guides on the Colorado River—director Robb Moss now finds the group in their seventies grappling with the choices they’ve made as individuals and as a generation. The film interweaves moments from the distant past with those of the recent present, exploring the inexorable flow of aging and the unfinished project of living.",
+      "poster": "https://image.tmdb.org/t/p/w500/wjdsle7hI2dw0Z7yAump1I19E3i.jpg",
+      "background": "https://image.tmdb.org/t/p/original/i96RRYy6x3B7odA85n1jy37rTmz.jpg"
     },
     {
       "id": "tt48503221",
@@ -1955,6 +1969,20 @@
       "description": "When a giant T-Rex threatens Hot Wheels City, it's up to Coop and his friends to race to the rescue and save the day.",
       "poster": "https://image.tmdb.org/t/p/w500/iIc0OkYnf06kv5Zp0IYVwuvffgh.jpg",
       "background": "https://image.tmdb.org/t/p/original/dK69ml1Y34MrEovK4ZyizRiWbEH.jpg"
+    },
+    {
+      "id": "tt48933405",
+      "imdb_id": "tt48933405",
+      "tmdb_id": 1795934,
+      "type": "movie",
+      "name": "Theo Von: I'm Doing Fine",
+      "genres": [
+        "Comedy"
+      ],
+      "releaseInfo": "2026-10-20",
+      "description": "Comedian and chart-topping podcaster Theo Von returns to Netflix with his third stand-up special and his first in five years. The comedian opens up about the wild world that raised him, from his back-road upbringing to acid-filled adventures, in this revealing stand-up hour.",
+      "poster": "https://image.tmdb.org/t/p/w500/vsi8ZKYKXmoQDFuZ9HJu92jrQei.jpg",
+      "background": "https://image.tmdb.org/t/p/original/15VQXwZNuWgNION6MKZ4CZzUlga.jpg"
     },
     {
       "id": "tt31457111",
