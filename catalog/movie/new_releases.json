@@ -23,8 +23,8 @@
       "name": "THE FURTHER MIS-ADVENTURES OF CLIFF BOOTH",
       "genres": [
         "Thriller",
-        "Crime",
-        "Comedy"
+        "Comedy",
+        "Drama"
       ],
       "releaseInfo": "2026-12-23",
       "description": "Eight years after the events of Once Upon a Time in... Hollywood, Cliff Booth returns to a changing Los Angeles. Now working as a fixer in the shadows of the Hollywood studio system, Cliff finds himself entangled in a dangerous web of secrets, crimes and betrayals that will test everything he knows about loyalty and survival.",
@@ -80,6 +80,22 @@
       "background": "https://image.tmdb.org/t/p/original/swiSakxuCsfEsReLf6eX9h6RxRW.jpg"
     },
     {
+      "id": "tt39480279",
+      "imdb_id": "tt39480279",
+      "tmdb_id": 1692422,
+      "type": "movie",
+      "name": "Rain Catcher",
+      "genres": [
+        "Drama",
+        "Thriller",
+        "Mystery"
+      ],
+      "releaseInfo": "2026-12-18",
+      "description": "In rainy, nocturnal London, photographer Miles obsessively captures unforgiving, morbid portraits of oblivious strangers. When not selling them, he shares them online as 'Rain Catcher'. But soon he notices something unsettling: a mysterious woman watching him and photographing him—turning the lens back on Miles. As her gaze closes in, his world fractures—his work is sabotaged, his name defamed, his loved ones endangered. Consumed by paranoia, he spirals into a dark, delirious obsession to uncover the truth behind her motives. Based on the 2018 short film of the same name.",
+      "poster": "https://image.tmdb.org/t/p/w500/s6rQQdkujGStK9SgcnlpiyPgj2a.jpg",
+      "background": "https://image.tmdb.org/t/p/original/zdeAOUIVg5fKrk973ywx3sZQQpX.jpg"
+    },
+    {
       "id": "tt37957361",
       "imdb_id": "tt37957361",
       "tmdb_id": 1481529,
@@ -93,6 +109,21 @@
       "description": "A \"controlled” avalanche blast goes terribly wrong, and environmental officer Martia and her family find themselves trapped under the ice in a crashed cable car. Battling their wounds, the cold, and inner demons, they soon learn that, just as bad as they want out, something wants in.",
       "poster": "https://image.tmdb.org/t/p/w500/uevDoRZNE6mcJnIPCj9xfDUaB8.jpg",
       "background": "https://image.tmdb.org/t/p/original/fiMhHTj1BcYBdM15hRLbSNg3hBs.jpg"
+    },
+    {
+      "id": "tt32637236",
+      "imdb_id": "tt32637236",
+      "tmdb_id": 1393964,
+      "type": "movie",
+      "name": "After the Silence",
+      "genres": [
+        "Mystery",
+        "Thriller"
+      ],
+      "releaseInfo": "2026-12-18",
+      "description": "When his sister vanishes without a trace, a former true-crime podcaster returns to rural New England and finds himself locked in a dangerous game with a powerful man and drawn to a grieving widow who may be his only ally.",
+      "poster": "https://image.tmdb.org/t/p/w500/9Iz5KhFlc46UxvxteAcBliwkdXy.jpg",
+      "background": "https://image.tmdb.org/t/p/original/lwMiVCUkNjtiz1kC4YtKBxio8UI.jpg"
     },
     {
       "id": "tt30057115",
@@ -127,6 +158,19 @@
       "background": "https://image.tmdb.org/t/p/original/un5fEbM3dDqe4V5i0z7VjKX6kmA.jpg"
     },
     {
+      "id": "tmdb:1882756",
+      "tmdb_id": 1882756,
+      "type": "movie",
+      "name": "'Around the Room' with the cast of Avengers: Doomsday",
+      "genres": [
+        "Documentary"
+      ],
+      "releaseInfo": "2026-12-16",
+      "description": "The Avengers: Doomsday cast plays Around the Room, sharing stories and memories.",
+      "poster": "https://image.tmdb.org/t/p/w500/y6HCg7cqEQZdsPCHnym0PGxOCDE.jpg",
+      "background": "https://image.tmdb.org/t/p/original/A3rvzpG92k4HZmLjaM6X58q2tSg.jpg"
+    },
+    {
       "id": "tt51547873",
       "imdb_id": "tt51547873",
       "tmdb_id": 1831555,
@@ -139,6 +183,20 @@
       "description": "When Pamela Smart's husband is murdered, her relationship with a teenage student becomes central to a case that grips the nation.",
       "poster": "https://image.tmdb.org/t/p/w500/4m2ZAKU3FBRHVjsjnDhZPF9FSZv.jpg",
       "background": "https://image.tmdb.org/t/p/original/b8m1SMVRT6GgKwXfmPQ8i2Cm9xN.jpg"
+    },
+    {
+      "id": "tt45862036",
+      "imdb_id": "tt45862036",
+      "tmdb_id": 1780021,
+      "type": "movie",
+      "name": "Another Disaster Holiday",
+      "genres": [
+        "Comedy"
+      ],
+      "releaseInfo": "2026-12-16",
+      "description": "When his ex's new beau wins over his kids, jinxed dad Joseph hatches a chaotic plan to crash their vacation using his wife's babymoon as perfect cover.",
+      "poster": "https://image.tmdb.org/t/p/w500/y0kQOCIydocmtlJTNns83zEKPjv.jpg",
+      "background": "https://image.tmdb.org/t/p/original/z5zZDTUQxcB1f0aJDlfFbLPTiFI.jpg"
     },
     {
       "id": "tt38884617",
@@ -2884,7 +2942,7 @@
       ],
       "releaseInfo": "2026-09-22",
       "description": "Navy Seal Jake Harris must stop a team of mercenaries, led by his disillusioned former comrade, from disabling the US missile defense network.",
-      "poster": "https://image.tmdb.org/t/p/w500/niQ4NBh2jqAf1hDZP5m6ReWFAb7.jpg",
+      "poster": "https://image.tmdb.org/t/p/w500/1RcnhGPvtSnSuyswJaL6fNwowqD.jpg",
       "background": "https://image.tmdb.org/t/p/original/7AArZYRp6zGtbvSbbqoHn9xFp0L.jpg"
     },
     {
@@ -4402,22 +4460,6 @@
       "description": "A retired master thief must protect his impulsive brother from disaster when a 100 million dollar yacht heist spirals into a dangerous web of deception. Old foes emerge as the stakes rise, forcing him to use every trick he knows to stay alive.",
       "poster": "https://image.tmdb.org/t/p/w500/oMutDMODnbCZf46w0dK4wncQmDB.jpg",
       "background": "https://image.tmdb.org/t/p/original/iar5GAkSX1LswFFxMTbHHR3zxMf.jpg"
-    },
-    {
-      "id": "tt32273171",
-      "imdb_id": "tt32273171",
-      "tmdb_id": 1284465,
-      "type": "movie",
-      "name": "The Death of Robin Hood",
-      "genres": [
-        "Adventure",
-        "Drama",
-        "Action"
-      ],
-      "releaseInfo": "2026-07-28",
-      "description": "Grappling with his past after a life of crime and murder, Robin Hood finds himself gravely injured after a battle he thought would be his last. In the hands of a mysterious woman, he is offered a chance at salvation.",
-      "poster": "https://image.tmdb.org/t/p/w500/13MmRwmG5NmaMfU8qNrtgGXisiD.jpg",
-      "background": "https://image.tmdb.org/t/p/original/lh3BDkmWJh998n4fQcHYcVi7dpm.jpg"
     },
     {
       "id": "tt8814476",
