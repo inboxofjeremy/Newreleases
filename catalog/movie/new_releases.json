@@ -862,7 +862,8 @@
       "genres": [
         "Animation",
         "Action",
-        "Science Fiction"
+        "Science Fiction",
+        "Family"
       ],
       "releaseInfo": "2026-11-24",
       "description": "The Avengers – Hulk, Iron Man, Captain America, Thor, and Black Panther – go up against one of their most powerful foes yet: Doctor Doom! After mysterious run-ins with dinosaurs across New York City and robotic Doombots in Avengers Tower, the Fantastic Four's Invisible Woman reveals the culprit and explains Victor Von Doom's backstory. An epic superhero-vs-villain battle ensues in Latveria! Can the Avengers defeat Doctor Doom or are they... doomed?",
@@ -4549,7 +4550,7 @@
       ],
       "releaseInfo": "2026-07-22",
       "description": "A string of threatening emails escalates into a revenge plot involving a newly married US marshal and his ex-girlfriend.",
-      "poster": "https://image.tmdb.org/t/p/w500/bKrqQGLlIM8qjCjWhHTg6AhrlsY.jpg",
+      "poster": "https://image.tmdb.org/t/p/w500/9CmyFXKqQRVbGGxyJE6kp7fhrHa.jpg",
       "background": "https://image.tmdb.org/t/p/original/c3hLMqh2QqJd7m1ar6rxw9eio35.jpg"
     },
     {
@@ -4623,7 +4624,7 @@
         "Drama"
       ],
       "releaseInfo": "2026-07-21",
-      "description": "A family of six's fresh start on 1990s Vancouver Island unravels as their youngest child, Sasha, witnesses the increasingly dangerous behavior of her older brother, Jeremy.",
+      "description": "In the late 1990s, eight-year-old Sasha and her Hungarian immigrant family relocate to a new home on Vancouver Island. Their fresh start is interrupted by increasingly dangerous behaviour from Jeremy, the family’s oldest child…",
       "poster": "https://image.tmdb.org/t/p/w500/4hfMbVbYc2gsMnSE1K8Oc9LQH4j.jpg",
       "background": "https://image.tmdb.org/t/p/original/tHsys2z7hn1UexGwEiQ3UbF3y4n.jpg"
     },
@@ -5237,130 +5238,6 @@
       "description": "A Vatican priest discovers Dante's original Divine Comedy manuscript. When asked to authenticate it, writer Nick Tosches steals it, while a parallel story follows Dante's quest to create his masterpiece.",
       "poster": "https://image.tmdb.org/t/p/w500/nPPIufTBnzEg0d7NoR5RLL1oPra.jpg",
       "background": "https://image.tmdb.org/t/p/original/tJJ737CJujLXw1GlUYd7K4AH3eB.jpg"
-    },
-    {
-      "id": "tt42898211",
-      "imdb_id": "tt42898211",
-      "tmdb_id": 1716365,
-      "type": "movie",
-      "name": "Ryan Hamilton: This Just Hit Me",
-      "genres": [
-        "Comedy"
-      ],
-      "releaseInfo": "2026-06-23",
-      "description": "Leave it to Ryan Hamilton to get hit by a bus and have the last laugh — whether it's falling for his anesthesiologist or a dispensary trip with his mom.",
-      "poster": "https://image.tmdb.org/t/p/w500/e69aIyhBLJE1RcYT61K3cHv6UKt.jpg",
-      "background": "https://image.tmdb.org/t/p/original/dlZyjbzShd6P5nRTvezdqW34CsL.jpg"
-    },
-    {
-      "id": "tt39018643",
-      "imdb_id": "tt39018643",
-      "tmdb_id": 1515899,
-      "type": "movie",
-      "name": "Billie Eilish - Hit Me Hard and Soft: The Tour (Live in 3D)",
-      "genres": [
-        "Music",
-        "Documentary"
-      ],
-      "releaseInfo": "2026-06-23",
-      "description": "Captured during Billie Eilish's sold-out world tour, a concert experience from one of the most celebrated and successful artists of her generation, presented in immersive 3D.",
-      "poster": "https://image.tmdb.org/t/p/w500/zfFvltKHntGBupFuubx3r61v48e.jpg",
-      "background": "https://image.tmdb.org/t/p/original/vTk6KQRLomlkMG5xqQIrzvyQB8z.jpg"
-    },
-    {
-      "id": "tt33296751",
-      "imdb_id": "tt33296751",
-      "tmdb_id": 1340206,
-      "type": "movie",
-      "name": "Tuner",
-      "genres": [
-        "Crime",
-        "Romance",
-        "Music"
-      ],
-      "releaseInfo": "2026-06-23",
-      "description": "A gifted piano tuner's meticulous skills for tuning pianos lead him to discover an unexpected aptitude for cracking safes, turning his life upside down.",
-      "poster": "https://image.tmdb.org/t/p/w500/5OvA3i9wZs5jHu0DCrfmXlzAM67.jpg",
-      "background": "https://image.tmdb.org/t/p/original/y04gpYp8rJoUud6vf8okqHIdP4V.jpg"
-    },
-    {
-      "id": "tt33365126",
-      "imdb_id": "tt33365126",
-      "tmdb_id": 1329471,
-      "type": "movie",
-      "name": "Carolina Caroline",
-      "genres": [
-        "Crime",
-        "Drama",
-        "Romance",
-        "Thriller"
-      ],
-      "releaseInfo": "2026-06-23",
-      "description": "A young woman, desperate to leave her small town, runs away with a charming con man, embarking on a crime and passion-filled journey through the Southeast to find her estranged mother.",
-      "poster": "https://image.tmdb.org/t/p/w500/9Jkylw7Y5NQyi7C8IwXLBvVSrH2.jpg",
-      "background": "https://image.tmdb.org/t/p/original/5dE3rixgMUTXOQLuO3zya4zSFav.jpg"
-    },
-    {
-      "id": "tt32166005",
-      "imdb_id": "tt32166005",
-      "tmdb_id": 1285951,
-      "type": "movie",
-      "name": "Chapter 51",
-      "genres": [
-        "Comedy",
-        "Crime",
-        "Mystery"
-      ],
-      "releaseInfo": "2026-06-23",
-      "description": "An elusive serial killer known as the Hollywood Killer turns a high-profile film production into a grisly crime scene, murdering three actresses and casting a dark shadow over the troubled project. As fear, speculation, and chaos spread behind the cameras, the production becomes forever linked to a case that shocks Hollywood and remains unresolved. Years later, former FBI agent Thomas Scott reopens the cold case, revisiting the events surrounding the murders and uncovering secrets that refuse to stay buried.",
-      "poster": "https://image.tmdb.org/t/p/w500/4EDvc5HG5f3PvRQp5DEnNAmsD5S.jpg",
-      "background": "https://image.tmdb.org/t/p/original/pZnl9VSYnsYLc0jg0Mk7d0LQG1E.jpg"
-    },
-    {
-      "id": "tt32267691",
-      "imdb_id": "tt32267691",
-      "tmdb_id": 1284016,
-      "type": "movie",
-      "name": "Power Ballad",
-      "genres": [
-        "Comedy",
-        "Music",
-        "Drama"
-      ],
-      "releaseInfo": "2026-06-23",
-      "description": "When Rick, a past-his-prime wedding singer, meets fading boy-band star Danny during a gig, the two bond over music and a late-night jam session. But when Danny turns one of Rick’s songs into the hit that reignites his career, Rick sets out to reclaim the recognition he believes he deserves - even if it means risking everything he cares about.",
-      "poster": "https://image.tmdb.org/t/p/w500/sGgX2K0SJqw90Ju8TONdhDVwlzT.jpg",
-      "background": "https://image.tmdb.org/t/p/original/euUEDjof7fVX2t3nYFvLLN9ADK2.jpg"
-    },
-    {
-      "id": "tt30827810",
-      "imdb_id": "tt30827810",
-      "tmdb_id": 1227877,
-      "type": "movie",
-      "name": "I Love Boosters",
-      "genres": [
-        "Comedy",
-        "Science Fiction",
-        "Crime"
-      ],
-      "releaseInfo": "2026-06-23",
-      "description": "A group of shoplifters take aim at a cutthroat fashion maven by stealing from her stores and reselling them at a lower price — what they call 'fashion-forward philanthropy'.",
-      "poster": "https://image.tmdb.org/t/p/w500/4pNKIUFy7tkZiBx0rnSmG9ysRy.jpg",
-      "background": "https://image.tmdb.org/t/p/original/2fuXHiUrCMp100jC6e4k2H222Jn.jpg"
-    },
-    {
-      "id": "tt28682462",
-      "imdb_id": "tt28682462",
-      "tmdb_id": 1166599,
-      "type": "movie",
-      "name": "Love Is the Monster",
-      "genres": [
-        "Thriller"
-      ],
-      "releaseInfo": "2026-06-23",
-      "description": "A couple, Ana and Justin, rocked by infidelity, attend an exclusive couples retreat in Finland, under the golden rays of the summer’s midnight sun. They join other couples from other parts of the world to experience the transformative teachings of the shaman and healer, Tiina, inspired by the ancient Finnish goddess of love and fertility, Lempo. But the idyllic setting soon takes a turn...",
-      "poster": "https://image.tmdb.org/t/p/w500/94Y2I0LtJMuhThumYU4n22muE2e.jpg",
-      "background": "https://image.tmdb.org/t/p/original/94Tw82saLN9sNaYetsGqwsnm66R.jpg"
     }
   ]
 }
