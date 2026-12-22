@@ -1,52 +1,6 @@
 {
   "metas": [
     {
-      "id": "tt38773219",
-      "imdb_id": "tt38773219",
-      "tmdb_id": 1567605,
-      "type": "movie",
-      "name": "Ebenezer",
-      "genres": [
-        "Fantasy",
-        "Comedy"
-      ],
-      "releaseInfo": "2026-12-29",
-      "description": "An elderly miser embarks on a supernatural journey after visits from the ghost of his former business partner and the Spirits of Christmas Past, Present, and Yet to Come force him to confront his past and fight for a second chance at happiness.",
-      "poster": "https://image.tmdb.org/t/p/w500/dW6CyAIlQTsvdJ3bLrCxY2SSchn.jpg",
-      "background": "https://image.tmdb.org/t/p/original/274ahmbkJSzdmcWrWSTu9DFv5rp.jpg"
-    },
-    {
-      "id": "tt34966140",
-      "imdb_id": "tt34966140",
-      "tmdb_id": 1400336,
-      "type": "movie",
-      "name": "Focker In-Law",
-      "genres": [
-        "Comedy",
-        "Romance"
-      ],
-      "releaseInfo": "2026-12-29",
-      "description": "Henry, son of Greg and Pam Focker, aims to marry Olivia, a strong-willed former hostage negotiator who appears to be his complete mismatch. To Greg's shock, father-in-law Jack Byrnes takes a liking to Olivia, and her unprecedented rise into his Circle of Trust sparks chaos in the family before Jack's 80th birthday party.",
-      "poster": "https://image.tmdb.org/t/p/w500/bZhYdECsSuCrmbfYhKAc2bgsNz.jpg",
-      "background": "https://image.tmdb.org/t/p/original/6IfsmHoVWwgJwzxA9DLim2XZbSn.jpg"
-    },
-    {
-      "id": "tt31450459",
-      "imdb_id": "tt31450459",
-      "tmdb_id": 1248832,
-      "type": "movie",
-      "name": "Digger",
-      "genres": [
-        "Comedy",
-        "Drama",
-        "Science Fiction"
-      ],
-      "releaseInfo": "2026-12-29",
-      "description": "The most powerful man in the world embarks on a frantic mission to prove he is humanity's savior before the disaster he's unleashed destroys everything.",
-      "poster": "https://image.tmdb.org/t/p/w500/1ATXKrIPJyKNwnJ6lcG088Sa6zi.jpg",
-      "background": "https://image.tmdb.org/t/p/original/rrII8v7ExyX9KzyHopW6B9mfrOD.jpg"
-    },
-    {
       "id": "tt37304295",
       "imdb_id": "tt37304295",
       "tmdb_id": 1437696,
@@ -123,7 +77,7 @@
       "releaseInfo": "2026-12-22",
       "description": "Assigned his toughest mission yet, the Cat must cheer up siblings Gabby and Sebastian as they adjust to life in a new town. Known for pushing boundaries, this agent of chaos must prove himself or risk losing his magical hat forever.",
       "poster": "https://image.tmdb.org/t/p/w500/mWN6knIVJ2o7eGwSm7mOgSCwNUc.jpg",
-      "background": "https://image.tmdb.org/t/p/original/9y9o686DsQg0KzPtERzcW7Cf8IE.jpg"
+      "background": "https://image.tmdb.org/t/p/original/9QkFzfMS35nj21MMzqmLkfQq55a.jpg"
     },
     {
       "id": "tt34888646",
@@ -153,7 +107,7 @@
       ],
       "releaseInfo": "2026-12-18",
       "description": "In rainy, nocturnal London, photographer Miles obsessively captures unforgiving, morbid portraits of oblivious strangers. When not selling them, he shares them online as 'Rain Catcher'. But soon he notices something unsettling: a mysterious woman watching him and photographing him—turning the lens back on Miles. As her gaze closes in, his world fractures—his work is sabotaged, his name defamed, his loved ones endangered. Consumed by paranoia, he spirals into a dark, delirious obsession to uncover the truth behind her motives. Based on the 2018 short film of the same name.",
-      "poster": "https://image.tmdb.org/t/p/w500/s6rQQdkujGStK9SgcnlpiyPgj2a.jpg",
+      "poster": "https://image.tmdb.org/t/p/w500/mbgWglQKpgZVcbIGOy72x3yMfQH.jpg",
       "background": "https://image.tmdb.org/t/p/original/zdeAOUIVg5fKrk973ywx3sZQQpX.jpg"
     },
     {
@@ -274,6 +228,36 @@
       "background": "https://image.tmdb.org/t/p/original/5XVXXqwh4hTQuumWzALn3R3Yf89.jpg"
     },
     {
+      "id": "tt51000136",
+      "imdb_id": "tt51000136",
+      "tmdb_id": 1822888,
+      "type": "movie",
+      "name": "The Chosen: The Three Kings",
+      "genres": [
+        "Drama"
+      ],
+      "releaseInfo": "2026-12-15",
+      "description": "An impossible bright light over the tiny town of Bethlehem astonishes even distant lands. But for three kings, it fulfills a prophecy signaling the birth of a new ruler. Terrified of regime change or even death, they set out on a high-stakes journey to pay tribute to the newborn king. But when they arrive, their shocking discovery changes their lives, and the entire world, forever.",
+      "poster": "https://image.tmdb.org/t/p/w500/pNqSTOACufAVr8GPLz0qXmxAYNs.jpg",
+      "background": "https://image.tmdb.org/t/p/original/g1usV1NkXUuq6gasZkxn0RzAFTx.jpg"
+    },
+    {
+      "id": "tt50289081",
+      "imdb_id": "tt50289081",
+      "tmdb_id": 1812061,
+      "type": "movie",
+      "name": "True to the Game: Quadir's Redemption",
+      "genres": [
+        "Crime",
+        "Drama",
+        "Thriller"
+      ],
+      "releaseInfo": "2026-12-15",
+      "description": "Gena and Quadir continue to establish their life together amid Quadir's complicated ties to the drug world. Questions surrounding Gena's baby threaten to permanently change their relationship.",
+      "poster": "https://image.tmdb.org/t/p/w500/fKJcYjSWRZUgPhkgO5Tx5qwKJr2.jpg",
+      "background": "https://image.tmdb.org/t/p/original/b0HcSDZk8c5spezk1Y515Rqr5m7.jpg"
+    },
+    {
       "id": "tt17055444",
       "imdb_id": "tt17055444",
       "tmdb_id": 1461490,
@@ -318,7 +302,7 @@
       ],
       "releaseInfo": "2026-12-15",
       "description": "Batman lies broken at the hands of the villainous mastermind Bane. With Bruce Wayne paralyzed from the waist down and unable to continue as Batman, a new successor must be chosen to defend Gotham City. Jean-Paul Valley, the man also known as Azrael, must take up the mantle of the Batman. But will his more violent methods be enough to stop Bane?",
-      "poster": "https://image.tmdb.org/t/p/w500/rS1v2H1q78oW5Q4oyudbvFmTWxx.jpg",
+      "poster": "https://image.tmdb.org/t/p/w500/fCzWH8gImd5oAmT5d89fPw66IsA.jpg",
       "background": "https://image.tmdb.org/t/p/original/3yyo3GsKNYKoQ0MHYZGjsLTZyur.jpg"
     },
     {
@@ -529,7 +513,7 @@
       "releaseInfo": "2026-12-08",
       "description": "When Klara, an Artificial Friend who wants nothing more than to find the perfect home, meets Josie, each immediately senses a kindred spirit in the other. Josie has a fraught relationship with her mother and they've suffered great loss, but Klara's innocent wonder and unwavering loyalty begin to heal the family and bring light to Josie's complicated world.",
       "poster": "https://image.tmdb.org/t/p/w500/xqovj2p6HRsgHxN81qYAYF4StgM.jpg",
-      "background": "https://image.tmdb.org/t/p/original/wxggaclXGNdO0U8u8zd8Vn0A5lV.jpg"
+      "background": "https://image.tmdb.org/t/p/original/hvOwnZAskObHN3jAffyXV1X1rg2.jpg"
     },
     {
       "id": "tt2056785",
@@ -1302,7 +1286,7 @@
       "releaseInfo": "2026-11-17",
       "description": "Odysseus, the legendary King of Ithaca, embarks on a long and perilous journey home following the Trojan War. Throughout his voyage, he is forced to confront the whims of gods, mythological monsters, and trials that stretch both his cunning and his humanity to the breaking point.",
       "poster": "https://image.tmdb.org/t/p/w500/5rhTDKUhPYvpdQIijFIs5VoWsON.jpg",
-      "background": "https://image.tmdb.org/t/p/original/CB00q3rBf09v8OC0FVNPlBtwmN.jpg"
+      "background": "https://image.tmdb.org/t/p/original/iDiTY1wA35YWzTmXLTtqaxtN6tc.jpg"
     },
     {
       "id": "tt33184695",
@@ -3653,7 +3637,7 @@
       "imdb_id": "tt36948232",
       "tmdb_id": 1480574,
       "type": "movie",
-      "name": "Just Play Dead",
+      "name": "La disparition de Jack Wolfe",
       "genres": [
         "Thriller",
         "Crime"
