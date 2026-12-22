@@ -1,6 +1,52 @@
 {
   "metas": [
     {
+      "id": "tt38773219",
+      "imdb_id": "tt38773219",
+      "tmdb_id": 1567605,
+      "type": "movie",
+      "name": "Ebenezer",
+      "genres": [
+        "Fantasy",
+        "Comedy"
+      ],
+      "releaseInfo": "2026-12-29",
+      "description": "An elderly miser embarks on a supernatural journey after visits from the ghost of his former business partner and the Spirits of Christmas Past, Present, and Yet to Come force him to confront his past and fight for a second chance at happiness.",
+      "poster": "https://image.tmdb.org/t/p/w500/dW6CyAIlQTsvdJ3bLrCxY2SSchn.jpg",
+      "background": "https://image.tmdb.org/t/p/original/274ahmbkJSzdmcWrWSTu9DFv5rp.jpg"
+    },
+    {
+      "id": "tt34966140",
+      "imdb_id": "tt34966140",
+      "tmdb_id": 1400336,
+      "type": "movie",
+      "name": "Focker In-Law",
+      "genres": [
+        "Comedy",
+        "Romance"
+      ],
+      "releaseInfo": "2026-12-29",
+      "description": "Henry, son of Greg and Pam Focker, aims to marry Olivia, a strong-willed former hostage negotiator who appears to be his complete mismatch. To Greg's shock, father-in-law Jack Byrnes takes a liking to Olivia, and her unprecedented rise into his Circle of Trust sparks chaos in the family before Jack's 80th birthday party.",
+      "poster": "https://image.tmdb.org/t/p/w500/bZhYdECsSuCrmbfYhKAc2bgsNz.jpg",
+      "background": "https://image.tmdb.org/t/p/original/6IfsmHoVWwgJwzxA9DLim2XZbSn.jpg"
+    },
+    {
+      "id": "tt31450459",
+      "imdb_id": "tt31450459",
+      "tmdb_id": 1248832,
+      "type": "movie",
+      "name": "Digger",
+      "genres": [
+        "Comedy",
+        "Drama",
+        "Science Fiction"
+      ],
+      "releaseInfo": "2026-12-29",
+      "description": "The most powerful man in the world embarks on a frantic mission to prove he is humanity's savior before the disaster he's unleashed destroys everything.",
+      "poster": "https://image.tmdb.org/t/p/w500/1ATXKrIPJyKNwnJ6lcG088Sa6zi.jpg",
+      "background": "https://image.tmdb.org/t/p/original/rrII8v7ExyX9KzyHopW6B9mfrOD.jpg"
+    },
+    {
       "id": "tt37304295",
       "imdb_id": "tt37304295",
       "tmdb_id": 1437696,
@@ -45,6 +91,21 @@
       "description": "A hard-partying New York City club promoter sees his whirlwind lifestyle upended by the arrival of the 10-year-old son he never knew he had.",
       "poster": "https://image.tmdb.org/t/p/w500/o1qMU0ZB5XDX8IXJFFu3AkhOqjh.jpg",
       "background": "https://image.tmdb.org/t/p/original/m5zcXuV4qR9fBgXjPndLIPOcasF.jpg"
+    },
+    {
+      "id": "tt31179962",
+      "imdb_id": "tt31179962",
+      "tmdb_id": 1241478,
+      "type": "movie",
+      "name": "Jimmy",
+      "genres": [
+        "Drama",
+        "History"
+      ],
+      "releaseInfo": "2026-12-22",
+      "description": "A look into the life of American actor James Stewart, whose inspiring tale of valor, purpose and faith will win over everyone.",
+      "poster": "https://image.tmdb.org/t/p/w500/xcMiTqj4kvSnUHhSLZ1WUvI9rzH.jpg",
+      "background": "https://image.tmdb.org/t/p/original/2q3oieEIadF90wOtm9WGX5vrqUR.jpg"
     },
     {
       "id": "tt2321555",
@@ -2607,7 +2668,7 @@
       "releaseInfo": "2026-10-06",
       "description": "Fighting crime full-time as Spider-Man in a world that doesn't remember him—and the pressure of seeing his old friends move on without him—sparks a change in Peter Parker he may not have the power to control. But that transformation might also be the only thing that can stop a shocking new threat to the city and those he loves - a powerful villain no one can even see.",
       "poster": "https://image.tmdb.org/t/p/w500/bjiS5ipwxb9JFy3XRRN4OAilSeX.jpg",
-      "background": "https://image.tmdb.org/t/p/original/dzeCorl61ZdxbzfnciUkrc8JSZj.jpg"
+      "background": "https://image.tmdb.org/t/p/original/subj7knTn4DeS6KS7qI66EQKe9i.jpg"
     },
     {
       "id": "tt4902012",
@@ -5112,7 +5173,7 @@
         "Drama"
       ],
       "releaseInfo": "2026-06-30",
-      "description": "Socialite Letty Lynton is returning to New York, abandoning one-time lover Emile Renaul in South America, when she strikes up a shipboard romance with Jerry Darrow. Renaul is waiting for her in New York and will not leave her alone, so she poisons him. When detectives take her to the D.A.'s office, Jerry cooks up an alibi.",
+      "description": "A socialite begins a shipboard romance with a wealthy man, but is blackmailed by a former lover.",
       "poster": "https://image.tmdb.org/t/p/w500/1Sx9mRtdzW3M61134h72NjWHiJ4.jpg",
       "background": "https://image.tmdb.org/t/p/original/8GtQyEYJmZp3bu1I2nPObDfmrCN.jpg"
     },
@@ -5248,38 +5309,6 @@
       "description": "A talented violinist's prestigious new role as a music tutor for an enigmatic, elite family spirals into a psychological battle for her safety and sanity.",
       "poster": "https://image.tmdb.org/t/p/w500/exO0gvoZUXERxUaejyDchobOvjD.jpg",
       "background": "https://image.tmdb.org/t/p/original/3yQV8aUxMYeSCVF6R5Q6xcaMZsl.jpg"
-    },
-    {
-      "id": "tt32565993",
-      "imdb_id": "tt32565993",
-      "tmdb_id": 1301421,
-      "type": "movie",
-      "name": "The Sheep Detectives",
-      "genres": [
-        "Comedy",
-        "Mystery",
-        "Family"
-      ],
-      "releaseInfo": "2026-06-24",
-      "description": "George Hardy is a shepherd who reads detective novels to his beloved sheep every night, assuming they can't possibly understand. But when a mysterious incident disrupts life on the farm, the sheep realize they must become the detectives. As they follow the clues and investigate human suspects, they prove that even sheep can be brilliant crime-solvers.",
-      "poster": "https://image.tmdb.org/t/p/w500/iKy5460GdsoknM8ppmGlJbKxAKa.jpg",
-      "background": "https://image.tmdb.org/t/p/original/g6uEVedSBXsZ3QuXKP4WDCeSsOy.jpg"
-    },
-    {
-      "id": "tt1333644",
-      "imdb_id": "tt1333644",
-      "tmdb_id": 1020047,
-      "type": "movie",
-      "name": "In the Hand of Dante",
-      "genres": [
-        "Drama",
-        "Crime",
-        "Thriller"
-      ],
-      "releaseInfo": "2026-06-24",
-      "description": "A Vatican priest discovers Dante's original Divine Comedy manuscript. When asked to authenticate it, writer Nick Tosches steals it, while a parallel story follows Dante's quest to create his masterpiece.",
-      "poster": "https://image.tmdb.org/t/p/w500/nPPIufTBnzEg0d7NoR5RLL1oPra.jpg",
-      "background": "https://image.tmdb.org/t/p/original/tJJ737CJujLXw1GlUYd7K4AH3eB.jpg"
     }
   ]
 }
