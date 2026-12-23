@@ -919,8 +919,8 @@
       "type": "movie",
       "name": "Sidelined 3: End Game",
       "genres": [
-        "Drama",
-        "Romance"
+        "Romance",
+        "Drama"
       ],
       "releaseInfo": "2026-11-26",
       "description": "A rising college football star arrives in New York as a Heisman hopeful, but his visit takes a personal turn when he reconnects with his former high school sweetheart, who is focused on building a new life without him.",
@@ -1741,7 +1741,9 @@
       "name": "Your Mother Your Mother Your Mother",
       "genres": [
         "Crime",
-        "Thriller"
+        "Thriller",
+        "Action",
+        "Drama"
       ],
       "releaseInfo": "2026-11-03",
       "description": "Latif, a devoutly religious hitman, struggles to balance work, faith and fatherhood. When his wife dies, he embarks on a desperate journey across Houston to protect his children, confronting the forces closing in around him – and the beliefs threatening to unravel within.",
@@ -3637,7 +3639,7 @@
       "imdb_id": "tt36948232",
       "tmdb_id": 1480574,
       "type": "movie",
-      "name": "La disparition de Jack Wolfe",
+      "name": "Just Play Dead",
       "genres": [
         "Thriller",
         "Crime"
