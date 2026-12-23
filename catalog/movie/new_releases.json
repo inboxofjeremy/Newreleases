@@ -38,13 +38,13 @@
       "type": "movie",
       "name": "Club Kid",
       "genres": [
-        "Comedy",
-        "Drama"
+        "Drama",
+        "Comedy"
       ],
       "releaseInfo": "2026-12-22",
       "description": "A hard-partying New York City club promoter sees his whirlwind lifestyle upended by the arrival of the 10-year-old son he never knew he had.",
       "poster": "https://image.tmdb.org/t/p/w500/o1qMU0ZB5XDX8IXJFFu3AkhOqjh.jpg",
-      "background": "https://image.tmdb.org/t/p/original/m5zcXuV4qR9fBgXjPndLIPOcasF.jpg"
+      "background": "https://image.tmdb.org/t/p/original/767ZDrZk48YlKM4cmOvdQF9yFHn.jpg"
     },
     {
       "id": "tt31179962",
@@ -80,6 +80,20 @@
       "background": "https://image.tmdb.org/t/p/original/9QkFzfMS35nj21MMzqmLkfQq55a.jpg"
     },
     {
+      "id": "tt2420876",
+      "imdb_id": "tt2420876",
+      "tmdb_id": 346384,
+      "type": "movie",
+      "name": "Chicken",
+      "genres": [
+        "Drama"
+      ],
+      "releaseInfo": "2026-12-22",
+      "description": "RICHARD, 15 with learning difficulties, longs to put down roots but his restless and destructive brother, POLLY, needs to keep moving. When the land they live on is bought by a new landowner, and the electricity supply to their caravan is cut, their already precarious living conditions get even worse. Then a chance meeting with the new landowner's daughter, 17 year old ANNABEL (Yasmin Paige), leaves RICHARD besotted; whilst POLLY befriends the guys who run a seedy traveling fair. Richards optimistic view on life becomes increasingly difficult to maintain as Polly's abusive behavior worsens, family secrets are revealed, and he is torn between loyalty to his brother and his first true friend in ANNABEL. For better or worse, Richards life is about to change forever.",
+      "poster": "https://image.tmdb.org/t/p/w500/tOcsSuoPwEpM8CSPzBRhR78a7Kf.jpg",
+      "background": "https://image.tmdb.org/t/p/original/wUzZZfnRuXwZf2NeaxKanHYTUkg.jpg"
+    },
+    {
       "id": "tt34888646",
       "imdb_id": "tt34888646",
       "tmdb_id": 1405769,
@@ -107,8 +121,8 @@
       ],
       "releaseInfo": "2026-12-18",
       "description": "In rainy, nocturnal London, photographer Miles obsessively captures unforgiving, morbid portraits of oblivious strangers. When not selling them, he shares them online as 'Rain Catcher'. But soon he notices something unsettling: a mysterious woman watching him and photographing him—turning the lens back on Miles. As her gaze closes in, his world fractures—his work is sabotaged, his name defamed, his loved ones endangered. Consumed by paranoia, he spirals into a dark, delirious obsession to uncover the truth behind her motives. Based on the 2018 short film of the same name.",
-      "poster": "https://image.tmdb.org/t/p/w500/mbgWglQKpgZVcbIGOy72x3yMfQH.jpg",
-      "background": "https://image.tmdb.org/t/p/original/zdeAOUIVg5fKrk973ywx3sZQQpX.jpg"
+      "poster": "https://image.tmdb.org/t/p/w500/tgSweRSqm6TP9cLgiacT8UHtiOz.jpg",
+      "background": "https://image.tmdb.org/t/p/original/eND0sgEgZJ2TlnL1txWMazMxqJf.jpg"
     },
     {
       "id": "tt37957361",
@@ -497,7 +511,7 @@
       ],
       "releaseInfo": "2026-12-08",
       "description": "A crew of social media-savvy bank robbers broadcasts their daring heists, unaware that their growing viral fame has put them in the crosshairs of a veteran FBI agent and a brilliant software engineer. Despite the unlikely duo closing in, the crime ring pushes past their limits, putting everything on the line for their most ambitious heist yet.",
-      "poster": "https://image.tmdb.org/t/p/w500/8sMzu56Nok5WlEXCRdflEgshYQO.jpg",
+      "poster": "https://image.tmdb.org/t/p/w500/ifYDZkr2qkHFz87TNVvlxajOxl5.jpg",
       "background": "https://image.tmdb.org/t/p/original/u8pxIGImNTfTFscsBuAxru7HMSF.jpg"
     },
     {
@@ -586,7 +600,7 @@
       ],
       "releaseInfo": "2026-12-04",
       "description": "Filming five friends for nearly fifty-years—first as free-spirited guides on the Colorado River—director Robb Moss now finds the group in their seventies grappling with the choices they’ve made as individuals and as a generation. The film interweaves moments from the distant past with those of the recent present, exploring the inexorable flow of aging and the unfinished project of living.",
-      "poster": "https://image.tmdb.org/t/p/w500/wjdsle7hI2dw0Z7yAump1I19E3i.jpg",
+      "poster": "https://image.tmdb.org/t/p/w500/eyrQrvISSoh4SVCE2sjlhyFHR14.jpg",
       "background": "https://image.tmdb.org/t/p/original/i96RRYy6x3B7odA85n1jy37rTmz.jpg"
     },
     {
@@ -695,20 +709,6 @@
       "description": "When the small town of Marion, Kansas, is thrust into the international spotlight after a police raid on the Marion County Record and the death of its 98-year-old co-owner, a fierce debate ignites about the abuse of power, journalistic ethics, local journalism, and the United States Constitution.",
       "poster": "https://image.tmdb.org/t/p/w500/urer0sUAMuerqJ5j8TxZPCyKCOW.jpg",
       "background": "https://image.tmdb.org/t/p/original/wfegr3ygaiVoajN6oazXVxpuj4F.jpg"
-    },
-    {
-      "id": "tt28535715",
-      "imdb_id": "tt28535715",
-      "tmdb_id": 1255833,
-      "type": "movie",
-      "name": "Whalefall",
-      "genres": [
-        "Thriller"
-      ],
-      "releaseInfo": "2026-12-01",
-      "description": "Following the death of his father, Jay Gardiner goes diving off the central Coast of California in search of his remains, but is swallowed by a massive sperm whale. While trapped inside its belly with only one hour of oxygen left, Jay comes to realize that the hard-earned lessons his father imparted may be the key to his escape.",
-      "poster": "https://image.tmdb.org/t/p/w500/vjTYUTgh9nO88i6HZ4YPRhiFL05.jpg",
-      "background": "https://image.tmdb.org/t/p/original/uCA9Uz9Iq7PxCc21S5cRrjyEn2x.jpg"
     },
     {
       "id": "tt31456607",
@@ -895,7 +895,7 @@
       "releaseInfo": "2026-11-27",
       "description": "Looking forward to spending Christmas at home, Mickey's plans take a turn when Minnie surprises him and the gang with tickets to spend Christmas at a world-famous Ice Palace. In the morning rush to make it out the door, Mickey and Pluto are left behind and home alone. They find themselves protecting their home from two feisty villains, a raccoon and a weasel, who are after their Christmas dinner, while Minnie and the gang desperately try to make their way back home.",
       "poster": "https://image.tmdb.org/t/p/w500/tqep7mO0VRatflWDmYLTh8iYawy.jpg",
-      "background": "https://image.tmdb.org/t/p/original/2VWwc7jnjy6jQcmg0ALEWba8zkd.jpg"
+      "background": "https://image.tmdb.org/t/p/original/pP46ZQ9o8ibKMmopr4cIBlIX9x9.jpg"
     },
     {
       "id": "tt46076014",
@@ -1300,7 +1300,7 @@
       "releaseInfo": "2026-11-17",
       "description": "Desperate to reconnect with his 13-year-old son, Hank secretly takes him to Rolling Loud against his wife's wishes. When Zion disappears inside the massive festival, Hank teams with two unlikely allies and plunges into an increasingly insane search.",
       "poster": "https://image.tmdb.org/t/p/w500/nLQwi4N8rAD450TscJirYe4pVhG.jpg",
-      "background": "https://image.tmdb.org/t/p/original/eQC3h5fyEjNhSULe7yQlFaDkSub.jpg"
+      "background": null
     },
     {
       "id": "tt29256561",
