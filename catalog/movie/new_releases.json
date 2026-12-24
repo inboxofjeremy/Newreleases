@@ -878,7 +878,7 @@
       "releaseInfo": "2026-11-27",
       "description": "When Plankton takes over the North Pole, SpongeBob, Mr. Krabs, and a group of misfits team up to save Christmas.",
       "poster": "https://image.tmdb.org/t/p/w500/x0aKCcBg68QE7iPIarMT6916zel.jpg",
-      "background": "https://image.tmdb.org/t/p/original/qsMSEZu00dtDPSylOPh2Bs7kZE9.jpg"
+      "background": "https://image.tmdb.org/t/p/original/hPonkzf1RpR2t3RQa3rXYdEtYLw.jpg"
     },
     {
       "id": "tt43589736",
@@ -1378,6 +1378,21 @@
       "description": "From comedy stardom to a criminal trial, inside voices and archive footage charts British comedian Russell Brand's meteoric rise and steep fall following allegations of sexual offences.",
       "poster": "https://image.tmdb.org/t/p/w500/rYhOUFkNRwD4ETV7BFcsID53yyi.jpg",
       "background": "https://image.tmdb.org/t/p/original/sdYU5S9SMWk9Wr3IMP0538k341l.jpg"
+    },
+    {
+      "id": "tt50880016",
+      "imdb_id": "tt50880016",
+      "tmdb_id": 1807995,
+      "type": "movie",
+      "name": "Postcards for Christmas",
+      "genres": [
+        "Romance",
+        "TV Movie"
+      ],
+      "releaseInfo": "2026-11-13",
+      "description": "Hannah Norton moves to Mistletoe Valley for the holidays to work at the post office alongside her best friend from college. She discovers that the post office is full of undeliverable mail, including several love letters from the same man. Hannah sets out to solve the mystery - with the help of Ford Montgomery, a DJ at a local radio station.",
+      "poster": "https://image.tmdb.org/t/p/w500/aC3i0Dnm3hEDKuqVnMVPbP76rRg.jpg",
+      "background": "https://image.tmdb.org/t/p/original/aZSp5uEKlPuMTTKn30ywMMCSBKr.jpg"
     },
     {
       "id": "tt38213251",
