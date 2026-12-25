@@ -1,6 +1,22 @@
 {
   "metas": [
     {
+      "id": "tt32558705",
+      "imdb_id": "tt32558705",
+      "tmdb_id": 1300968,
+      "type": "movie",
+      "name": "The Hunger Games: Sunrise on the Reaping",
+      "genres": [
+        "Science Fiction",
+        "Action",
+        "Adventure"
+      ],
+      "releaseInfo": "2026-12-28",
+      "description": "Return to the world of Panem 24 years before Katniss Everdeen volunteers in her sister's place, commencing on the morning of the reaping of the 50th Hunger Games, also known as the Second Quarter Quell.",
+      "poster": "https://image.tmdb.org/t/p/w500/5ffVOGY3x3Sn3jovzvycJeizpks.jpg",
+      "background": "https://image.tmdb.org/t/p/original/aqFZcr2dxSZ2UwWSo1WC6C0rwDf.jpg"
+    },
+    {
       "id": "tt37304295",
       "imdb_id": "tt37304295",
       "tmdb_id": 1437696,
@@ -22,9 +38,9 @@
       "type": "movie",
       "name": "THE FURTHER MIS-ADVENTURES OF CLIFF BOOTH",
       "genres": [
-        "Thriller",
         "Comedy",
-        "Drama"
+        "Drama",
+        "Crime"
       ],
       "releaseInfo": "2026-12-23",
       "description": "Eight years after the events of Once Upon a Time in... Hollywood, Cliff Booth returns to a changing Los Angeles. Now working as a fixer in the shadows of the Hollywood studio system, Cliff finds himself entangled in a dangerous web of secrets, crimes and betrayals that will test everything he knows about loyalty and survival.",
@@ -92,21 +108,6 @@
       "description": "RICHARD, 15 with learning difficulties, longs to put down roots but his restless and destructive brother, POLLY, needs to keep moving. When the land they live on is bought by a new landowner, and the electricity supply to their caravan is cut, their already precarious living conditions get even worse. Then a chance meeting with the new landowner's daughter, 17 year old ANNABEL (Yasmin Paige), leaves RICHARD besotted; whilst POLLY befriends the guys who run a seedy traveling fair. Richards optimistic view on life becomes increasingly difficult to maintain as Polly's abusive behavior worsens, family secrets are revealed, and he is torn between loyalty to his brother and his first true friend in ANNABEL. For better or worse, Richards life is about to change forever.",
       "poster": "https://image.tmdb.org/t/p/w500/tOcsSuoPwEpM8CSPzBRhR78a7Kf.jpg",
       "background": "https://image.tmdb.org/t/p/original/wUzZZfnRuXwZf2NeaxKanHYTUkg.jpg"
-    },
-    {
-      "id": "tt34888646",
-      "imdb_id": "tt34888646",
-      "tmdb_id": 1405769,
-      "type": "movie",
-      "name": "I Can Only Imagine 2",
-      "genres": [
-        "Music",
-        "Drama"
-      ],
-      "releaseInfo": "2026-12-21",
-      "description": "Following the breakout success of the song 'I Can Only Imagine', MercyMe's Bart Millard is living the dream—sold-out arenas, a devoted fanbase, and a thriving career. But behind the spotlight, Bart's past threatens the family he's built, especially the fragile bond with his son Sam. When hopeful newcomer Tim Timmons joins the band for their biggest tour yet, he unknowingly brings a renewed gratitude to Bart's life through their unlikely friendship. Bart soon discovers that Tim carries hardships—and secrets—of his own, forcing him to face his past and repair his relationships with Sam and his wife Shannon before fame costs him what matters most.",
-      "poster": "https://image.tmdb.org/t/p/w500/qYBCs9nBmdNCLduw5BTlendq89z.jpg",
-      "background": "https://image.tmdb.org/t/p/original/swiSakxuCsfEsReLf6eX9h6RxRW.jpg"
     },
     {
       "id": "tt39480279",
@@ -5204,21 +5205,6 @@
       "description": "The 2026 Forbidden Door was a professional wrestling pay-per-view (PPV) event and supershow co-produced by the American promotion All Elite Wrestling (AEW), Mexican promotion Consejo Mundial de Lucha Libre (CMLL) and the Japanese promotions New Japan Pro-Wrestling (NJPW) and World Wonder Ring Stardom (Stardom). It was the fifth annual Forbidden Door event and took place on June 28, 2026 at SAP Center at San Jose in San Jose, California, USA.",
       "poster": "https://image.tmdb.org/t/p/w500/wpLMH4rzHzeal7aWxyn9DM2k6mj.jpg",
       "background": "https://image.tmdb.org/t/p/original/ex19p6cqhOkTJOU9Rk5LNCGuvnK.jpg"
-    },
-    {
-      "id": "tt42089279",
-      "imdb_id": "tt42089279",
-      "tmdb_id": 1720282,
-      "type": "movie",
-      "name": "WWE Night of Champions 2026",
-      "genres": [
-        "Action",
-        "Drama"
-      ],
-      "releaseInfo": "2026-06-27",
-      "description": "The 2026 Night of Champions, also promoted as Night of Champions: Riyadh, was a professional wrestling premium live event produced by World Wrestling Entertainment (WWE) that took place on June 27, 2026, at Kingdom Arena in Riyadh, Saudi Arabia. The event featured the finals of the 2026 King and Queen of the Ring tournaments, along with championship matches for the WWE United States Championship and WWE Women's United States Championship. It was headlined by an Undisputed WWE Championship Triple Threat match between champion Cody Rhodes, Sami Zayn, and Gunther.",
-      "poster": "https://image.tmdb.org/t/p/w500/jPWp1JcSLLcnhjOTFU3iUeURxph.jpg",
-      "background": "https://image.tmdb.org/t/p/original/4UYsMJPIVCbVaA0FE0AEQzKRsy3.jpg"
     }
   ]
 }
