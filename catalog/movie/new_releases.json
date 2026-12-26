@@ -106,7 +106,7 @@
       "releaseInfo": "2026-12-22",
       "description": "A hard-partying New York City club promoter sees his whirlwind lifestyle upended by the arrival of the 10-year-old son he never knew he had.",
       "poster": "https://image.tmdb.org/t/p/w500/o1qMU0ZB5XDX8IXJFFu3AkhOqjh.jpg",
-      "background": "https://image.tmdb.org/t/p/original/4gOsPyhL50VaSpmHXffquJsbYQB.jpg"
+      "background": "https://image.tmdb.org/t/p/original/4qs6r9Qg1OuwUcoapD1hsEx7MPz.jpg"
     },
     {
       "id": "tt31179962",
@@ -1690,6 +1690,21 @@
       "description": "Eleanor Coppola turns her camera on her daughter, Sofia, as she shoots Marie Antoinette. Catching every detail of the behind-the-scenes and on-set action, Eleanor captures the feat of Sofia’s directing a landmark film aged 34, and muses on what it means for a mother to watch her daughter at work.",
       "poster": "https://image.tmdb.org/t/p/w500/1vt7dhpq5dYA5H5VDEf7IITMbSg.jpg",
       "background": "https://image.tmdb.org/t/p/original/x0jpUyJ5ETwRn5LmAKvDzEVHgb7.jpg"
+    },
+    {
+      "id": "tt39219651",
+      "imdb_id": "tt39219651",
+      "tmdb_id": 1600653,
+      "type": "movie",
+      "name": "The 12 Dates of Christmas",
+      "genres": [
+        "Comedy",
+        "Romance"
+      ],
+      "releaseInfo": "2026-11-06",
+      "description": "Christina Walker, a successful shop owner who has devoted her energy to her career at the expense of her dating life, goes on 12 dates in the 12 weeks leading up to Christmas hoping to find Mr. Right.",
+      "poster": "https://image.tmdb.org/t/p/w500/w82vKEoYNZ9SxYxvccxO85CnZKE.jpg",
+      "background": "https://image.tmdb.org/t/p/original/uRVWQyHPmkyKmjjkPQRO0Q475II.jpg"
     },
     {
       "id": "tt19499670",
