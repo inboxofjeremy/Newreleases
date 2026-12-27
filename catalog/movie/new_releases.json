@@ -85,7 +85,6 @@
       "name": "THE FURTHER MIS-ADVENTURES OF CLIFF BOOTH",
       "genres": [
         "Comedy",
-        "Drama",
         "Crime"
       ],
       "releaseInfo": "2026-12-23",
@@ -160,7 +159,7 @@
       "imdb_id": "tt39480279",
       "tmdb_id": 1692422,
       "type": "movie",
-      "name": "Rain Catcher",
+      "name": "The Watcher",
       "genres": [
         "Drama",
         "Thriller",
@@ -231,7 +230,7 @@
       "releaseInfo": "2026-12-18",
       "description": "In Metropia, a gigantic city in an alternate future as seen from 1939, private eye Raymond Gunn is drawn into a case involving aliens, murder and a multimedia star named Venus Nova.",
       "poster": "https://image.tmdb.org/t/p/w500/rpP29aOKpHy1FhX8OZQdUICEs2j.jpg",
-      "background": "https://image.tmdb.org/t/p/original/un5fEbM3dDqe4V5i0z7VjKX6kmA.jpg"
+      "background": "https://image.tmdb.org/t/p/original/16Ofd22lSAlOxnKPffIuJiUrBm.jpg"
     },
     {
       "id": "tmdb:1882756",
@@ -5268,21 +5267,6 @@
       "description": "A socialite begins a shipboard romance with a wealthy man, but is blackmailed by a former lover.",
       "poster": "https://image.tmdb.org/t/p/w500/1Sx9mRtdzW3M61134h72NjWHiJ4.jpg",
       "background": "https://image.tmdb.org/t/p/original/8GtQyEYJmZp3bu1I2nPObDfmrCN.jpg"
-    },
-    {
-      "id": "tt39045499",
-      "imdb_id": "tt39045499",
-      "tmdb_id": 1585580,
-      "type": "movie",
-      "name": "A Super Progressive Movie",
-      "genres": [
-        "Animation",
-        "Comedy"
-      ],
-      "releaseInfo": "2026-06-29",
-      "description": "Melbourne is the last bastion of \"The Progressives,\" a society shielded from the outside world by a glowing rainbow \"virtue signal.\" When the shield begins to fail, an Aboriginal elder named Murray reveals the truth: the culture war was lost long ago, and only the legendary Victimhood can save them. Tasked with retrieving it is Pete, a downtrodden white man treated as the lowest rung of society. Joined by Murray, the vain Princess Stacey, and Social Justice Warrior Lance, Pete ventures into the \"real\" Australia for the first time, discovering it's nothing like he was told — while Prime Minister Pauline Hanson races to reach the weapon first.",
-      "poster": "https://image.tmdb.org/t/p/w500/iHqvrXObO2RD27qdY2FrdZdlIGs.jpg",
-      "background": "https://image.tmdb.org/t/p/original/atF22WebvvvMaED3Imuj5QsPaFy.jpg"
     }
   ]
 }
