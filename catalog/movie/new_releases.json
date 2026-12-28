@@ -37,14 +37,13 @@
       "type": "movie",
       "name": "Digger",
       "genres": [
-        "Comedy",
         "Drama",
-        "Science Fiction"
+        "Comedy"
       ],
       "releaseInfo": "2026-12-29",
       "description": "The most powerful man in the world embarks on a frantic mission to prove he is humanity's savior before the disaster he's unleashed destroys everything.",
       "poster": "https://image.tmdb.org/t/p/w500/1ATXKrIPJyKNwnJ6lcG088Sa6zi.jpg",
-      "background": "https://image.tmdb.org/t/p/original/rrII8v7ExyX9KzyHopW6B9mfrOD.jpg"
+      "background": "https://image.tmdb.org/t/p/original/pZAcSPLxpYN42kCHUD8rpyyotRC.jpg"
     },
     {
       "id": "tt32558705",
@@ -754,7 +753,7 @@
       ],
       "releaseInfo": "2026-12-02",
       "description": "Caught in a Christmas time loop, Mae must keep reliving her family vacation and confess to her lifelong crush to find the future she truly wants.",
-      "poster": "https://image.tmdb.org/t/p/w500/xJDXz51NMvxZMnLuw8Li6Z1Obhz.jpg",
+      "poster": "https://image.tmdb.org/t/p/w500/txWXkDytyuwrfdqtODuTqziTOrC.jpg",
       "background": "https://image.tmdb.org/t/p/original/bhypmjA9rx1diuvMPDpeISpYOZJ.jpg"
     },
     {
@@ -883,8 +882,8 @@
       "background": "https://image.tmdb.org/t/p/original/sqkwlQgZnrCI99I4wFFphhI0CY4.jpg"
     },
     {
-      "id": "tt43675661",
-      "imdb_id": "tt43675661",
+      "id": "tt19382829",
+      "imdb_id": "tt19382829",
       "tmdb_id": 1741419,
       "type": "movie",
       "name": "WWE Survivor Series: WarGames 2026",
@@ -998,6 +997,7 @@
       "name": "Sidelined 3: End Game",
       "genres": [
         "Romance",
+        "Comedy",
         "Drama"
       ],
       "releaseInfo": "2026-11-26",
@@ -1224,6 +1224,21 @@
       "description": "Rival publishing editors Ryan Mitchell and Hannah Hendricks are stranded by a holiday snowstorm and forced to share a rental car to New York, where a career-saving deal awaits them both. As roadside mishaps and small-town detours pile up, the holiday spirit begins to melt their fierce rivalry into something unexpected.",
       "poster": "https://image.tmdb.org/t/p/w500/95K1Y96ELBDL3M8kyTVb5wocCtX.jpg",
       "background": "https://image.tmdb.org/t/p/original/b3MbHuttVNFZgGp3whfo6Pk3yYV.jpg"
+    },
+    {
+      "id": "tt0114089",
+      "imdb_id": "tt0114089",
+      "tmdb_id": 168450,
+      "type": "movie",
+      "name": "Parallel Sons",
+      "genres": [
+        "Drama",
+        "Romance"
+      ],
+      "releaseInfo": "2026-11-22",
+      "description": "Seth is a youth with artistic leanings, a fascination with Black pop culture, and a dead-end life in an Adirondack village. He's alternatively sensitive and brutal with Kristen, who wants a sexual relationship that he explosively rejects. Late one night, as he's closing the cafe where he works, a young Black man attempts to rob him at gun point but faints from illness. Seth takes the man, Knowledge, an escapee from a nearby prison, to a family cabin where he nurses him and they begin a tentative friendship. When the sheriff learns of Seth's harboring a fugitive, a confrontation looms. Relationships between fathers and their children dominate the subplots.",
+      "poster": "https://image.tmdb.org/t/p/w500/pmaJCkKTiH7YOkF822mLeaSDgur.jpg",
+      "background": "https://image.tmdb.org/t/p/original/hSla1PPZttZCOut9uP2GN9Q2Rbw.jpg"
     },
     {
       "id": "tt48434154",
@@ -3112,7 +3127,7 @@
       "releaseInfo": "2026-09-22",
       "description": "Navy Seal Jake Harris must stop a team of mercenaries, led by his disillusioned former comrade, from disabling the US missile defense network.",
       "poster": "https://image.tmdb.org/t/p/w500/1RcnhGPvtSnSuyswJaL6fNwowqD.jpg",
-      "background": "https://image.tmdb.org/t/p/original/7AArZYRp6zGtbvSbbqoHn9xFp0L.jpg"
+      "background": "https://image.tmdb.org/t/p/original/gEDxMlhuZL8ue54o4NFZvPS2dp9.jpg"
     },
     {
       "id": "tt38516475",
@@ -5184,107 +5199,6 @@
       "description": "Adventure follows detective Enola Holmes to Malta, where her plans to tie the knot unravel when Sherlock's disappearance plunges her into a perilous case.",
       "poster": "https://image.tmdb.org/t/p/w500/7kRYHH9H9PjBFwz1FprbHB2AAjI.jpg",
       "background": "https://image.tmdb.org/t/p/original/AsaeoBF2xIXnSwQ1oT4rbhthozv.jpg"
-    },
-    {
-      "id": "tt41702551",
-      "imdb_id": "tt41702551",
-      "tmdb_id": 1674087,
-      "type": "movie",
-      "name": "Bang My Box: The Robin Byrd Story",
-      "genres": [
-        "Documentary"
-      ],
-      "releaseInfo": "2026-06-30",
-      "description": "Robin Byrd pioneered NYC public access with her cult sex-positive call-in show.  Now the larger-than-life 70-year-old champion of free speech, queer visibility, and safe sex reflects on her unique legacy and her hidden, decades-long marriage behind the scenes.",
-      "poster": "https://image.tmdb.org/t/p/w500/ApmyB3G71Gj83rjtIhxdolZ38Yu.jpg",
-      "background": "https://image.tmdb.org/t/p/original/vt58XXXCRMHjuBRXxQVFceQN69v.jpg"
-    },
-    {
-      "id": "tt41376508",
-      "imdb_id": "tt41376508",
-      "tmdb_id": 1662958,
-      "type": "movie",
-      "name": "Louis C.K.: Ridiculous",
-      "genres": [
-        "Comedy"
-      ],
-      "releaseInfo": "2026-06-30",
-      "description": "From a bee getting shot in New York City to paying strangers to take his aging father, Louis C.K. unleashes the ridiculous thoughts in his mind.",
-      "poster": "https://image.tmdb.org/t/p/w500/7HDsSxJ4Vve54cNmpk7Qtmai77n.jpg",
-      "background": "https://image.tmdb.org/t/p/original/ohQTIteoHPNeLd3WRlVXbCBeaN6.jpg"
-    },
-    {
-      "id": "tt33219707",
-      "imdb_id": "tt33219707",
-      "tmdb_id": 1431804,
-      "type": "movie",
-      "name": "40 Dates and 40 Nights",
-      "genres": [
-        "Comedy",
-        "Romance"
-      ],
-      "releaseInfo": "2026-06-30",
-      "description": "Ready to quit the dating scene altogether, burned-out Leah accepts her grandmother's outrageous challenge—40 dates in 40 nights in exchange for a year's rent—only to discover amidst the awkward dinners and unexpected sparks that her biggest obstacle to love is herself.",
-      "poster": "https://image.tmdb.org/t/p/w500/lWEhjO801M52CY5Gx6OAwZZ6m7o.jpg",
-      "background": "https://image.tmdb.org/t/p/original/dgleeErFcEHEacYabCTDwr1zAl2.jpg"
-    },
-    {
-      "id": "tt32261856",
-      "imdb_id": "tt32261856",
-      "tmdb_id": 1422138,
-      "type": "movie",
-      "name": "She's the He!",
-      "genres": [
-        "Comedy"
-      ],
-      "releaseInfo": "2026-06-30",
-      "description": "To protect their reputations before graduation, two friends pretend to be trans women—only for a comedic stunt to turn into a profound journey of self-discovery when one of them realizes her truth.",
-      "poster": "https://image.tmdb.org/t/p/w500/4pfjoDOoRfJHsK6AwfqUQ6gdauo.jpg",
-      "background": "https://image.tmdb.org/t/p/original/sJzinZsksOJpEWVOsT6p7HZYf67.jpg"
-    },
-    {
-      "id": "tt33612209",
-      "imdb_id": "tt33612209",
-      "tmdb_id": 1314481,
-      "type": "movie",
-      "name": "The Devil Wears Prada 2",
-      "genres": [
-        "Comedy",
-        "Drama"
-      ],
-      "releaseInfo": "2026-06-30",
-      "description": "Andy Sachs returns to Runway as Miranda Priestly navigates a new media landscape and Runway's position within. The duo reconnect with former assistant Emily Charlton, now the head of a luxury brand that possesses funding which could ensure Runway's survival.",
-      "poster": "https://image.tmdb.org/t/p/w500/fCAURTUx3YfsJ8k9I0UamjSILiR.jpg",
-      "background": "https://image.tmdb.org/t/p/original/dRoFlUbH1l51ACmx5oPCI3jfvZq.jpg"
-    },
-    {
-      "id": "tt32321803",
-      "imdb_id": "tt32321803",
-      "tmdb_id": 1279493,
-      "type": "movie",
-      "name": "The Get Out",
-      "genres": [
-        "Action",
-        "Thriller"
-      ],
-      "releaseInfo": "2026-06-30",
-      "description": "A nightclub owner is on the verge of leaving his dangerous past behind for retirement with his girlfriend. When masked gunmen rob him and he finds himself squeezed by ruthless cartels, a mysterious newcomer arrives with an interest in buying the business. With danger closing in from all sides, he must navigate a deadly web of deception, power, and survival  -  where escape may no longer be an option.",
-      "poster": "https://image.tmdb.org/t/p/w500/5y3ku1fN3CvuogIUnMszjr9zDRM.jpg",
-      "background": "https://image.tmdb.org/t/p/original/mDVnHFcxxUJC9TQFVeKh1TJNBzh.jpg"
-    },
-    {
-      "id": "tt0023132",
-      "imdb_id": "tt0023132",
-      "tmdb_id": 162064,
-      "type": "movie",
-      "name": "Letty Lynton",
-      "genres": [
-        "Drama"
-      ],
-      "releaseInfo": "2026-06-30",
-      "description": "A socialite begins a shipboard romance with a wealthy man, but is blackmailed by a former lover.",
-      "poster": "https://image.tmdb.org/t/p/w500/1Sx9mRtdzW3M61134h72NjWHiJ4.jpg",
-      "background": "https://image.tmdb.org/t/p/original/8GtQyEYJmZp3bu1I2nPObDfmrCN.jpg"
     }
   ]
 }
