@@ -37,8 +37,8 @@
       "type": "movie",
       "name": "Digger",
       "genres": [
-        "Drama",
-        "Comedy"
+        "Comedy",
+        "Drama"
       ],
       "releaseInfo": "2026-12-29",
       "description": "The most powerful man in the world embarks on a frantic mission to prove he is humanity's savior before the disaster he's unleashed destroys everything.",
@@ -1918,7 +1918,7 @@
       "releaseInfo": "2026-11-03",
       "description": "In 2006, To Catch a Predator host Chris Hansen sets out to make television history. When a high stakes operation goes fatally wrong, his veneered dream of fame curdles into a nightmare of performative justice.",
       "poster": "https://image.tmdb.org/t/p/w500/lmrulvLbmaejTix1YaMxo1oGhH1.jpg",
-      "background": "https://image.tmdb.org/t/p/original/4E5RVsSUG1A4Adwbqupu5w6kofZ.jpg"
+      "background": "https://image.tmdb.org/t/p/original/sEsMwSDUWGIx9EfNxzM6KzVSsSQ.jpg"
     },
     {
       "id": "tt27172706",
@@ -3126,7 +3126,7 @@
       ],
       "releaseInfo": "2026-09-22",
       "description": "Navy Seal Jake Harris must stop a team of mercenaries, led by his disillusioned former comrade, from disabling the US missile defense network.",
-      "poster": "https://image.tmdb.org/t/p/w500/1RcnhGPvtSnSuyswJaL6fNwowqD.jpg",
+      "poster": "https://image.tmdb.org/t/p/w500/wL1RU5mdM3P0wwXLPdVAqwhdJpm.jpg",
       "background": "https://image.tmdb.org/t/p/original/gEDxMlhuZL8ue54o4NFZvPS2dp9.jpg"
     },
     {
@@ -3278,21 +3278,6 @@
       "description": "After losing his father, Ethan Nichols inherits one of the largest greenhouses in the country, just as the world faces a devastating threat from an approaching asteroid. As society begins to unravel, Ethan grapples with personal betrayal, overwhelming loneliness, and the growing fear that survival may come at the cost of his humanity. Seeking refuge in his family’s bunker, Ethan endures the harsh aftermath of the impact, wrestling with physical injury and emotional despair. When a faint voice crackles over his radio, Ethan discovers he's not as alone as he believed.",
       "poster": "https://image.tmdb.org/t/p/w500/yzDuAQCY2n6zzOlBkn6JzhLhY3k.jpg",
       "background": "https://image.tmdb.org/t/p/original/k22XyPbce7zvzzf5OnT4uaY8ZD1.jpg"
-    },
-    {
-      "id": "tt34895535",
-      "imdb_id": "tt34895535",
-      "tmdb_id": 1432474,
-      "type": "movie",
-      "name": "Nimrods",
-      "genres": [
-        "Comedy",
-        "Music"
-      ],
-      "releaseInfo": "2026-09-15",
-      "description": "Three friends journey from Kansas City to Los Angeles, mistakenly believing that their band is opening for Green Day on New Year’s Eve.",
-      "poster": "https://image.tmdb.org/t/p/w500/4h2WtFCLZPXbydbpi248uqOT9yz.jpg",
-      "background": "https://image.tmdb.org/t/p/original/xZBJj34pgaFCvAEoesIKDxVq3oe.jpg"
     },
     {
       "id": "tt38953026",
