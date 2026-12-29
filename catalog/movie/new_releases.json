@@ -104,7 +104,7 @@
       "releaseInfo": "2026-12-22",
       "description": "A hard-partying New York City club promoter sees his whirlwind lifestyle upended by the arrival of the 10-year-old son he never knew he had.",
       "poster": "https://image.tmdb.org/t/p/w500/o1qMU0ZB5XDX8IXJFFu3AkhOqjh.jpg",
-      "background": "https://image.tmdb.org/t/p/original/4qs6r9Qg1OuwUcoapD1hsEx7MPz.jpg"
+      "background": "https://image.tmdb.org/t/p/original/m5zcXuV4qR9fBgXjPndLIPOcasF.jpg"
     },
     {
       "id": "tt31179962",
@@ -119,7 +119,7 @@
       "releaseInfo": "2026-12-22",
       "description": "A look into the life of American actor James Stewart, whose inspiring tale of valor, purpose and faith will win over everyone.",
       "poster": "https://image.tmdb.org/t/p/w500/xcMiTqj4kvSnUHhSLZ1WUvI9rzH.jpg",
-      "background": "https://image.tmdb.org/t/p/original/2q3oieEIadF90wOtm9WGX5vrqUR.jpg"
+      "background": "https://image.tmdb.org/t/p/original/7Y3eizu3cv21fI7B7barz2x1L5g.jpg"
     },
     {
       "id": "tt2321555",
@@ -378,7 +378,7 @@
       ],
       "releaseInfo": "2026-12-15",
       "description": "Batman lies broken at the hands of the villainous mastermind Bane. With Bruce Wayne paralyzed from the waist down and unable to continue as Batman, a new successor must be chosen to defend Gotham City. Jean-Paul Valley, the man also known as Azrael, must take up the mantle of the Batman. But will his more violent methods be enough to stop Bane?",
-      "poster": "https://image.tmdb.org/t/p/w500/fCzWH8gImd5oAmT5d89fPw66IsA.jpg",
+      "poster": "https://image.tmdb.org/t/p/w500/dVQprZjK7IRPcjhFp5awf4PWCCx.jpg",
       "background": "https://image.tmdb.org/t/p/original/3yyo3GsKNYKoQ0MHYZGjsLTZyur.jpg"
     },
     {
@@ -1879,7 +1879,6 @@
       "genres": [
         "Crime",
         "Thriller",
-        "Action",
         "Drama"
       ],
       "releaseInfo": "2026-11-03",
@@ -5168,22 +5167,6 @@
       "description": "Determined to save her mom from another bad relationship, a teen accidentally turns a luxury vacation into total chaos.",
       "poster": "https://image.tmdb.org/t/p/w500/t70Jano5laAybW9EDJAYWT4tnxL.jpg",
       "background": "https://image.tmdb.org/t/p/original/7iMZWD9ecKLAKpi71zR3impjHxr.jpg"
-    },
-    {
-      "id": "tt32278481",
-      "imdb_id": "tt32278481",
-      "tmdb_id": 1202033,
-      "type": "movie",
-      "name": "Enola Holmes 3",
-      "genres": [
-        "Adventure",
-        "Crime",
-        "Mystery"
-      ],
-      "releaseInfo": "2026-07-01",
-      "description": "Adventure follows detective Enola Holmes to Malta, where her plans to tie the knot unravel when Sherlock's disappearance plunges her into a perilous case.",
-      "poster": "https://image.tmdb.org/t/p/w500/7kRYHH9H9PjBFwz1FprbHB2AAjI.jpg",
-      "background": "https://image.tmdb.org/t/p/original/AsaeoBF2xIXnSwQ1oT4rbhthozv.jpg"
     }
   ]
 }
