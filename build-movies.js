@@ -17,9 +17,9 @@ const CATALOG_DIR = path.join(__dirname, "catalog", "movie");
 const META_DIR = path.join(__dirname, "meta", "movie");
 
 const REGION = "US";
-const DAYS_BACK = 180;
+const DAYS_BACK = 365;
 const DAYS_AHEAD = 3;
-const MAX_PAGES = 100; // TMDB discover max is 500; 100 covers up to 2,000 candidates
+const MAX_PAGES = 300; // TMDB discover max is 500; 100 covers up to 2,000 candidates
 const TMDB_CONCURRENCY = 8;
 const MIN_VOTE_COUNT = 5;
 const DIGITAL_RELEASE_TYPE = 4; // TMDB: 4 = Digital
