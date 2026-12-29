@@ -1,6 +1,23 @@
 {
   "metas": [
     {
+      "id": "tt43621069",
+      "imdb_id": "tt43621069",
+      "tmdb_id": 1720486,
+      "type": "movie",
+      "name": "Lilo & Scratch",
+      "genres": [
+        "Animation",
+        "Comedy",
+        "Family",
+        "Science Fiction"
+      ],
+      "releaseInfo": "2027-01-01",
+      "description": "Stitch is tasked with looking after Scratch, a cat Lilo has found, but Scratch has more similarities with Stitch than meets the eye.",
+      "poster": "https://image.tmdb.org/t/p/w500/xCpiWEUyP7bXDwvGj67He77kfTG.jpg",
+      "background": "https://image.tmdb.org/t/p/original/iYivIgRjEbxsS3Jgt64k4zpCTyv.jpg"
+    },
+    {
       "id": "tt38773219",
       "imdb_id": "tt38773219",
       "tmdb_id": 1567605,
@@ -57,7 +74,7 @@
         "Adventure"
       ],
       "releaseInfo": "2026-12-28",
-      "description": "Return to the world of Panem 24 years before Katniss Everdeen volunteers in her sister's place, commencing on the morning of the reaping of the 50th Hunger Games, also known as the Second Quarter Quell.",
+      "description": "24 years before The Hunger Games, Haymitch Abernathy enters the 50th Hunger Games, also known as the Second Quarter Quell, setting in motion a rebellion that will change Panem forever.",
       "poster": "https://image.tmdb.org/t/p/w500/5ffVOGY3x3Sn3jovzvycJeizpks.jpg",
       "background": "https://image.tmdb.org/t/p/original/aqFZcr2dxSZ2UwWSo1WC6C0rwDf.jpg"
     },
@@ -168,21 +185,6 @@
       "description": "In rainy, nocturnal London, photographer Miles obsessively captures unforgiving, morbid portraits of oblivious strangers. When not selling them, he shares them online as 'Rain Catcher'. But soon he notices something unsettling: a mysterious woman watching him and photographing him—turning the lens back on Miles. As her gaze closes in, his world fractures—his work is sabotaged, his name defamed, his loved ones endangered. Consumed by paranoia, he spirals into a dark, delirious obsession to uncover the truth behind her motives. Based on the 2018 short film of the same name.",
       "poster": "https://image.tmdb.org/t/p/w500/tgSweRSqm6TP9cLgiacT8UHtiOz.jpg",
       "background": "https://image.tmdb.org/t/p/original/eND0sgEgZJ2TlnL1txWMazMxqJf.jpg"
-    },
-    {
-      "id": "tt37957361",
-      "imdb_id": "tt37957361",
-      "tmdb_id": 1481529,
-      "type": "movie",
-      "name": "Frostbite",
-      "genres": [
-        "Thriller",
-        "Adventure"
-      ],
-      "releaseInfo": "2026-12-18",
-      "description": "A \"controlled” avalanche blast goes terribly wrong, and environmental officer Martia and her family find themselves trapped under the ice in a crashed cable car. Battling their wounds, the cold, and inner demons, they soon learn that, just as bad as they want out, something wants in.",
-      "poster": "https://image.tmdb.org/t/p/w500/uevDoRZNE6mcJnIPCj9xfDUaB8.jpg",
-      "background": "https://image.tmdb.org/t/p/original/fiMhHTj1BcYBdM15hRLbSNg3hBs.jpg"
     },
     {
       "id": "tt32637236",
@@ -491,12 +493,14 @@
       "imdb_id": "tt40699703",
       "tmdb_id": 1824565,
       "type": "movie",
-      "name": "As Good As Dead 2",
+      "name": "As Good as Dead 2",
       "genres": [
-        "Action"
+        "Action",
+        "Crime",
+        "Thriller"
       ],
       "releaseInfo": "2026-12-11",
-      "description": "After his Mexico assassins fail to eliminate DEA Agent Bryant Powell (Michael Jai White), Sonny Kilbane (Tom Berenger) is put on the hit list by his deep state former partners. Bryant must now break his former enemy out of prison and get him to safety, so he can testify, with assassins hot on their tails both north and south of the border.",
+      "description": "After his Mexico assassins fail to eliminate DEA Agent Bryant Powell, Sonny Kilbane is put on the hit list by his deep state former partners. Bryant must now break his former enemy out of prison and get him to safety, so he can testify, with assassins hot on their tails both north and south of the border.",
       "poster": "https://image.tmdb.org/t/p/w500/9g98dlL0Bt9MVSM2SohZcTajxQF.jpg",
       "background": "https://image.tmdb.org/t/p/original/5M5QpyoKPooyw8FmcvzAXdCBlVY.jpg"
     },
@@ -1916,7 +1920,7 @@
       ],
       "releaseInfo": "2026-11-03",
       "description": "In 2006, To Catch a Predator host Chris Hansen sets out to make television history. When a high stakes operation goes fatally wrong, his veneered dream of fame curdles into a nightmare of performative justice.",
-      "poster": "https://image.tmdb.org/t/p/w500/lmrulvLbmaejTix1YaMxo1oGhH1.jpg",
+      "poster": "https://image.tmdb.org/t/p/w500/vuhUSvoR20hbYqOdjPCAVobFdbA.jpg",
       "background": "https://image.tmdb.org/t/p/original/sEsMwSDUWGIx9EfNxzM6KzVSsSQ.jpg"
     },
     {
@@ -4615,6 +4619,20 @@
       "background": "https://image.tmdb.org/t/p/original/4X3GQW8zt29dVja3z34F2E54Row.jpg"
     },
     {
+      "id": "tt39643966",
+      "imdb_id": "tt39643966",
+      "tmdb_id": 1631822,
+      "type": "movie",
+      "name": "Mary Oliver: Saved by the Beauty of the World",
+      "genres": [
+        "Documentary"
+      ],
+      "releaseInfo": "2026-07-28",
+      "description": "From a lonely childhood to literary fame, her life was shaped by devotion to nature, paying attention, and the long journey toward learning to love and to be loved.  If poetry had a pop icon, Mary Oliver would be it.",
+      "poster": "https://image.tmdb.org/t/p/w500/aAZ7Ih2tU65y55CfE0nIFSaow4n.jpg",
+      "background": "https://image.tmdb.org/t/p/original/dUnjTkwLNNWsvx981VcA46toTPi.jpg"
+    },
+    {
       "id": "tt36415524",
       "imdb_id": "tt36415524",
       "tmdb_id": 1458215,
@@ -5811,6 +5829,22 @@
       "description": "After awakening from a coma with no memory and her husband under arrest, an injured woman pieces together her past, only to suspect she may be responsible for the tragedy.",
       "poster": "https://image.tmdb.org/t/p/w500/eycVPsYXsLMRXgAPGqJTzKvnlzX.jpg",
       "background": "https://image.tmdb.org/t/p/original/fsogRNuRdI7wBv8Ur1UwE0Yd6HC.jpg"
+    },
+    {
+      "id": "tt22687548",
+      "imdb_id": "tt22687548",
+      "tmdb_id": 1585745,
+      "type": "movie",
+      "name": "What's the Story, Wishbone?",
+      "genres": [
+        "Documentary",
+        "Family",
+        "History"
+      ],
+      "releaseInfo": "2026-06-10",
+      "description": "A behind-the-scenes journey into the creation and lasting legacy of Wishbone, the Emmy-winning PBS series that introduced a generation to classic literature through the adventures of a small dog with a big imagination.",
+      "poster": "https://image.tmdb.org/t/p/w500/hej35zDHDG5z2VC4mMkzLqL7DPn.jpg",
+      "background": "https://image.tmdb.org/t/p/original/uv2SpwyUkqjGJHEm9qVovqFzBia.jpg"
     },
     {
       "id": "tt43339083",
