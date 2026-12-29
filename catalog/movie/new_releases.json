@@ -45,7 +45,7 @@
       "releaseInfo": "2026-12-29",
       "description": "Henry, son of Greg and Pam Focker, aims to marry Olivia, a strong-willed former hostage negotiator who appears to be his complete mismatch. To Greg's shock, father-in-law Jack Byrnes takes a liking to Olivia, and her unprecedented rise into his Circle of Trust sparks chaos in the family before Jack's 80th birthday party.",
       "poster": "https://image.tmdb.org/t/p/w500/bZhYdECsSuCrmbfYhKAc2bgsNz.jpg",
-      "background": "https://image.tmdb.org/t/p/original/6IfsmHoVWwgJwzxA9DLim2XZbSn.jpg"
+      "background": "https://image.tmdb.org/t/p/original/nubnNXuMArUhiDW1nUevGsG65x9.jpg"
     },
     {
       "id": "tt31450459",
@@ -347,7 +347,7 @@
         "Romance"
       ],
       "releaseInfo": "2026-12-15",
-      "description": "Based on the life of Milton Hershey, founder of the iconic Hershey chocolate company. Milton's grit and determination to conquer the world of candy-making propel him from bankruptcy to monumental success, and the love of his life, Kitty, helps him build a legacy sweeter than any candy bar. But when Kitty falls ill, Milton’s wild optimism teeters on the edge of destruction, and she sparks an even bolder dream: to leave their fortune in the hands of America’s children in need.",
+      "description": "Based on the life of the founder of the Hershey chocolate empire, an ambitious candy maker rises from bankruptcy to extraordinary success with the support of his beloved wife, but her declining health inspires an even greater dream: using their fortune to give disadvantaged American children a brighter future.",
       "poster": "https://image.tmdb.org/t/p/w500/ojd8Gu2bPsOzdMz6Ip5AYDu4Vki.jpg",
       "background": "https://image.tmdb.org/t/p/original/mFAalGTR6PBJPPNbjVklMJ6OhSB.jpg"
     },
@@ -696,7 +696,7 @@
         "Family"
       ],
       "releaseInfo": "2026-12-04",
-      "description": "With the stress of the holidays fast approaching, the Heffley family—to Greg's dismay—makes a last-minute decision to escape to an all-inclusive island resort for some much-needed rest and relaxation. As hilarious hijinks ensue, the Heffleys soon discover that paradise may not be everything it's cracked up to be.",
+      "description": "With the stress of the holidays fast approaching, the Heffley family — to Greg’s dismay — makes a last-minute decision to escape to an all-inclusive island resort for some much-needed rest and relaxation. As hilarious hijinks ensue, the Heffleys soon discover that paradise may not be everything it’s cracked up to be. Can their trip be saved, or will their island getaway end in disaster?",
       "poster": "https://image.tmdb.org/t/p/w500/yvlY5yqMKDZRbLe5XrCRi9dOAr3.jpg",
       "background": "https://image.tmdb.org/t/p/original/fe0ZtJD6DdT776olIMbHKpDSW5y.jpg"
     },
@@ -1161,8 +1161,7 @@
       "type": "movie",
       "name": "The Social Reckoning",
       "genres": [
-        "Drama",
-        "Thriller"
+        "Drama"
       ],
       "releaseInfo": "2026-11-24",
       "description": "Frances Haugen, a young Facebook engineer, enlists the help of Jeff Horwitz, a Wall Street Journal reporter, to go on a dangerous journey that ends up blowing the whistle on the social network's most guarded secrets.",
@@ -1920,8 +1919,8 @@
       ],
       "releaseInfo": "2026-11-03",
       "description": "In 2006, To Catch a Predator host Chris Hansen sets out to make television history. When a high stakes operation goes fatally wrong, his veneered dream of fame curdles into a nightmare of performative justice.",
-      "poster": "https://image.tmdb.org/t/p/w500/vuhUSvoR20hbYqOdjPCAVobFdbA.jpg",
-      "background": "https://image.tmdb.org/t/p/original/sEsMwSDUWGIx9EfNxzM6KzVSsSQ.jpg"
+      "poster": "https://image.tmdb.org/t/p/w500/lmrulvLbmaejTix1YaMxo1oGhH1.jpg",
+      "background": "https://image.tmdb.org/t/p/original/4E5RVsSUG1A4Adwbqupu5w6kofZ.jpg"
     },
     {
       "id": "tt27172706",
@@ -2244,20 +2243,6 @@
       "description": "On October 20, 1967, Roger Patterson captured 60 seconds of film showing a creature walking through the Northern California woods—footage that became the most analyzed and debated in history. Fifty-seven years later, a reel of 16mm film discovered in a safe changes everything, revealing the untold story behind the world's greatest mystery, told for the first time by Patterson's own son and the people who were there.",
       "poster": "https://image.tmdb.org/t/p/w500/t1ACTBkvJu6RrSmWIwOvmGvDbi1.jpg",
       "background": "https://image.tmdb.org/t/p/original/tFP1ckHdNhrv8NK3nXF7L5sNngm.jpg"
-    },
-    {
-      "id": "tt37775809",
-      "imdb_id": "tt37775809",
-      "tmdb_id": 1579941,
-      "type": "movie",
-      "name": "The Musical",
-      "genres": [
-        "Comedy"
-      ],
-      "releaseInfo": "2026-10-20",
-      "description": "A frustrated playwright and middle school drama teacher plots revenge against his nemesis, the school principal, by secretly staging an outrageous play to sabotage his chances of winning a prestigious award.",
-      "poster": "https://image.tmdb.org/t/p/w500/paoRPVNta4eYyPO1vsdHTK8dUYa.jpg",
-      "background": "https://image.tmdb.org/t/p/original/475EwwQP3Lg0kqhSC0xnZC4XBBd.jpg"
     },
     {
       "id": "tt32827454",
@@ -2794,7 +2779,7 @@
       "releaseInfo": "2026-10-06",
       "description": "Fighting crime full-time as Spider-Man in a world that doesn't remember him—and the pressure of seeing his old friends move on without him—sparks a change in Peter Parker he may not have the power to control. But that transformation might also be the only thing that can stop a shocking new threat to the city and those he loves - a powerful villain no one can even see.",
       "poster": "https://image.tmdb.org/t/p/w500/bjiS5ipwxb9JFy3XRRN4OAilSeX.jpg",
-      "background": "https://image.tmdb.org/t/p/original/subj7knTn4DeS6KS7qI66EQKe9i.jpg"
+      "background": "https://image.tmdb.org/t/p/original/r08LxMJCbf1SiJIWeyH9aJmdqwC.jpg"
     },
     {
       "id": "tt4902012",
