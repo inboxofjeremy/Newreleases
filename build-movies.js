@@ -188,43 +188,29 @@ async function fetchMovies() {
 function writeCatalogs(metas) {
   fs.mkdirSync(CATALOG_DIR, { recursive: true });
   for (const file of fs.readdirSync(CATALOG_DIR)) {
-    if (/^new_releases(?:_\d+)?\.json$/.test(file)) {
+    if (/^new_releases(?:_\\d+)?\\.json$/.test(file)) {
       fs.rmSync(path.join(CATALOG_DIR, file), { force: true });
     }
   }
 
-  const chunks = [];
-  for (let i = 0; i < metas.length; i += MAX_METAS_PER_CATALOG) {
-    chunks.push(metas.slice(i, i + MAX_METAS_PER_CATALOG));
-  }
-
-  const catalogs = chunks.map((chunk, index) => {
-    const id = index === 0 ? "new_releases" : `new_releases_${index + 1}`;
-    const filename = `${id}.json`;
-    fs.writeFileSync(path.join(CATALOG_DIR, filename), JSON.stringify({ metas: chunk }, null, 2));
-    const newest = chunk[0]?.releaseInfo || "";
-    const oldest = chunk[chunk.length - 1]?.releaseInfo || "";
-    const range = newest === oldest ? newest : `${newest} to ${oldest}`;
-    return {
-      type: "movie",
-      id,
-      name: index === 0 ? `New Releases (Newest) — ${range}` : `New Releases (Older ${index}) — ${range}`,
-    };
-  });
+  fs.writeFileSync(
+    path.join(CATALOG_DIR, "new_releases.json"),
+    JSON.stringify({ metas }, null, 2)
+  );
 
   const manifest = {
     id: "org.mycustomnewreleases",
-    version: "1.1.0",
+    version: "1.2.0",
     name: "New Releases",
-    description: "US digital movie releases from the last 365 days, split into smaller catalogues so apps can display the complete list.",
+    description: "US digital movie releases from the last 365 days.",
     resources: ["catalog", "meta"],
     types: ["movie"],
     idPrefixes: ["tt", "tmdb"],
-    catalogs,
+    catalogs: [{ type: "movie", id: "new_releases", name: "New Releases" }],
     behaviorHints: { configurable: false, adult: false },
   };
   fs.writeFileSync(path.join(__dirname, "manifest.json"), JSON.stringify(manifest, null, 2) + "\n");
-  console.log(`Wrote ${chunks.length} catalogues, maximum ${MAX_METAS_PER_CATALOG} movies each.`);
+  console.log(`Wrote one New Releases catalogue containing ${metas.length} movies.`);
 }
 
 async function build() {
