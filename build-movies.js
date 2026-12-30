@@ -21,7 +21,7 @@ const DIGITAL_RELEASE_TYPE = 4;
 const MAX_METAS_PER_CATALOG = 200;
 const auditLogs = [];
 
-const isValidYmd = (s) => typeof s === "string" && /^\\d{4}-\\d{2}-\\d{2}$/.test(s);
+const isValidYmd = (s) => typeof s === "string" && /^\d{4}-\d{2}-\d{2}$/.test(s);
 
 function offsetDays(days) {
   const d = new Date();
@@ -188,7 +188,7 @@ async function fetchMovies() {
 function writeCatalogs(metas) {
   fs.mkdirSync(CATALOG_DIR, { recursive: true });
   for (const file of fs.readdirSync(CATALOG_DIR)) {
-    if (/^new_releases(?:_\\d+)?\\.json$/.test(file)) {
+    if (/^new_releases(?:_\d+)?\.json$/.test(file)) {
       fs.rmSync(path.join(CATALOG_DIR, file), { force: true });
     }
   }
