@@ -18,22 +18,22 @@
     {
       "type": "movie",
       "id": "new_releases",
-      "name": "New Releases (Newest) — 2027-01-01 to 2026-09-25"
+      "name": "New Releases (Newest) — 2027-01-01 to 2026-09-26"
     },
     {
       "type": "movie",
       "id": "new_releases_2",
-      "name": "New Releases (Older 1) — 2026-09-25 to 2026-06-04"
+      "name": "New Releases (Older 1) — 2026-09-25 to 2026-06-05"
     },
     {
       "type": "movie",
       "id": "new_releases_3",
-      "name": "New Releases (Older 2) — 2026-06-02 to 2026-02-12"
+      "name": "New Releases (Older 2) — 2026-06-04 to 2026-02-13"
     },
     {
       "type": "movie",
       "id": "new_releases_4",
-      "name": "New Releases (Older 3) — 2026-02-12 to 2025-12-29"
+      "name": "New Releases (Older 3) — 2026-02-13 to 2025-12-30"
     }
   ],
   "behaviorHints": {

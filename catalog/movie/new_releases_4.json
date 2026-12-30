@@ -1,6 +1,22 @@
 {
   "metas": [
     {
+      "id": "tt33508491",
+      "imdb_id": "tt33508491",
+      "tmdb_id": 1442908,
+      "type": "movie",
+      "name": "The Singers",
+      "genres": [
+        "Music",
+        "Drama",
+        "Comedy"
+      ],
+      "releaseInfo": "2026-02-13",
+      "description": "An impromptu singing contest at a dive bar turns a lonely night into a soul-baring moment of shared harmony.",
+      "poster": "https://image.tmdb.org/t/p/w500/a6wheh1243vceZ7Dqb0knYmKqaj.jpg",
+      "background": "https://image.tmdb.org/t/p/original/oTWgvLnMjjsVNdVTZjf5CEnihhw.jpg"
+    },
+    {
       "id": "tt36331860",
       "imdb_id": "tt36331860",
       "tmdb_id": 1317672,
@@ -16,18 +32,18 @@
       "background": "https://image.tmdb.org/t/p/original/ohUhHOqW8cM59Ay5UjqplLzJbH3.jpg"
     },
     {
-      "id": "tt39479604",
-      "imdb_id": "tt39479604",
-      "tmdb_id": 1628484,
+      "id": "tt37970570",
+      "imdb_id": "tt37970570",
+      "tmdb_id": 1530067,
       "type": "movie",
-      "name": "Katt Williams: The Last Report",
+      "name": "Royally Screwed",
       "genres": [
-        "Comedy"
+        "Romance"
       ],
-      "releaseInfo": "2026-02-10",
-      "description": "Back for his fourth Netflix stand-up special, comedy icon Katt Williams delivers his famously bold takes on conspiracies, celebrities and the world at large in this electrifying set.",
-      "poster": "https://image.tmdb.org/t/p/w500/n9UBtHFf1zYk6Vq93MFYdbZVAj4.jpg",
-      "background": "https://image.tmdb.org/t/p/original/ioLTv6BTRT7ShLHcDx8Q5TOXwgk.jpg"
+      "releaseInfo": "2026-02-12",
+      "description": "A rebellious prince and a witty waitress collide in Manhattan, sparking a royal romance that tests tradition, tabloids, and the crown.",
+      "poster": "https://image.tmdb.org/t/p/w500/kZj8mogbWSSX07Yad2sWrGjnR3c.jpg",
+      "background": "https://image.tmdb.org/t/p/original/iCgpdzf21wjnNO7QHP9CpvjG7xQ.jpg"
     },
     {
       "id": "tt33320124",
@@ -46,6 +62,36 @@
       "background": "https://image.tmdb.org/t/p/original/AaKxIOeQycwbjC7Cjz7ZWEAMpQu.jpg"
     },
     {
+      "id": "tt28083456",
+      "imdb_id": "tt28083456",
+      "tmdb_id": 1140498,
+      "type": "movie",
+      "name": "Is This Thing On?",
+      "genres": [
+        "Comedy",
+        "Drama",
+        "Romance"
+      ],
+      "releaseInfo": "2026-02-10",
+      "description": "As their marriage quietly unravels, Alex faces middle age and an impending divorce, seeking new purpose in the New York comedy scene while Tess confronts the sacrifices she made for their family—forcing them to navigate co-parenting, identity, and whether love can take a new form.",
+      "poster": "https://image.tmdb.org/t/p/w500/YD6QzcokTMe3EViM0hLbNCxf4y.jpg",
+      "background": "https://image.tmdb.org/t/p/original/argJlxQHbXAzyH8fKnjLfoEyDcd.jpg"
+    },
+    {
+      "id": "tt39479604",
+      "imdb_id": "tt39479604",
+      "tmdb_id": 1628484,
+      "type": "movie",
+      "name": "Katt Williams: The Last Report",
+      "genres": [
+        "Comedy"
+      ],
+      "releaseInfo": "2026-02-10",
+      "description": "Back for his fourth Netflix stand-up special, comedy icon Katt Williams delivers his famously bold takes on conspiracies, celebrities and the world at large in this electrifying set.",
+      "poster": "https://image.tmdb.org/t/p/w500/n9UBtHFf1zYk6Vq93MFYdbZVAj4.jpg",
+      "background": "https://image.tmdb.org/t/p/original/ioLTv6BTRT7ShLHcDx8Q5TOXwgk.jpg"
+    },
+    {
       "id": "tt32916440",
       "imdb_id": "tt32916440",
       "tmdb_id": 1317288,
@@ -59,21 +105,6 @@
       "description": "Marty Mauser, a young man with a dream no one respects, goes to hell and back in pursuit of greatness.",
       "poster": "https://image.tmdb.org/t/p/w500/lYWEXbQgRTR4ZQleSXAgRbxAjvq.jpg",
       "background": "https://image.tmdb.org/t/p/original/qKWDHofjMHPSEOTLaixkC9ZmjTT.jpg"
-    },
-    {
-      "id": "tt21087510",
-      "imdb_id": "tt21087510",
-      "tmdb_id": 1288246,
-      "type": "movie",
-      "name": "The Huntsman",
-      "genres": [
-        "Thriller",
-        "Mystery"
-      ],
-      "releaseInfo": "2026-02-10",
-      "description": "When an ICU nurse volunteers to help a coma patient accused of murdering six women, he’s drawn into a chilling web of lies, obsession, and deadly secrets as a detective races to stop the killer.",
-      "poster": "https://image.tmdb.org/t/p/w500/eyd4sCE3sa3iOgr1mR02lcrIybr.jpg",
-      "background": "https://image.tmdb.org/t/p/original/woAG66LiyVHaueMVLBkNbYSgJ4c.jpg"
     },
     {
       "id": "tt6374142",
@@ -92,20 +123,19 @@
       "background": "https://image.tmdb.org/t/p/original/pgVvGaqM77sQR90OeMMVNvQAxbg.jpg"
     },
     {
-      "id": "tt28083456",
-      "imdb_id": "tt28083456",
-      "tmdb_id": 1140498,
+      "id": "tt21087510",
+      "imdb_id": "tt21087510",
+      "tmdb_id": 1288246,
       "type": "movie",
-      "name": "Is This Thing On?",
+      "name": "The Huntsman",
       "genres": [
-        "Comedy",
-        "Drama",
-        "Romance"
+        "Thriller",
+        "Mystery"
       ],
       "releaseInfo": "2026-02-10",
-      "description": "As their marriage quietly unravels, Alex faces middle age and an impending divorce, seeking new purpose in the New York comedy scene while Tess confronts the sacrifices she made for their family—forcing them to navigate co-parenting, identity, and whether love can take a new form.",
-      "poster": "https://image.tmdb.org/t/p/w500/YD6QzcokTMe3EViM0hLbNCxf4y.jpg",
-      "background": "https://image.tmdb.org/t/p/original/argJlxQHbXAzyH8fKnjLfoEyDcd.jpg"
+      "description": "When an ICU nurse volunteers to help a coma patient accused of murdering six women, he’s drawn into a chilling web of lies, obsession, and deadly secrets as a detective races to stop the killer.",
+      "poster": "https://image.tmdb.org/t/p/w500/eyd4sCE3sa3iOgr1mR02lcrIybr.jpg",
+      "background": "https://image.tmdb.org/t/p/original/woAG66LiyVHaueMVLBkNbYSgJ4c.jpg"
     },
     {
       "id": "tt21524066",
@@ -138,19 +168,19 @@
       "background": "https://image.tmdb.org/t/p/original/z3euUl9pmRMHPcXQOrU1N8WKZcn.jpg"
     },
     {
-      "id": "tt39354078",
-      "imdb_id": "tt39354078",
-      "tmdb_id": 1618945,
+      "id": "tt34622232",
+      "imdb_id": "tt34622232",
+      "tmdb_id": 1429605,
       "type": "movie",
-      "name": "Yoh! Bestie",
+      "name": "F Valentine's Day",
       "genres": [
         "Romance",
         "Comedy"
       ],
       "releaseInfo": "2026-02-06",
-      "description": "Thando is perpetually unlucky in love, but when her bestie returns from his travels with a fiancée in tow, she's forced to face a new emotion — jealousy.",
-      "poster": "https://image.tmdb.org/t/p/w500/9wBzRaeWfELNOPmcvOVTmB3kDEl.jpg",
-      "background": "https://image.tmdb.org/t/p/original/1EVHnzF3gescyQZSqwbx5LfQ1EN.jpg"
+      "description": "Gina hates her Valentine's Day birthday and travels to Greece to prevent her boyfriend's proposal. With help from vacationers Johnny and his sister Mickey, she schemes to delay it – while questioning her relationship.",
+      "poster": "https://image.tmdb.org/t/p/w500/8zPExowfpfZOTpS1W4J7G27lH4H.jpg",
+      "background": "https://image.tmdb.org/t/p/original/rQXIm9oICpHCBpuHSJ3SwthBQYc.jpg"
     },
     {
       "id": "tt39162904",
@@ -167,19 +197,34 @@
       "background": "https://image.tmdb.org/t/p/original/y5haKgSz1hCDatwIOMuqZ1CFKPW.jpg"
     },
     {
-      "id": "tt34622232",
-      "imdb_id": "tt34622232",
-      "tmdb_id": 1429605,
+      "id": "tt39354078",
+      "imdb_id": "tt39354078",
+      "tmdb_id": 1618945,
       "type": "movie",
-      "name": "F Valentine's Day",
+      "name": "Yoh! Bestie",
       "genres": [
         "Romance",
         "Comedy"
       ],
       "releaseInfo": "2026-02-06",
-      "description": "Gina hates her Valentine's Day birthday and travels to Greece to prevent her boyfriend's proposal. With help from vacationers Johnny and his sister Mickey, she schemes to delay it – while questioning her relationship.",
-      "poster": "https://image.tmdb.org/t/p/w500/8zPExowfpfZOTpS1W4J7G27lH4H.jpg",
-      "background": "https://image.tmdb.org/t/p/original/rQXIm9oICpHCBpuHSJ3SwthBQYc.jpg"
+      "description": "Thando is perpetually unlucky in love, but when her bestie returns from his travels with a fiancée in tow, she's forced to face a new emotion — jealousy.",
+      "poster": "https://image.tmdb.org/t/p/w500/9wBzRaeWfELNOPmcvOVTmB3kDEl.jpg",
+      "background": "https://image.tmdb.org/t/p/original/1EVHnzF3gescyQZSqwbx5LfQ1EN.jpg"
+    },
+    {
+      "id": "tt35718349",
+      "imdb_id": "tt35718349",
+      "tmdb_id": 1433842,
+      "type": "movie",
+      "name": "Relationship Goals",
+      "genres": [
+        "Romance",
+        "Comedy"
+      ],
+      "releaseInfo": "2026-02-04",
+      "description": "When TV producer Leah Caldwell aims to become the first woman running New York's top morning show, her ex competes for the same role. Leah stays focused on her career, until chemistry with her ex challenges her priorities.",
+      "poster": "https://image.tmdb.org/t/p/w500/o7dVxvZIKnAB7k1eeeWp2k14Es7.jpg",
+      "background": "https://image.tmdb.org/t/p/original/dFdFQaffaBNBNM5hzinc6Q0oWDZ.jpg"
     },
     {
       "id": "tt39389929",
@@ -214,19 +259,19 @@
       "background": "https://image.tmdb.org/t/p/original/qz7B5uDspnkoz068wLbLnleotwV.jpg"
     },
     {
-      "id": "tt35718349",
-      "imdb_id": "tt35718349",
-      "tmdb_id": 1433842,
+      "id": "tt14905854",
+      "imdb_id": "tt14905854",
+      "tmdb_id": 858024,
       "type": "movie",
-      "name": "Relationship Goals",
+      "name": "Hamnet",
       "genres": [
-        "Romance",
-        "Comedy"
+        "Drama",
+        "Romance"
       ],
-      "releaseInfo": "2026-02-04",
-      "description": "When TV producer Leah Caldwell aims to become the first woman running New York's top morning show, her ex competes for the same role. Leah stays focused on her career, until chemistry with her ex challenges her priorities.",
-      "poster": "https://image.tmdb.org/t/p/w500/o7dVxvZIKnAB7k1eeeWp2k14Es7.jpg",
-      "background": "https://image.tmdb.org/t/p/original/dFdFQaffaBNBNM5hzinc6Q0oWDZ.jpg"
+      "releaseInfo": "2026-02-03",
+      "description": "The powerful story of love and loss that inspired the creation of Shakespeare's timeless masterpiece, Hamlet.",
+      "poster": "https://image.tmdb.org/t/p/w500/vbeyOZm2bvBXcbgPD3v6o94epPX.jpg",
+      "background": "https://image.tmdb.org/t/p/original/yt9m5CiU2MZkQoNl1kqLPODNR4t.jpg"
     },
     {
       "id": "tt39338773",
@@ -256,21 +301,6 @@
       "description": "Trying to escape her past, Millie Calloway accepts a job as a live-in housemaid for the wealthy Nina and Andrew Winchester. But what begins as a dream job quickly unravels into something far more dangerous—a sexy, seductive game of secrets, scandal, and power.",
       "poster": "https://image.tmdb.org/t/p/w500/cWsBscZzwu5brg9YjNkGewRUvJX.jpg",
       "background": "https://image.tmdb.org/t/p/original/zTnAnYIn0Iv3cn0ZHlzLhou3ybm.jpg"
-    },
-    {
-      "id": "tt14905854",
-      "imdb_id": "tt14905854",
-      "tmdb_id": 858024,
-      "type": "movie",
-      "name": "Hamnet",
-      "genres": [
-        "Drama",
-        "Romance"
-      ],
-      "releaseInfo": "2026-02-03",
-      "description": "The powerful story of love and loss that inspired the creation of Shakespeare's timeless masterpiece, Hamlet.",
-      "poster": "https://image.tmdb.org/t/p/w500/vbeyOZm2bvBXcbgPD3v6o94epPX.jpg",
-      "background": "https://image.tmdb.org/t/p/original/yt9m5CiU2MZkQoNl1kqLPODNR4t.jpg"
     },
     {
       "id": "tt34880924",
@@ -323,21 +353,6 @@
       "background": "https://image.tmdb.org/t/p/original/cGVgsM30hIvArB7UUAS1KlTedNL.jpg"
     },
     {
-      "id": "tt39565775",
-      "imdb_id": "tt39565775",
-      "tmdb_id": 1627824,
-      "type": "movie",
-      "name": "Rocky's Cat-astrophe",
-      "genres": [
-        "Animation",
-        "Family"
-      ],
-      "releaseInfo": "2026-01-30",
-      "description": "When one of Humdinger's schemes goes awry, a Junkyard Kitten's home is destroyed and Rocky bites off more than he can chew when he invites the kitten to stay at the Lookout overnight. While the kitten causes more trouble than expected, Rocky learns that even heroes need help.",
-      "poster": "https://image.tmdb.org/t/p/w500/bdwtHeUoAZmmHbe425J2XiiwVhm.jpg",
-      "background": "https://image.tmdb.org/t/p/original/slgx2ur9DnHRVLBJYfONL4T7wyx.jpg"
-    },
-    {
       "id": "tt39320452",
       "imdb_id": "tt39320452",
       "tmdb_id": 1613335,
@@ -353,20 +368,6 @@
       "background": "https://image.tmdb.org/t/p/original/1VSS8owtFBcpeH2b9vWRLsH7IBv.jpg"
     },
     {
-      "id": "tt39282210",
-      "imdb_id": "tt39282210",
-      "tmdb_id": 1600513,
-      "type": "movie",
-      "name": "Terri Joe: Missionary in Miami",
-      "genres": [
-        "Comedy"
-      ],
-      "releaseInfo": "2026-01-30",
-      "description": "In this wild farce, Southern Belle Terri Joe ventures to Miami to outrun wacky criminals and find a new church where she can atone for her sins.",
-      "poster": "https://image.tmdb.org/t/p/w500/2cNfetC40BtP2lyk5oOxJXEwm6e.jpg",
-      "background": "https://image.tmdb.org/t/p/original/dl0pL20Fnk1QpnZI0PCkC8EjEkd.jpg"
-    },
-    {
       "id": "tt31841936",
       "imdb_id": "tt31841936",
       "tmdb_id": 1287063,
@@ -379,6 +380,35 @@
       "description": "In the aftermath of an explosion that rocked the Pike River Mine and took the lives of 29 West Coasters, two women step up to fight for accountability.",
       "poster": "https://image.tmdb.org/t/p/w500/6I9RUAVaYBWjG3lFamEBs9B8jMN.jpg",
       "background": "https://image.tmdb.org/t/p/original/bF9TE1PsxtupqJqdECTWBOBU1nN.jpg"
+    },
+    {
+      "id": "tt39565775",
+      "imdb_id": "tt39565775",
+      "tmdb_id": 1627824,
+      "type": "movie",
+      "name": "Rocky's Cat-astrophe",
+      "genres": [
+        "Animation",
+        "Family"
+      ],
+      "releaseInfo": "2026-01-30",
+      "description": "When one of Humdinger's schemes goes awry, a Junkyard Kitten's home is destroyed and Rocky bites off more than he can chew when he invites the kitten to stay at the Lookout overnight. While the kitten causes more trouble than expected, Rocky learns that even heroes need help.",
+      "poster": "https://image.tmdb.org/t/p/w500/bdwtHeUoAZmmHbe425J2XiiwVhm.jpg",
+      "background": "https://image.tmdb.org/t/p/original/slgx2ur9DnHRVLBJYfONL4T7wyx.jpg"
+    },
+    {
+      "id": "tt39282210",
+      "imdb_id": "tt39282210",
+      "tmdb_id": 1600513,
+      "type": "movie",
+      "name": "Terri Joe: Missionary in Miami",
+      "genres": [
+        "Comedy"
+      ],
+      "releaseInfo": "2026-01-30",
+      "description": "In this wild farce, Southern Belle Terri Joe ventures to Miami to outrun wacky criminals and find a new church where she can atone for her sins.",
+      "poster": "https://image.tmdb.org/t/p/w500/2cNfetC40BtP2lyk5oOxJXEwm6e.jpg",
+      "background": "https://image.tmdb.org/t/p/original/dl0pL20Fnk1QpnZI0PCkC8EjEkd.jpg"
     },
     {
       "id": "tt33046197",
@@ -413,35 +443,6 @@
       "background": "https://image.tmdb.org/t/p/original/3m4jsYrVGx5hZCofSaUd6eNWzXD.jpg"
     },
     {
-      "id": "tt39151076",
-      "imdb_id": "tt39151076",
-      "tmdb_id": 1599087,
-      "type": "movie",
-      "name": "Mike Epps: Delusional",
-      "genres": [
-        "Comedy"
-      ],
-      "releaseInfo": "2026-01-27",
-      "description": "Follows comedian Mike Epps as he discusses how a little delusion and a lot of hustle made him a star.",
-      "poster": "https://image.tmdb.org/t/p/w500/4vnxJozxtK9K65UYXH2RNsE2Edo.jpg",
-      "background": "https://image.tmdb.org/t/p/original/cRxkvkJi9dK19bei89r7CYZYyH6.jpg"
-    },
-    {
-      "id": "tt30096221",
-      "imdb_id": "tt30096221",
-      "tmdb_id": 1206008,
-      "type": "movie",
-      "name": "Ella McCay",
-      "genres": [
-        "Comedy",
-        "Drama"
-      ],
-      "releaseInfo": "2026-01-27",
-      "description": "An idealistic young politician juggles familial issues and a challenging work life while preparing to take over the job of her mentor, the state’s longtime incumbent governor.",
-      "poster": "https://image.tmdb.org/t/p/w500/iQCtK477yqp6xnHHrQG2P0lXoow.jpg",
-      "background": "https://image.tmdb.org/t/p/original/9cd1zsxcOAcBW01WDOWz8EODTS0.jpg"
-    },
-    {
       "id": "tt15678738",
       "imdb_id": "tt15678738",
       "tmdb_id": 1167307,
@@ -460,19 +461,19 @@
       "background": "https://image.tmdb.org/t/p/original/mZ6J2g6HCV2gj3iuCdSxcyBXq9c.jpg"
     },
     {
-      "id": "tt34250044",
-      "imdb_id": "tt34250044",
-      "tmdb_id": 1159539,
+      "id": "tt30096221",
+      "imdb_id": "tt30096221",
+      "tmdb_id": 1206008,
       "type": "movie",
-      "name": "Peter Hujar's Day",
+      "name": "Ella McCay",
       "genres": [
-        "Drama",
-        "History"
+        "Comedy",
+        "Drama"
       ],
       "releaseInfo": "2026-01-27",
-      "description": "A recently discovered conversation between photographer Peter Hujar and his friend Linda Rosenkrantz in 1974 reveals a glimpse into New York City’s downtown art scene and the personal struggles and epiphanies that define an artist’s life.",
-      "poster": "https://image.tmdb.org/t/p/w500/awq1O9RRi6JW74fDmGXJJGD5le8.jpg",
-      "background": "https://image.tmdb.org/t/p/original/ickUXG5jIuBmjgiLIjseX8nlm6M.jpg"
+      "description": "An idealistic young politician juggles familial issues and a challenging work life while preparing to take over the job of her mentor, the state’s longtime incumbent governor.",
+      "poster": "https://image.tmdb.org/t/p/w500/iQCtK477yqp6xnHHrQG2P0lXoow.jpg",
+      "background": "https://image.tmdb.org/t/p/original/9cd1zsxcOAcBW01WDOWz8EODTS0.jpg"
     },
     {
       "id": "tt14850054",
@@ -489,6 +490,35 @@
       "description": "Having found the safety of the Greenland bunker after the comet Clarke decimated the Earth, the Garrity family must now risk everything to embark on a perilous journey across the wasteland of Europe to find a new home.",
       "poster": "https://image.tmdb.org/t/p/w500/z2tqCJLsw6uEJ8nJV8BsQXGa3dr.jpg",
       "background": "https://image.tmdb.org/t/p/original/cLFbDVfhllIMybpo2fkGNzehiQG.jpg"
+    },
+    {
+      "id": "tt39151076",
+      "imdb_id": "tt39151076",
+      "tmdb_id": 1599087,
+      "type": "movie",
+      "name": "Mike Epps: Delusional",
+      "genres": [
+        "Comedy"
+      ],
+      "releaseInfo": "2026-01-27",
+      "description": "Follows comedian Mike Epps as he discusses how a little delusion and a lot of hustle made him a star.",
+      "poster": "https://image.tmdb.org/t/p/w500/4vnxJozxtK9K65UYXH2RNsE2Edo.jpg",
+      "background": "https://image.tmdb.org/t/p/original/cRxkvkJi9dK19bei89r7CYZYyH6.jpg"
+    },
+    {
+      "id": "tt34250044",
+      "imdb_id": "tt34250044",
+      "tmdb_id": 1159539,
+      "type": "movie",
+      "name": "Peter Hujar's Day",
+      "genres": [
+        "Drama",
+        "History"
+      ],
+      "releaseInfo": "2026-01-27",
+      "description": "A recently discovered conversation between photographer Peter Hujar and his friend Linda Rosenkrantz in 1974 reveals a glimpse into New York City’s downtown art scene and the personal struggles and epiphanies that define an artist’s life.",
+      "poster": "https://image.tmdb.org/t/p/w500/awq1O9RRi6JW74fDmGXJJGD5le8.jpg",
+      "background": "https://image.tmdb.org/t/p/original/ickUXG5jIuBmjgiLIjseX8nlm6M.jpg"
     },
     {
       "id": "tt26443597",
@@ -524,21 +554,6 @@
       "background": "https://image.tmdb.org/t/p/original/f6Mv304npODDBADH9HnY7EDahlM.jpg"
     },
     {
-      "id": "tt33987666",
-      "imdb_id": "tt33987666",
-      "tmdb_id": 1617852,
-      "type": "movie",
-      "name": "Speed Faster",
-      "genres": [
-        "Action",
-        "Thriller"
-      ],
-      "releaseInfo": "2026-01-23",
-      "description": "Ace and his crew of elite street racers are forced into a high-stakes mission when a shadowy organization threatens someone close to him. In the aftermath of Four Amigos, they find themselves working for the infamous Church of Assassins, tasked with pulling off an impossible job. But as they push their limits, they uncover a chilling truth-failure was always part of the plan. Betrayal, speed, and survival collide in this adrenaline-fueled thriller where the real race isn't just for victory, but for their lives.",
-      "poster": "https://image.tmdb.org/t/p/w500/dKYp9uUlDufvL0gWHve8nuzePdk.jpg",
-      "background": "https://image.tmdb.org/t/p/original/nUMclZJRRwREfeP8liJ7LOddjnY.jpg"
-    },
-    {
       "id": "tt38598912",
       "imdb_id": "tt38598912",
       "tmdb_id": 1599090,
@@ -552,6 +567,21 @@
       "description": "No ropes. No fear. Free solo legend Alex Honnold risks it all in a high-stakes, live ascent of one of the world's tallest skyscrapers in Taipei, Taiwan.",
       "poster": "https://image.tmdb.org/t/p/w500/rXFbddDZvUcg2y5LSP24C7KCzW4.jpg",
       "background": "https://image.tmdb.org/t/p/original/ln4AcBFey31UWfW3cQdKPwdfvAd.jpg"
+    },
+    {
+      "id": "tt33987666",
+      "imdb_id": "tt33987666",
+      "tmdb_id": 1617852,
+      "type": "movie",
+      "name": "Speed Faster",
+      "genres": [
+        "Action",
+        "Thriller"
+      ],
+      "releaseInfo": "2026-01-23",
+      "description": "Ace and his crew of elite street racers are forced into a high-stakes mission when a shadowy organization threatens someone close to him. In the aftermath of Four Amigos, they find themselves working for the infamous Church of Assassins, tasked with pulling off an impossible job. But as they push their limits, they uncover a chilling truth-failure was always part of the plan. Betrayal, speed, and survival collide in this adrenaline-fueled thriller where the real race isn't just for victory, but for their lives.",
+      "poster": "https://image.tmdb.org/t/p/w500/dKYp9uUlDufvL0gWHve8nuzePdk.jpg",
+      "background": "https://image.tmdb.org/t/p/original/nUMclZJRRwREfeP8liJ7LOddjnY.jpg"
     },
     {
       "id": "tt39308381",
@@ -580,22 +610,6 @@
       "description": "Elizabeth Smart's harrowing abduction at 14 from her family's Utah home unfolds through her own words and never-before-seen material in this documentary.",
       "poster": "https://image.tmdb.org/t/p/w500/8yuMPfz154d0PqX5PFXmgCCuTGd.jpg",
       "background": "https://image.tmdb.org/t/p/original/n2WschLfgBrF2Dj0SkdCL94q2jC.jpg"
-    },
-    {
-      "id": "tt21825416",
-      "imdb_id": "tt21825416",
-      "tmdb_id": 1443940,
-      "type": "movie",
-      "name": "Truth & Treason",
-      "genres": [
-        "History",
-        "Drama",
-        "Thriller"
-      ],
-      "releaseInfo": "2026-01-20",
-      "description": "In 1941 Nazi Germany, 16-year-old Helmuth Hübener begins questioning the regime after learning the truth about the war and seeing his Jewish friend persecuted. With two friends, he secretly listens to banned foreign broadcasts and distributes leaflets exposing Nazi lies. As the Gestapo closes in, the teenagers face mounting danger for choosing conscience over obedience. Based on the true story of one of Germany’s youngest resistance fighters.",
-      "poster": "https://image.tmdb.org/t/p/w500/vJdXh0Ezcftep9ft9zvL8eI0EoI.jpg",
-      "background": "https://image.tmdb.org/t/p/original/yUBjDdAfZqg09f1Uu3Lu5cw2xPP.jpg"
     },
     {
       "id": "tt32641442",
@@ -631,20 +645,20 @@
       "background": "https://image.tmdb.org/t/p/original/pMxO1beNNFYMDM7RcDyKW5Wheuz.jpg"
     },
     {
-      "id": "tt36734810",
-      "imdb_id": "tt36734810",
-      "tmdb_id": 1621114,
+      "id": "tt21825416",
+      "imdb_id": "tt21825416",
+      "tmdb_id": 1443940,
       "type": "movie",
-      "name": "Sleeping Beauty Next Door",
+      "name": "Truth & Treason",
       "genres": [
-        "Comedy",
+        "History",
         "Drama",
-        "Romance"
+        "Thriller"
       ],
-      "releaseInfo": "2026-01-16",
-      "description": "Sydney's rare condition makes her collapse whenever emotions run high-especially in love. When her charming new neighbor Taylor steals her heart, she must fight to stay awake long enough to turn her dream romance into reality.",
-      "poster": "https://image.tmdb.org/t/p/w500/fpjjF8rBI071HMZfLYXdoQHYxYk.jpg",
-      "background": "https://image.tmdb.org/t/p/original/lvCePLvpk7DIrxgWqusZCetjwT7.jpg"
+      "releaseInfo": "2026-01-20",
+      "description": "In 1941 Nazi Germany, 16-year-old Helmuth Hübener begins questioning the regime after learning the truth about the war and seeing his Jewish friend persecuted. With two friends, he secretly listens to banned foreign broadcasts and distributes leaflets exposing Nazi lies. As the Gestapo closes in, the teenagers face mounting danger for choosing conscience over obedience. Based on the true story of one of Germany’s youngest resistance fighters.",
+      "poster": "https://image.tmdb.org/t/p/w500/vJdXh0Ezcftep9ft9zvL8eI0EoI.jpg",
+      "background": "https://image.tmdb.org/t/p/original/yUBjDdAfZqg09f1Uu3Lu5cw2xPP.jpg"
     },
     {
       "id": "tt36934619",
@@ -660,6 +674,22 @@
       "description": "A rebellious student and a perfectionist overachiever form an unlikely alliance in their race for student body president, discovering unexpected feelings along the way.",
       "poster": "https://image.tmdb.org/t/p/w500/9lmyPaz7yTabWW2yiAkw952CvRQ.jpg",
       "background": "https://image.tmdb.org/t/p/original/p6RXoveMLzMGrmfCsRgARNRIYHZ.jpg"
+    },
+    {
+      "id": "tt36734810",
+      "imdb_id": "tt36734810",
+      "tmdb_id": 1621114,
+      "type": "movie",
+      "name": "Sleeping Beauty Next Door",
+      "genres": [
+        "Comedy",
+        "Drama",
+        "Romance"
+      ],
+      "releaseInfo": "2026-01-16",
+      "description": "Sydney's rare condition makes her collapse whenever emotions run high-especially in love. When her charming new neighbor Taylor steals her heart, she must fight to stay awake long enough to turn her dream romance into reality.",
+      "poster": "https://image.tmdb.org/t/p/w500/fpjjF8rBI071HMZfLYXdoQHYxYk.jpg",
+      "background": "https://image.tmdb.org/t/p/original/lvCePLvpk7DIrxgWqusZCetjwT7.jpg"
     },
     {
       "id": "tt32642706",
@@ -708,22 +738,6 @@
       "background": "https://image.tmdb.org/t/p/original/fnvTC96lA7pf8ZlMKI2FgBZ86AP.jpg"
     },
     {
-      "id": "tt38238651",
-      "imdb_id": "tt38238651",
-      "tmdb_id": 1584215,
-      "type": "movie",
-      "name": "The Internship",
-      "genres": [
-        "Action",
-        "Mystery",
-        "Thriller"
-      ],
-      "releaseInfo": "2026-01-13",
-      "description": "A CIA-trained assassin recruits other graduates from her secret childhood program, The Internship, to violently destroy the organization. The CIA fights back with deadly force.",
-      "poster": "https://image.tmdb.org/t/p/w500/fYqSOkix4rbDiZW0ACNnvZCpT6X.jpg",
-      "background": "https://image.tmdb.org/t/p/original/eUERZRVjCTNdgnESlQxyaOJ2d4K.jpg"
-    },
-    {
       "id": "tt30825636",
       "imdb_id": "tt30825636",
       "tmdb_id": 1425567,
@@ -738,22 +752,6 @@
       "description": "A legendary TV star solves a murder mystery at her country estate.",
       "poster": "https://image.tmdb.org/t/p/w500/zbaHOXKKGoSkZeAEBDwLnttp6I8.jpg",
       "background": "https://image.tmdb.org/t/p/original/nUMDDTiywGAj0BJQynbyNJpE2Dw.jpg"
-    },
-    {
-      "id": "tt30343021",
-      "imdb_id": "tt30343021",
-      "tmdb_id": 1371185,
-      "type": "movie",
-      "name": "Song Sung Blue",
-      "genres": [
-        "Music",
-        "Romance",
-        "Drama"
-      ],
-      "releaseInfo": "2026-01-13",
-      "description": "Based on a true story, two down-on-their-luck musicians form a joyous Neil Diamond tribute band, proving it's never too late to find love and follow your dreams.",
-      "poster": "https://image.tmdb.org/t/p/w500/xStmzLprgzqjzfvpBI7uTbcRpwQ.jpg",
-      "background": "https://image.tmdb.org/t/p/original/8dlna8rRcf5gDCRzEsjtHizpj1X.jpg"
     },
     {
       "id": "tt29361963",
@@ -785,6 +783,22 @@
       "background": "https://image.tmdb.org/t/p/original/euoXeFAOt9o7yAWA9zGZk7DdZWZ.jpg"
     },
     {
+      "id": "tt30343021",
+      "imdb_id": "tt30343021",
+      "tmdb_id": 1371185,
+      "type": "movie",
+      "name": "Song Sung Blue",
+      "genres": [
+        "Music",
+        "Romance",
+        "Drama"
+      ],
+      "releaseInfo": "2026-01-13",
+      "description": "Based on a true story, two down-on-their-luck musicians form a joyous Neil Diamond tribute band, proving it's never too late to find love and follow your dreams.",
+      "poster": "https://image.tmdb.org/t/p/w500/xStmzLprgzqjzfvpBI7uTbcRpwQ.jpg",
+      "background": "https://image.tmdb.org/t/p/original/8dlna8rRcf5gDCRzEsjtHizpj1X.jpg"
+    },
+    {
       "id": "tt5050634",
       "imdb_id": "tt5050634",
       "tmdb_id": 434853,
@@ -799,6 +813,22 @@
       "description": "After a fatal test shuts down their project, a disgraced team of scientists enters the criminal underworld to rebuild a forbidden space-bending engine that could rescue humanity or annihilate it entirely.",
       "poster": "https://image.tmdb.org/t/p/w500/uje1ecKMnNpZp0at5TxlvVgVXqI.jpg",
       "background": "https://image.tmdb.org/t/p/original/w1Z1I9PqTK5UjG6RVAFXLCjp1Sw.jpg"
+    },
+    {
+      "id": "tt38238651",
+      "imdb_id": "tt38238651",
+      "tmdb_id": 1584215,
+      "type": "movie",
+      "name": "The Internship",
+      "genres": [
+        "Action",
+        "Mystery",
+        "Thriller"
+      ],
+      "releaseInfo": "2026-01-13",
+      "description": "A CIA-trained assassin recruits other graduates from her secret childhood program, The Internship, to violently destroy the organization. The CIA fights back with deadly force.",
+      "poster": "https://image.tmdb.org/t/p/w500/fYqSOkix4rbDiZW0ACNnvZCpT6X.jpg",
+      "background": "https://image.tmdb.org/t/p/original/eUERZRVjCTNdgnESlQxyaOJ2d4K.jpg"
     },
     {
       "id": "tt39307372",
@@ -829,6 +859,20 @@
       "background": "https://image.tmdb.org/t/p/original/edGuDPKY6qHBg9hYvmnvLjcFoy4.jpg"
     },
     {
+      "id": "tt22335734",
+      "imdb_id": "tt22335734",
+      "tmdb_id": 1480860,
+      "type": "movie",
+      "name": "Bulls",
+      "genres": [
+        "Comedy"
+      ],
+      "releaseInfo": "2026-01-09",
+      "description": "Two down-on-their-luck half-brothers run a failing dive bar in Indiana and get a shot at taking on England’s elite darts champions.",
+      "poster": "https://image.tmdb.org/t/p/w500/6X5bcc4vTGzwDpbpZBMRDPwdLwj.jpg",
+      "background": "https://image.tmdb.org/t/p/original/7gVrRVOjnwLO70FeA4ycjW99cyL.jpg"
+    },
+    {
       "id": "tt27674706",
       "imdb_id": "tt27674706",
       "tmdb_id": 1601243,
@@ -844,20 +888,6 @@
       "description": "After retiring from the police force, a relentless detective haunted by the tragic loss of his closest friend sets out on a perilous quest for vengeance, seeking redemption and fighting to restore justice to the streets he once swore to protect.",
       "poster": "https://image.tmdb.org/t/p/w500/tsE3nySukwrfUjouz8vzvKTcXNC.jpg",
       "background": "https://image.tmdb.org/t/p/original/diKBJ2kJHHfm4nmHTHhprBgfHIF.jpg"
-    },
-    {
-      "id": "tt22335734",
-      "imdb_id": "tt22335734",
-      "tmdb_id": 1480860,
-      "type": "movie",
-      "name": "Bulls",
-      "genres": [
-        "Comedy"
-      ],
-      "releaseInfo": "2026-01-09",
-      "description": "Two down-on-their-luck half-brothers run a failing dive bar in Indiana and get a shot at taking on England’s elite darts champions.",
-      "poster": "https://image.tmdb.org/t/p/w500/6X5bcc4vTGzwDpbpZBMRDPwdLwj.jpg",
-      "background": "https://image.tmdb.org/t/p/original/7gVrRVOjnwLO70FeA4ycjW99cyL.jpg"
     },
     {
       "id": "tt22740896",
@@ -917,21 +947,6 @@
       "background": "https://image.tmdb.org/t/p/original/iMWiF9Bsap49MJrAdylo7VudBoh.jpg"
     },
     {
-      "id": "tt34965959",
-      "imdb_id": "tt34965959",
-      "tmdb_id": 1400744,
-      "type": "movie",
-      "name": "Zodiac Killer Project",
-      "genres": [
-        "Documentary",
-        "Crime"
-      ],
-      "releaseInfo": "2026-01-06",
-      "description": "Against the backdrop of deserted spaces, a filmmaker explores his abandoned Zodiac Killer documentary, delving into the true crime genre's inner workings at a saturation point.",
-      "poster": "https://image.tmdb.org/t/p/w500/x1ZOSia1JA6SnRyokBOoVje2L67.jpg",
-      "background": "https://image.tmdb.org/t/p/original/1EXHKv9CEIWdTzYTgy04qyd20Bp.jpg"
-    },
-    {
       "id": "tt31227572",
       "imdb_id": "tt31227572",
       "tmdb_id": 1242898,
@@ -946,6 +961,21 @@
       "description": "Cast out from his clan, a young Predator finds an unlikely ally in a damaged android and embarks on a treacherous journey in search of the ultimate adversary.",
       "poster": "https://image.tmdb.org/t/p/w500/pHpq9yNUIo6aDoCXEBzjSolywgz.jpg",
       "background": "https://image.tmdb.org/t/p/original/82lM4GJ9uuNvNDOEpxFy77uv4Ak.jpg"
+    },
+    {
+      "id": "tt34965959",
+      "imdb_id": "tt34965959",
+      "tmdb_id": 1400744,
+      "type": "movie",
+      "name": "Zodiac Killer Project",
+      "genres": [
+        "Documentary",
+        "Crime"
+      ],
+      "releaseInfo": "2026-01-06",
+      "description": "Against the backdrop of deserted spaces, a filmmaker explores his abandoned Zodiac Killer documentary, delving into the true crime genre's inner workings at a saturation point.",
+      "poster": "https://image.tmdb.org/t/p/w500/x1ZOSia1JA6SnRyokBOoVje2L67.jpg",
+      "background": "https://image.tmdb.org/t/p/original/1EXHKv9CEIWdTzYTgy04qyd20Bp.jpg"
     },
     {
       "id": "tt33994243",
@@ -1051,20 +1081,6 @@
       "description": "As an angry mob rises against the Wicked Witch, Glinda and Elphaba must unite one last time with honesty and empathy to fulfill their shared destiny and change the fate of Oz forever.",
       "poster": "https://image.tmdb.org/t/p/w500/si9tolnefLSUKaqQEGz1bWArOaL.jpg",
       "background": "https://image.tmdb.org/t/p/original/l8pwO23MCvqYumzozpxynCNfck1.jpg"
-    },
-    {
-      "id": "tt39222512",
-      "imdb_id": "tt39222512",
-      "tmdb_id": 1601000,
-      "type": "movie",
-      "name": "Critical Incident: Death at the Border",
-      "genres": [
-        "Documentary"
-      ],
-      "releaseInfo": "2025-12-29",
-      "description": "Revisits the 2010 death of Anastasio Hernández-Rojas, an undocumented Mexican immigrant who died while in custody at the border. When eye-witness video emerges, it sparks a far-reaching investigation from a border checkpoint to Washington D.C. CRITICAL INCIDENT chronicles journalists’, lawyers’, and family members’ efforts to explore the Border Patrol’s involvement in the incident, ultimately pointing to cover-ups, and uncovering the existence of a little-known unit inside the agency that had been involved in other border related incident.",
-      "poster": "https://image.tmdb.org/t/p/w500/gThb7GuqTZ19EHgcvX3GSDdNBqJ.jpg",
-      "background": "https://image.tmdb.org/t/p/original/t2p67zRXn00bUrw94HReWdTp7Q0.jpg"
     }
   ]
 }

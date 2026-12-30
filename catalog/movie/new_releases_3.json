@@ -1,19 +1,33 @@
 {
   "metas": [
     {
-      "id": "tt34379307",
-      "imdb_id": "tt34379307",
-      "tmdb_id": 1380316,
+      "id": "tt23745668",
+      "imdb_id": "tt23745668",
+      "tmdb_id": 1286491,
       "type": "movie",
-      "name": "Is God Is",
+      "name": "Jimpa",
       "genres": [
-        "Thriller",
         "Drama"
       ],
-      "releaseInfo": "2026-06-02",
-      "description": "Two sisters embark on an epic quest for revenge, confronting a charged family history that pushes them to extraordinary lengths.",
-      "poster": "https://image.tmdb.org/t/p/w500/rCYQGHdoz7qwYsb6wXETJfUfDLX.jpg",
-      "background": "https://image.tmdb.org/t/p/original/6AS9zVu3rUs7dj4N2ZNnKjI8YZ1.jpg"
+      "releaseInfo": "2026-06-04",
+      "description": "Hannah and her non-binary teenager Frances visit her gay grandfather Jimpa in Amsterdam. Frances expresses a desire to stay with their grandfather for a year, challenging Hannah's parenting beliefs and forcing her to confront past issues.",
+      "poster": "https://image.tmdb.org/t/p/w500/giSERsYBGUcfj9ctB0h9d5ympo8.jpg",
+      "background": "https://image.tmdb.org/t/p/original/lKSxL53zjKG1xpXcGEhIyczx1k9.jpg"
+    },
+    {
+      "id": "tt42192165",
+      "imdb_id": "tt42192165",
+      "tmdb_id": 1693002,
+      "type": "movie",
+      "name": "The Murder of Rachel Nickell",
+      "genres": [
+        "Documentary",
+        "Crime"
+      ],
+      "releaseInfo": "2026-06-04",
+      "description": "A young mother is killed in broad daylight on London's Wimbledon Common — in front of her toddler. This documentary examines the yearslong murder case.",
+      "poster": "https://image.tmdb.org/t/p/w500/9f8Qi7xEZCDSytM5theOokwpZI0.jpg",
+      "background": "https://image.tmdb.org/t/p/original/yKeYZOmBMQUMKpMlJJF8q4riYpl.jpg"
     },
     {
       "id": "tt33712666",
@@ -60,6 +74,21 @@
       "description": "A covert team of elite operatives are living in the shadows. When a ruthless despot steals a billion-dollar fortune, they're sent to take it back—an impossible heist that erupts into a deadly game of strategy, deception and survival.",
       "poster": "https://image.tmdb.org/t/p/w500/dQgIcW6Th08kMRf2HBoYWoFE6OD.jpg",
       "background": "https://image.tmdb.org/t/p/original/qcIKxhqGMIj8uujsSoSMZWr8QqU.jpg"
+    },
+    {
+      "id": "tt34379307",
+      "imdb_id": "tt34379307",
+      "tmdb_id": 1380316,
+      "type": "movie",
+      "name": "Is God Is",
+      "genres": [
+        "Thriller",
+        "Drama"
+      ],
+      "releaseInfo": "2026-06-02",
+      "description": "Two sisters embark on an epic quest for revenge, confronting a charged family history that pushes them to extraordinary lengths.",
+      "poster": "https://image.tmdb.org/t/p/w500/rCYQGHdoz7qwYsb6wXETJfUfDLX.jpg",
+      "background": "https://image.tmdb.org/t/p/original/6AS9zVu3rUs7dj4N2ZNnKjI8YZ1.jpg"
     },
     {
       "id": "tt0105629",
@@ -181,6 +210,56 @@
       "background": "https://image.tmdb.org/t/p/original/ldUVeDfA5ID2vchHGejrEltoBSN.jpg"
     },
     {
+      "id": "tt2467700",
+      "imdb_id": "tt2467700",
+      "tmdb_id": 539745,
+      "type": "movie",
+      "name": "Animal Farm",
+      "genres": [
+        "Animation",
+        "Comedy",
+        "Drama",
+        "Family",
+        "Science Fiction"
+      ],
+      "releaseInfo": "2026-05-26",
+      "description": "A group of farm animals rise up against their neglectful owner, dreaming of equality and freedom. But as the pigs take control, the revolution turns into tyranny, with truth rewritten and dissent crushed.",
+      "poster": "https://image.tmdb.org/t/p/w500/6pzI1DIlxwAFffw9OZcG6cr031U.jpg",
+      "background": "https://image.tmdb.org/t/p/original/msl0OTRGavjjzzPZmNuXbC0gv9M.jpg"
+    },
+    {
+      "id": "tt13570066",
+      "imdb_id": "tt13570066",
+      "tmdb_id": 898704,
+      "type": "movie",
+      "name": "Desert Warrior",
+      "genres": [
+        "History",
+        "War",
+        "Action"
+      ],
+      "releaseInfo": "2026-05-26",
+      "description": "In 7th-century Arabia, Princess Hind becomes a warrior to defy the ruthless Emperor Kisra. Forged into a warrior and aided by legendary bandit Hanzala, Hind unites warring tribes for a last stand—the historic Battle of Dhi Qar—that will change history.",
+      "poster": "https://image.tmdb.org/t/p/w500/nqpBWqXqK5y0RczF5efEp1BNQ2H.jpg",
+      "background": "https://image.tmdb.org/t/p/original/ohlNSR8MsHk5e6fcAxqAJmcz4Sm.jpg"
+    },
+    {
+      "id": "tt34685692",
+      "imdb_id": "tt34685692",
+      "tmdb_id": 1390300,
+      "type": "movie",
+      "name": "Over Your Dead Body",
+      "genres": [
+        "Action",
+        "Comedy",
+        "Thriller"
+      ],
+      "releaseInfo": "2026-05-26",
+      "description": "A dysfunctional couple head to a remote cabin to \"reconnect\", but each has secret intentions to kill the other.",
+      "poster": "https://image.tmdb.org/t/p/w500/kZCauMzAt9eMAhLMopCqnFw1Q5k.jpg",
+      "background": "https://image.tmdb.org/t/p/original/sb76azrAXr9U13uEQxNP5e3fujY.jpg"
+    },
+    {
       "id": "tt41801288",
       "imdb_id": "tt41801288",
       "tmdb_id": 1684246,
@@ -211,56 +290,6 @@
       "background": "https://image.tmdb.org/t/p/original/tHb7XxWolYjgkvnRLXQWHauTGqK.jpg"
     },
     {
-      "id": "tt34685692",
-      "imdb_id": "tt34685692",
-      "tmdb_id": 1390300,
-      "type": "movie",
-      "name": "Over Your Dead Body",
-      "genres": [
-        "Action",
-        "Comedy",
-        "Thriller"
-      ],
-      "releaseInfo": "2026-05-26",
-      "description": "A dysfunctional couple head to a remote cabin to \"reconnect\", but each has secret intentions to kill the other.",
-      "poster": "https://image.tmdb.org/t/p/w500/kZCauMzAt9eMAhLMopCqnFw1Q5k.jpg",
-      "background": "https://image.tmdb.org/t/p/original/sb76azrAXr9U13uEQxNP5e3fujY.jpg"
-    },
-    {
-      "id": "tt13570066",
-      "imdb_id": "tt13570066",
-      "tmdb_id": 898704,
-      "type": "movie",
-      "name": "Desert Warrior",
-      "genres": [
-        "History",
-        "War",
-        "Action"
-      ],
-      "releaseInfo": "2026-05-26",
-      "description": "In 7th-century Arabia, Princess Hind becomes a warrior to defy the ruthless Emperor Kisra. Forged into a warrior and aided by legendary bandit Hanzala, Hind unites warring tribes for a last stand—the historic Battle of Dhi Qar—that will change history.",
-      "poster": "https://image.tmdb.org/t/p/w500/nqpBWqXqK5y0RczF5efEp1BNQ2H.jpg",
-      "background": "https://image.tmdb.org/t/p/original/ohlNSR8MsHk5e6fcAxqAJmcz4Sm.jpg"
-    },
-    {
-      "id": "tt2467700",
-      "imdb_id": "tt2467700",
-      "tmdb_id": 539745,
-      "type": "movie",
-      "name": "Animal Farm",
-      "genres": [
-        "Animation",
-        "Comedy",
-        "Drama",
-        "Family",
-        "Science Fiction"
-      ],
-      "releaseInfo": "2026-05-26",
-      "description": "A group of farm animals rise up against their neglectful owner, dreaming of equality and freedom. But as the pigs take control, the revolution turns into tyranny, with truth rewritten and dissent crushed.",
-      "poster": "https://image.tmdb.org/t/p/w500/6pzI1DIlxwAFffw9OZcG6cr031U.jpg",
-      "background": "https://image.tmdb.org/t/p/original/msl0OTRGavjjzzPZmNuXbC0gv9M.jpg"
-    },
-    {
       "id": "tt40062572",
       "imdb_id": "tt40062572",
       "tmdb_id": 1639683,
@@ -273,22 +302,6 @@
       "description": "The 2026 Double or Nothing was a professional wrestling pay-per-view produced by All Elite Wrestling (AEW) that took place on May 24, 2026, at Louis Armstrong Stadium in New York City, New York, USA. It featured the first quarter-final matches of the 2026 Owen Hart Foundation Tournaments for both the men and women, as well as the long-anticipated AEW International Championship match between Don Callis Family members Kazuchika Okada (c) and Konosuke Takeshita. The show was headlined by Darby Allin (c) vs. MJF in a Title vs. Hair match for the AEW World Championship, where MJF would have to shave his head bald if he lost.",
       "poster": "https://image.tmdb.org/t/p/w500/hrjKU3dqlOUQ0aEyDgmnl9WSiY7.jpg",
       "background": "https://image.tmdb.org/t/p/original/swzcHVmtGZf7pGa9BCqJeRzFNgC.jpg"
-    },
-    {
-      "id": "tt41087705",
-      "imdb_id": "tt41087705",
-      "tmdb_id": 1698856,
-      "type": "movie",
-      "name": "Master of the Universe",
-      "genres": [
-        "Science Fiction",
-        "Action",
-        "Fantasy"
-      ],
-      "releaseInfo": "2026-05-22",
-      "description": "A young man must use his untapped powers to fight back against an evil alien and their army, who will stop at nothing to take over Earth and then the universe.",
-      "poster": "https://image.tmdb.org/t/p/w500/a77OcLmarwiBJakOPPC36m58t4L.jpg",
-      "background": "https://image.tmdb.org/t/p/original/uOQtyMV2G9yJvc0s14zmLoRC5H9.jpg"
     },
     {
       "id": "tt40865915",
@@ -318,6 +331,22 @@
       "description": "An arrogant but charismatic ladies' man finds his life of money, power and casual flings upended when he wakes up in a parallel world dominated by women.",
       "poster": "https://image.tmdb.org/t/p/w500/kjR56Yv17pbjTVBTMjqepvcus4f.jpg",
       "background": "https://image.tmdb.org/t/p/original/z1hekwU7a7FUP6XvqDwJjxAbrXJ.jpg"
+    },
+    {
+      "id": "tt41087705",
+      "imdb_id": "tt41087705",
+      "tmdb_id": 1698856,
+      "type": "movie",
+      "name": "Master of the Universe",
+      "genres": [
+        "Science Fiction",
+        "Action",
+        "Fantasy"
+      ],
+      "releaseInfo": "2026-05-22",
+      "description": "A young man must use his untapped powers to fight back against an evil alien and their army, who will stop at nothing to take over Earth and then the universe.",
+      "poster": "https://image.tmdb.org/t/p/w500/a77OcLmarwiBJakOPPC36m58t4L.jpg",
+      "background": "https://image.tmdb.org/t/p/original/uOQtyMV2G9yJvc0s14zmLoRC5H9.jpg"
     },
     {
       "id": "tt42694139",
@@ -364,20 +393,86 @@
       "background": "https://image.tmdb.org/t/p/original/dd31qJxOarrHyGZwYsCzOjobQzP.jpg"
     },
     {
-      "id": "tt39496686",
-      "imdb_id": "tt39496686",
-      "tmdb_id": 1701686,
+      "id": "tt33301434",
+      "imdb_id": "tt33301434",
+      "tmdb_id": 1177767,
       "type": "movie",
-      "name": "World War Bigfoot",
+      "name": "Mile End Kicks",
       "genres": [
-        "War",
-        "Fantasy",
-        "Action"
+        "Comedy",
+        "Romance",
+        "Drama"
       ],
       "releaseInfo": "2026-05-19",
-      "description": "When his platoon is ambushed during WWII, an American medic escapes into the nearby forest, relentlessly pursued by the enemy. While evading capture, he encounters an unbelievable creature, not knowing if it's friend or foe. It will take everything he has to survive as new alliances will be formed and loyalties will be tested.",
-      "poster": "https://image.tmdb.org/t/p/w500/k94AIYLUXkhT6j4nfxdK5s36bXh.jpg",
-      "background": "https://image.tmdb.org/t/p/original/dTwidORTe0TSNOzevyPOrL2zU80.jpg"
+      "description": "Grace Pine, a 24-year-old music critic, moves to Montreal to write a book on Alanis Morissette's Jagged Little Pill, but her plans are complicated when she becomes romantically involved with two members of an indie band she is covering and decides to become their publicist.",
+      "poster": "https://image.tmdb.org/t/p/w500/qq3Q1tsxAxMqP38YTZKl8m5zmA4.jpg",
+      "background": "https://image.tmdb.org/t/p/original/1Es1fV6Wn4ArpqTRTPs8ydpEkiw.jpg"
+    },
+    {
+      "id": "tt27200708",
+      "imdb_id": "tt27200708",
+      "tmdb_id": 1102883,
+      "type": "movie",
+      "name": "Mother Mary",
+      "genres": [
+        "Music",
+        "Thriller",
+        "Drama"
+      ],
+      "releaseInfo": "2026-05-19",
+      "description": "Long-buried wounds rise to the surface when iconic pop star Mother Mary reunites with her estranged best friend and former costume designer Sam Anselm on the eve of her comeback performance.",
+      "poster": "https://image.tmdb.org/t/p/w500/uVcsN3yoHh7ZcJ6ecj1FJfv7dLa.jpg",
+      "background": "https://image.tmdb.org/t/p/original/pRrH098VPYiUtDwKOm2mVXVQZdf.jpg"
+    },
+    {
+      "id": "tt31195136",
+      "imdb_id": "tt31195136",
+      "tmdb_id": 1242332,
+      "type": "movie",
+      "name": "Normal",
+      "genres": [
+        "Action",
+        "Crime",
+        "Thriller"
+      ],
+      "releaseInfo": "2026-05-19",
+      "description": "An unassuming substitute sheriff with a troubled past responds to a bank robbery in a small, sleepy town and unknowingly uncovers something far more explosive.",
+      "poster": "https://image.tmdb.org/t/p/w500/bIwQxcZl2CdyhVRNDtQl36YCZVr.jpg",
+      "background": "https://image.tmdb.org/t/p/original/1YU6Hy3x7fUh7dfOzSfjifTp20g.jpg"
+    },
+    {
+      "id": "tt29271622",
+      "imdb_id": "tt29271622",
+      "tmdb_id": 1432596,
+      "type": "movie",
+      "name": "Palestine 36",
+      "genres": [
+        "Drama",
+        "History",
+        "War"
+      ],
+      "releaseInfo": "2026-05-19",
+      "description": "Year 1936. As villages across Palestine rise against British colonial rule, Yusuf drifts between his rural home and the restless energy of Jerusalem, longing for a future beyond the growing unrest. But history is relentless. With rising numbers of Jewish immigrants escaping antisemitism in Europe and some arriving with nefarious Zionist-colonial ambitions, and the Palestinian population uniting in the largest and longest uprising against Britain’s 30-year dominion, all sides spiral towards inevitable collision in a decisive moment for the British Empire and the future of the entire region.",
+      "poster": "https://image.tmdb.org/t/p/w500/hHWSjo6DYDAEUDfA7JXCS4nhjmT.jpg",
+      "background": "https://image.tmdb.org/t/p/original/xLcPsJ7lZ4pVHJiAgMvDwmm4v0r.jpg"
+    },
+    {
+      "id": "tt28650488",
+      "imdb_id": "tt28650488",
+      "tmdb_id": 1226863,
+      "type": "movie",
+      "name": "The Super Mario Galaxy Movie",
+      "genres": [
+        "Family",
+        "Comedy",
+        "Adventure",
+        "Fantasy",
+        "Animation"
+      ],
+      "releaseInfo": "2026-05-19",
+      "description": "Having thwarted Bowser's previous plot to marry Princess Peach, Mario and Luigi now face a fresh threat in Bowser Jr., who is determined to liberate his father from captivity and restore the family legacy. Alongside companions new and old, the brothers travel across the stars to stop the young heir's crusade.",
+      "poster": "https://image.tmdb.org/t/p/w500/eJGWx219ZcEMVQJhAgMiqo8tYY.jpg",
+      "background": "https://image.tmdb.org/t/p/original/kxQiIJ4gVcD3K6o14MJ72p5yRcE.jpg"
     },
     {
       "id": "tt41801280",
@@ -409,22 +504,6 @@
       "background": "https://image.tmdb.org/t/p/original/ehn5kALlpjJtApSOdjAeEWqgXfw.jpg"
     },
     {
-      "id": "tt29271622",
-      "imdb_id": "tt29271622",
-      "tmdb_id": 1432596,
-      "type": "movie",
-      "name": "Palestine 36",
-      "genres": [
-        "Drama",
-        "History",
-        "War"
-      ],
-      "releaseInfo": "2026-05-19",
-      "description": "Year 1936. As villages across Palestine rise against British colonial rule, Yusuf drifts between his rural home and the restless energy of Jerusalem, longing for a future beyond the growing unrest. But history is relentless. With rising numbers of Jewish immigrants escaping antisemitism in Europe and some arriving with nefarious Zionist-colonial ambitions, and the Palestinian population uniting in the largest and longest uprising against Britain’s 30-year dominion, all sides spiral towards inevitable collision in a decisive moment for the British Empire and the future of the entire region.",
-      "poster": "https://image.tmdb.org/t/p/w500/hHWSjo6DYDAEUDfA7JXCS4nhjmT.jpg",
-      "background": "https://image.tmdb.org/t/p/original/xLcPsJ7lZ4pVHJiAgMvDwmm4v0r.jpg"
-    },
-    {
       "id": "tt29028515",
       "imdb_id": "tt29028515",
       "tmdb_id": 1307373,
@@ -441,70 +520,20 @@
       "background": "https://image.tmdb.org/t/p/original/qLp9td9ZfOe7G6wHhrepKtIH5Qe.jpg"
     },
     {
-      "id": "tt31195136",
-      "imdb_id": "tt31195136",
-      "tmdb_id": 1242332,
+      "id": "tt39496686",
+      "imdb_id": "tt39496686",
+      "tmdb_id": 1701686,
       "type": "movie",
-      "name": "Normal",
+      "name": "World War Bigfoot",
       "genres": [
-        "Action",
-        "Crime",
-        "Thriller"
-      ],
-      "releaseInfo": "2026-05-19",
-      "description": "An unassuming substitute sheriff with a troubled past responds to a bank robbery in a small, sleepy town and unknowingly uncovers something far more explosive.",
-      "poster": "https://image.tmdb.org/t/p/w500/bIwQxcZl2CdyhVRNDtQl36YCZVr.jpg",
-      "background": "https://image.tmdb.org/t/p/original/1YU6Hy3x7fUh7dfOzSfjifTp20g.jpg"
-    },
-    {
-      "id": "tt28650488",
-      "imdb_id": "tt28650488",
-      "tmdb_id": 1226863,
-      "type": "movie",
-      "name": "The Super Mario Galaxy Movie",
-      "genres": [
-        "Family",
-        "Comedy",
-        "Adventure",
+        "War",
         "Fantasy",
-        "Animation"
+        "Action"
       ],
       "releaseInfo": "2026-05-19",
-      "description": "Having thwarted Bowser's previous plot to marry Princess Peach, Mario and Luigi now face a fresh threat in Bowser Jr., who is determined to liberate his father from captivity and restore the family legacy. Alongside companions new and old, the brothers travel across the stars to stop the young heir's crusade.",
-      "poster": "https://image.tmdb.org/t/p/w500/eJGWx219ZcEMVQJhAgMiqo8tYY.jpg",
-      "background": "https://image.tmdb.org/t/p/original/kxQiIJ4gVcD3K6o14MJ72p5yRcE.jpg"
-    },
-    {
-      "id": "tt33301434",
-      "imdb_id": "tt33301434",
-      "tmdb_id": 1177767,
-      "type": "movie",
-      "name": "Mile End Kicks",
-      "genres": [
-        "Comedy",
-        "Romance",
-        "Drama"
-      ],
-      "releaseInfo": "2026-05-19",
-      "description": "Grace Pine, a 24-year-old music critic, moves to Montreal to write a book on Alanis Morissette's Jagged Little Pill, but her plans are complicated when she becomes romantically involved with two members of an indie band she is covering and decides to become their publicist.",
-      "poster": "https://image.tmdb.org/t/p/w500/qq3Q1tsxAxMqP38YTZKl8m5zmA4.jpg",
-      "background": "https://image.tmdb.org/t/p/original/1Es1fV6Wn4ArpqTRTPs8ydpEkiw.jpg"
-    },
-    {
-      "id": "tt27200708",
-      "imdb_id": "tt27200708",
-      "tmdb_id": 1102883,
-      "type": "movie",
-      "name": "Mother Mary",
-      "genres": [
-        "Music",
-        "Thriller",
-        "Drama"
-      ],
-      "releaseInfo": "2026-05-19",
-      "description": "Long-buried wounds rise to the surface when iconic pop star Mother Mary reunites with her estranged best friend and former costume designer Sam Anselm on the eve of her comeback performance.",
-      "poster": "https://image.tmdb.org/t/p/w500/uVcsN3yoHh7ZcJ6ecj1FJfv7dLa.jpg",
-      "background": "https://image.tmdb.org/t/p/original/pRrH098VPYiUtDwKOm2mVXVQZdf.jpg"
+      "description": "When his platoon is ambushed during WWII, an American medic escapes into the nearby forest, relentlessly pursued by the enemy. While evading capture, he encounters an unbelievable creature, not knowing if it's friend or foe. It will take everything he has to survive as new alliances will be formed and loyalties will be tested.",
+      "poster": "https://image.tmdb.org/t/p/w500/k94AIYLUXkhT6j4nfxdK5s36bXh.jpg",
+      "background": "https://image.tmdb.org/t/p/original/dTwidORTe0TSNOzevyPOrL2zU80.jpg"
     },
     {
       "id": "tt9788706",
@@ -551,94 +580,6 @@
       "background": "https://image.tmdb.org/t/p/original/wqTE2VsJSTJ2HSKURyCICrs484f.jpg"
     },
     {
-      "id": "tt41777258",
-      "imdb_id": "tt41777258",
-      "tmdb_id": 1684240,
-      "type": "movie",
-      "name": "Jamie Vardy",
-      "genres": [
-        "Documentary"
-      ],
-      "releaseInfo": "2026-05-12",
-      "description": "From part-time footballer to Premier League legend, this is the story of Jamie Vardy's unprecedented path and his rise to the top against all odds.",
-      "poster": "https://image.tmdb.org/t/p/w500/d0pODTh6FOwn87iOeXGb7nKOdNT.jpg",
-      "background": "https://image.tmdb.org/t/p/original/weFG1yMIwVsjGr5YfdpltxpBh09.jpg"
-    },
-    {
-      "id": "tt39382052",
-      "imdb_id": "tt39382052",
-      "tmdb_id": 1620034,
-      "type": "movie",
-      "name": "Marty, Life Is Short",
-      "genres": [
-        "Documentary"
-      ],
-      "releaseInfo": "2026-05-12",
-      "description": "Martin Short looks back on a life fueled by joy in this documentary with classic clips, fresh interviews and star-studded, never-before-seen home movies.",
-      "poster": "https://image.tmdb.org/t/p/w500/z4QdUukg4FnbcwM6qeP6ZCoQZhf.jpg",
-      "background": "https://image.tmdb.org/t/p/original/vate7k6MyLQDeFYkHqCrLhRes6m.jpg"
-    },
-    {
-      "id": "tt37660536",
-      "imdb_id": "tt37660536",
-      "tmdb_id": 1517069,
-      "type": "movie",
-      "name": "Marc by Sofia",
-      "genres": [
-        "Documentary"
-      ],
-      "releaseInfo": "2026-05-12",
-      "description": "An intimate, unconventional portrait of Marc Jacobs, crafted by Sofia Coppola to capture the genius and singular universe of the iconic American designer.",
-      "poster": "https://image.tmdb.org/t/p/w500/oFIW0VvoxPWCC15trTNzaMzpc7r.jpg",
-      "background": "https://image.tmdb.org/t/p/original/reSa0DcGoinsguV7QUNeG2V6rp4.jpg"
-    },
-    {
-      "id": "tt36352591",
-      "imdb_id": "tt36352591",
-      "tmdb_id": 1455079,
-      "type": "movie",
-      "name": "You, Me & Tuscany",
-      "genres": [
-        "Romance",
-        "Comedy"
-      ],
-      "releaseInfo": "2026-05-12",
-      "description": "When a woman crashes at an empty Italian villa, posing as the owner's fiancée, she discovers an unexpected romance that could transform her life.",
-      "poster": "https://image.tmdb.org/t/p/w500/mJS0IF7Af3WpPRhSTDT6rGpiLzw.jpg",
-      "background": "https://image.tmdb.org/t/p/original/2TWIlmhE06ghspeQLEX1VmnEBiE.jpg"
-    },
-    {
-      "id": "tt36042156",
-      "imdb_id": "tt36042156",
-      "tmdb_id": 1439930,
-      "type": "movie",
-      "name": "The Punisher: One Last Kill",
-      "genres": [
-        "Action",
-        "Drama",
-        "Crime"
-      ],
-      "releaseInfo": "2026-05-12",
-      "description": "As Frank Castle searches for meaning beyond revenge, an unexpected force pulls him back into the fight.",
-      "poster": "https://image.tmdb.org/t/p/w500/qQclTgLMDvGBuUBFGHRipxkEwWR.jpg",
-      "background": "https://image.tmdb.org/t/p/original/qO55CD8tgVL1T4WKn6zYFFiD6lL.jpg"
-    },
-    {
-      "id": "tt34966562",
-      "imdb_id": "tt34966562",
-      "tmdb_id": 1400357,
-      "type": "movie",
-      "name": "The Christophers",
-      "genres": [
-        "Drama",
-        "Comedy"
-      ],
-      "releaseInfo": "2026-05-12",
-      "description": "The estranged children of a once-famous artist hire a forger to complete his unfinished works so they can be \"discovered\" and sold after his death.",
-      "poster": "https://image.tmdb.org/t/p/w500/s6oUrGMNl8hVh7fn0O8oF2rHwrM.jpg",
-      "background": "https://image.tmdb.org/t/p/original/saEkWul1fGNixEug2w6RtOmTws2.jpg"
-    },
-    {
       "id": "tt30304841",
       "imdb_id": "tt30304841",
       "tmdb_id": 1303498,
@@ -669,6 +610,21 @@
       "background": "https://image.tmdb.org/t/p/original/vmdt6nUXYX4mM0Ahcvh4bgHOjUt.jpg"
     },
     {
+      "id": "tt0137523",
+      "imdb_id": "tt0137523",
+      "tmdb_id": 550,
+      "type": "movie",
+      "name": "Fight Club",
+      "genres": [
+        "Drama",
+        "Thriller"
+      ],
+      "releaseInfo": "2026-05-12",
+      "description": "A ticking-time-bomb insomniac and a slippery soap salesman channel primal male aggression into a shocking new form of therapy. Their concept catches on, with underground \"fight clubs\" forming in every town, until an eccentric gets in the way and ignites an out-of-control spiral toward oblivion.",
+      "poster": "https://image.tmdb.org/t/p/w500/jSziioSwPVrOy9Yow3XhWIBDjq1.jpg",
+      "background": "https://image.tmdb.org/t/p/original/c6OLXfKAk5BKeR6broC8pYiCquX.jpg"
+    },
+    {
       "id": "tt7798632",
       "imdb_id": "tt7798632",
       "tmdb_id": 843342,
@@ -681,6 +637,48 @@
       "description": "When Hamlet returns for his father’s funeral, he is stunned to discover his uncle Claudius is marrying his newly widowed mother. Visited by his father’s ghost, Hamlet learns his brutal murder was at the hands of Claudius and spirals into a quest for vengeance that exposes the rot at the heart of the family’s empire and threatens his own sanity.",
       "poster": "https://image.tmdb.org/t/p/w500/7azHIOSrxo0VC5wYiwtGOnVehsH.jpg",
       "background": "https://image.tmdb.org/t/p/original/s8JEKHgD26NaMU20PluSJsZusqu.jpg"
+    },
+    {
+      "id": "tt41777258",
+      "imdb_id": "tt41777258",
+      "tmdb_id": 1684240,
+      "type": "movie",
+      "name": "Jamie Vardy",
+      "genres": [
+        "Documentary"
+      ],
+      "releaseInfo": "2026-05-12",
+      "description": "From part-time footballer to Premier League legend, this is the story of Jamie Vardy's unprecedented path and his rise to the top against all odds.",
+      "poster": "https://image.tmdb.org/t/p/w500/d0pODTh6FOwn87iOeXGb7nKOdNT.jpg",
+      "background": "https://image.tmdb.org/t/p/original/weFG1yMIwVsjGr5YfdpltxpBh09.jpg"
+    },
+    {
+      "id": "tt37660536",
+      "imdb_id": "tt37660536",
+      "tmdb_id": 1517069,
+      "type": "movie",
+      "name": "Marc by Sofia",
+      "genres": [
+        "Documentary"
+      ],
+      "releaseInfo": "2026-05-12",
+      "description": "An intimate, unconventional portrait of Marc Jacobs, crafted by Sofia Coppola to capture the genius and singular universe of the iconic American designer.",
+      "poster": "https://image.tmdb.org/t/p/w500/oFIW0VvoxPWCC15trTNzaMzpc7r.jpg",
+      "background": "https://image.tmdb.org/t/p/original/reSa0DcGoinsguV7QUNeG2V6rp4.jpg"
+    },
+    {
+      "id": "tt39382052",
+      "imdb_id": "tt39382052",
+      "tmdb_id": 1620034,
+      "type": "movie",
+      "name": "Marty, Life Is Short",
+      "genres": [
+        "Documentary"
+      ],
+      "releaseInfo": "2026-05-12",
+      "description": "Martin Short looks back on a life fueled by joy in this documentary with classic clips, fresh interviews and star-studded, never-before-seen home movies.",
+      "poster": "https://image.tmdb.org/t/p/w500/z4QdUukg4FnbcwM6qeP6ZCoQZhf.jpg",
+      "background": "https://image.tmdb.org/t/p/original/vate7k6MyLQDeFYkHqCrLhRes6m.jpg"
     },
     {
       "id": "tt12042730",
@@ -699,19 +697,50 @@
       "background": "https://image.tmdb.org/t/p/original/xNJZ4LdQlKpkWFBaV4kEZhn9nJ6.jpg"
     },
     {
-      "id": "tt0137523",
-      "imdb_id": "tt0137523",
-      "tmdb_id": 550,
+      "id": "tt34966562",
+      "imdb_id": "tt34966562",
+      "tmdb_id": 1400357,
       "type": "movie",
-      "name": "Fight Club",
+      "name": "The Christophers",
       "genres": [
         "Drama",
-        "Thriller"
+        "Comedy"
       ],
       "releaseInfo": "2026-05-12",
-      "description": "A ticking-time-bomb insomniac and a slippery soap salesman channel primal male aggression into a shocking new form of therapy. Their concept catches on, with underground \"fight clubs\" forming in every town, until an eccentric gets in the way and ignites an out-of-control spiral toward oblivion.",
-      "poster": "https://image.tmdb.org/t/p/w500/jSziioSwPVrOy9Yow3XhWIBDjq1.jpg",
-      "background": "https://image.tmdb.org/t/p/original/c6OLXfKAk5BKeR6broC8pYiCquX.jpg"
+      "description": "The estranged children of a once-famous artist hire a forger to complete his unfinished works so they can be \"discovered\" and sold after his death.",
+      "poster": "https://image.tmdb.org/t/p/w500/s6oUrGMNl8hVh7fn0O8oF2rHwrM.jpg",
+      "background": "https://image.tmdb.org/t/p/original/saEkWul1fGNixEug2w6RtOmTws2.jpg"
+    },
+    {
+      "id": "tt36042156",
+      "imdb_id": "tt36042156",
+      "tmdb_id": 1439930,
+      "type": "movie",
+      "name": "The Punisher: One Last Kill",
+      "genres": [
+        "Action",
+        "Drama",
+        "Crime"
+      ],
+      "releaseInfo": "2026-05-12",
+      "description": "As Frank Castle searches for meaning beyond revenge, an unexpected force pulls him back into the fight.",
+      "poster": "https://image.tmdb.org/t/p/w500/qQclTgLMDvGBuUBFGHRipxkEwWR.jpg",
+      "background": "https://image.tmdb.org/t/p/original/qO55CD8tgVL1T4WKn6zYFFiD6lL.jpg"
+    },
+    {
+      "id": "tt36352591",
+      "imdb_id": "tt36352591",
+      "tmdb_id": 1455079,
+      "type": "movie",
+      "name": "You, Me & Tuscany",
+      "genres": [
+        "Romance",
+        "Comedy"
+      ],
+      "releaseInfo": "2026-05-12",
+      "description": "When a woman crashes at an empty Italian villa, posing as the owner's fiancée, she discovers an unexpected romance that could transform her life.",
+      "poster": "https://image.tmdb.org/t/p/w500/mJS0IF7Af3WpPRhSTDT6rGpiLzw.jpg",
+      "background": "https://image.tmdb.org/t/p/original/2TWIlmhE06ghspeQLEX1VmnEBiE.jpg"
     },
     {
       "id": "tt40898187",
@@ -726,6 +755,21 @@
       "description": "Kevin Hart is in the hot seat and ready for all the smoke as roastmaster Shane Gillis and a dais of A-listers unleash a raw and ruthless night of laughs.",
       "poster": "https://image.tmdb.org/t/p/w500/wRPgZUWMZ8fFszfduEPdKa4Mmwm.jpg",
       "background": "https://image.tmdb.org/t/p/original/bDwOkqwRFDoGxUzyIe6KUSmye5e.jpg"
+    },
+    {
+      "id": "tt12477096",
+      "imdb_id": "tt12477096",
+      "tmdb_id": 1257868,
+      "type": "movie",
+      "name": "Couples Weekend",
+      "genres": [
+        "Comedy",
+        "Drama"
+      ],
+      "releaseInfo": "2026-05-08",
+      "description": "What happens when a tree falls in the woods and someone does hear it? Two couples are forced to deal with such a question — and their lives in general — when a New Year's Eve trip to the woods unearths simmering feelings and the secrets they carry threaten to break their seemingly perfect relationships.",
+      "poster": "https://image.tmdb.org/t/p/w500/ggYP1ABFG5CavUHif0oLbL7mCF7.jpg",
+      "background": "https://image.tmdb.org/t/p/original/iY49LPr1elEKdr5cHZQpOFhO8Cz.jpg"
     },
     {
       "id": "tt35519497",
@@ -759,19 +803,19 @@
       "background": "https://image.tmdb.org/t/p/original/bVGHSe47W6oCQL1Q88pvRAet51A.jpg"
     },
     {
-      "id": "tt12477096",
-      "imdb_id": "tt12477096",
-      "tmdb_id": 1257868,
+      "id": "tt33305882",
+      "imdb_id": "tt33305882",
+      "tmdb_id": 1341137,
       "type": "movie",
-      "name": "Couples Weekend",
+      "name": "A Great Awakening",
       "genres": [
-        "Comedy",
+        "History",
         "Drama"
       ],
-      "releaseInfo": "2026-05-08",
-      "description": "What happens when a tree falls in the woods and someone does hear it? Two couples are forced to deal with such a question — and their lives in general — when a New Year's Eve trip to the woods unearths simmering feelings and the secrets they carry threaten to break their seemingly perfect relationships.",
-      "poster": "https://image.tmdb.org/t/p/w500/ggYP1ABFG5CavUHif0oLbL7mCF7.jpg",
-      "background": "https://image.tmdb.org/t/p/original/iY49LPr1elEKdr5cHZQpOFhO8Cz.jpg"
+      "releaseInfo": "2026-05-05",
+      "description": "One of the most defining moments in American history is the story of an unlikely friendship between the Reverend George Whitefield and Benjamin Franklin.",
+      "poster": "https://image.tmdb.org/t/p/w500/dXeeDRLGpTX1U97lWBAwQeeplsW.jpg",
+      "background": "https://image.tmdb.org/t/p/original/r19pit61EI91tnOv7U4SxHhRPlN.jpg"
     },
     {
       "id": "tt42373968",
@@ -789,21 +833,6 @@
       "background": "https://image.tmdb.org/t/p/original/dzoqvi7eiPGODZO0CsXRLPfmVAE.jpg"
     },
     {
-      "id": "tt39847629",
-      "imdb_id": "tt39847629",
-      "tmdb_id": 1634949,
-      "type": "movie",
-      "name": "Lorne",
-      "genres": [
-        "Comedy",
-        "Documentary"
-      ],
-      "releaseInfo": "2026-05-05",
-      "description": "An unprecedented, behind-the-scenes glimpse at the man who built the inimitable empire of comedy, shaping television and culture for generations. The documentary features exclusive footage, archival treasures, and candid interviews with the show’s most iconic cast members and writers including Tina Fey, Maya Rudolph, John Mulaney, Andy Samberg, Conan O’Brien, Chris Rock and many more.",
-      "poster": "https://image.tmdb.org/t/p/w500/3n3mGGQI1HkmzUlcPubMZ9QvcJA.jpg",
-      "background": "https://image.tmdb.org/t/p/original/53EmA2lkBQrhbRHZcGHZnzswj6F.jpg"
-    },
-    {
       "id": "tt32659874",
       "imdb_id": "tt32659874",
       "tmdb_id": 1491479,
@@ -819,19 +848,19 @@
       "background": "https://image.tmdb.org/t/p/original/jwQ1BrNQHGwuryYA1y2ebsStkg3.jpg"
     },
     {
-      "id": "tt33305882",
-      "imdb_id": "tt33305882",
-      "tmdb_id": 1341137,
+      "id": "tt39847629",
+      "imdb_id": "tt39847629",
+      "tmdb_id": 1634949,
       "type": "movie",
-      "name": "A Great Awakening",
+      "name": "Lorne",
       "genres": [
-        "History",
-        "Drama"
+        "Comedy",
+        "Documentary"
       ],
       "releaseInfo": "2026-05-05",
-      "description": "One of the most defining moments in American history is the story of an unlikely friendship between the Reverend George Whitefield and Benjamin Franklin.",
-      "poster": "https://image.tmdb.org/t/p/w500/dXeeDRLGpTX1U97lWBAwQeeplsW.jpg",
-      "background": "https://image.tmdb.org/t/p/original/r19pit61EI91tnOv7U4SxHhRPlN.jpg"
+      "description": "An unprecedented, behind-the-scenes glimpse at the man who built the inimitable empire of comedy, shaping television and culture for generations. The documentary features exclusive footage, archival treasures, and candid interviews with the show’s most iconic cast members and writers including Tina Fey, Maya Rudolph, John Mulaney, Andy Samberg, Conan O’Brien, Chris Rock and many more.",
+      "poster": "https://image.tmdb.org/t/p/w500/3n3mGGQI1HkmzUlcPubMZ9QvcJA.jpg",
+      "background": "https://image.tmdb.org/t/p/original/53EmA2lkBQrhbRHZcGHZnzswj6F.jpg"
     },
     {
       "id": "tt33071426",
@@ -864,19 +893,18 @@
       "background": "https://image.tmdb.org/t/p/original/hmO6gcVSYchZXN0N7XcbXtjaC0k.jpg"
     },
     {
-      "id": "tt34984613",
-      "imdb_id": "tt34984613",
-      "tmdb_id": 1400923,
+      "id": "tt37547719",
+      "imdb_id": "tt37547719",
+      "tmdb_id": 862476,
       "type": "movie",
-      "name": "You, Always",
+      "name": "Earth's Greatest Enemy",
       "genres": [
-        "Comedy",
-        "Romance"
+        "Documentary"
       ],
       "releaseInfo": "2026-05-01",
-      "description": "Ethan is a devoted best friend who soon realises he has long been in love with Dr Jen Bell. However, Jen’s world is turned upside down by the arrival of a charismatic author named Patrick.",
-      "poster": "https://image.tmdb.org/t/p/w500/qpnJSPZxdr307Dn7dvKdEYMjbRG.jpg",
-      "background": "https://image.tmdb.org/t/p/original/iX0p4Kc6ZQ3YlXD9XPbKq99a8XQ.jpg"
+      "description": "In Abby Martin's second feature documentary, Earth’s Greatest Enemy reveals a hidden truth behind the climate crisis: the role of the U.S. military as the world’s largest institutional polluter. Drawing on powerful testimonies from veterans, scientists, and frontline communities, it uncovers how military operations poison ecosystems, accelerate global warming, and sacrifice the future for endless expansion. From Alaska’s melting glaciers to contaminated bases across the U.S. and toxic battlefields abroad, Earth’s Greatest Enemy delivers a provocative and unflinching examination of the untouchable institution playing an outsized role in the climate crisis.",
+      "poster": "https://image.tmdb.org/t/p/w500/jstjdCQLFlCkmXYa1YgS8eiILkN.jpg",
+      "background": "https://image.tmdb.org/t/p/original/8oUHBrWDPsUlkkiWAplSP94c0bD.jpg"
     },
     {
       "id": "tt37619362",
@@ -891,21 +919,6 @@
       "description": "Modern Whore is a hybrid documentary that reimagines popular depictions of sex work through the lived experiences of writer, performer, and sex worker, Andrea Werhun.",
       "poster": "https://image.tmdb.org/t/p/w500/AndHo7iRiE6wL9bDgNwjx3yTLBX.jpg",
       "background": "https://image.tmdb.org/t/p/original/aCSi444p8fSPoUvyFyFdl7QRoSc.jpg"
-    },
-    {
-      "id": "tt29375937",
-      "imdb_id": "tt29375937",
-      "tmdb_id": 1217505,
-      "type": "movie",
-      "name": "You're Dating a Narcissist!",
-      "genres": [
-        "Comedy",
-        "Romance"
-      ],
-      "releaseInfo": "2026-05-01",
-      "description": "An outspoken psychologist, burnt by love, takes an emergency trip to Los Angeles with her best friend to talk her smitten daughter out of marrying a man she is convinced is a narcissist.",
-      "poster": "https://image.tmdb.org/t/p/w500/j1O4BvAjGosDf9SdDemR4E1zDY3.jpg",
-      "background": "https://image.tmdb.org/t/p/original/7ww4Zc6XirdNJnj1nMsWq9ycxuz.jpg"
     },
     {
       "id": "tt29552248",
@@ -925,18 +938,34 @@
       "background": "https://image.tmdb.org/t/p/original/zMwhWailP1WY7sb6AoE6b8ugoy.jpg"
     },
     {
-      "id": "tt37547719",
-      "imdb_id": "tt37547719",
-      "tmdb_id": 862476,
+      "id": "tt34984613",
+      "imdb_id": "tt34984613",
+      "tmdb_id": 1400923,
       "type": "movie",
-      "name": "Earth's Greatest Enemy",
+      "name": "You, Always",
       "genres": [
-        "Documentary"
+        "Comedy",
+        "Romance"
       ],
       "releaseInfo": "2026-05-01",
-      "description": "In Abby Martin's second feature documentary, Earth’s Greatest Enemy reveals a hidden truth behind the climate crisis: the role of the U.S. military as the world’s largest institutional polluter. Drawing on powerful testimonies from veterans, scientists, and frontline communities, it uncovers how military operations poison ecosystems, accelerate global warming, and sacrifice the future for endless expansion. From Alaska’s melting glaciers to contaminated bases across the U.S. and toxic battlefields abroad, Earth’s Greatest Enemy delivers a provocative and unflinching examination of the untouchable institution playing an outsized role in the climate crisis.",
-      "poster": "https://image.tmdb.org/t/p/w500/jstjdCQLFlCkmXYa1YgS8eiILkN.jpg",
-      "background": "https://image.tmdb.org/t/p/original/8oUHBrWDPsUlkkiWAplSP94c0bD.jpg"
+      "description": "Ethan is a devoted best friend who soon realises he has long been in love with Dr Jen Bell. However, Jen’s world is turned upside down by the arrival of a charismatic author named Patrick.",
+      "poster": "https://image.tmdb.org/t/p/w500/qpnJSPZxdr307Dn7dvKdEYMjbRG.jpg",
+      "background": "https://image.tmdb.org/t/p/original/iX0p4Kc6ZQ3YlXD9XPbKq99a8XQ.jpg"
+    },
+    {
+      "id": "tt29375937",
+      "imdb_id": "tt29375937",
+      "tmdb_id": 1217505,
+      "type": "movie",
+      "name": "You're Dating a Narcissist!",
+      "genres": [
+        "Comedy",
+        "Romance"
+      ],
+      "releaseInfo": "2026-05-01",
+      "description": "An outspoken psychologist, burnt by love, takes an emergency trip to Los Angeles with her best friend to talk her smitten daughter out of marrying a man she is convinced is a narcissist.",
+      "poster": "https://image.tmdb.org/t/p/w500/j1O4BvAjGosDf9SdDemR4E1zDY3.jpg",
+      "background": "https://image.tmdb.org/t/p/original/7ww4Zc6XirdNJnj1nMsWq9ycxuz.jpg"
     },
     {
       "id": "tt1669814",
@@ -955,21 +984,6 @@
       "background": "https://image.tmdb.org/t/p/original/wGxJ33n76s9b1NYI5F7cp1aCy8.jpg"
     },
     {
-      "id": "tt32432676",
-      "imdb_id": "tt32432676",
-      "tmdb_id": 1405007,
-      "type": "movie",
-      "name": "Lemonade Blessing",
-      "genres": [
-        "Drama",
-        "Comedy"
-      ],
-      "releaseInfo": "2026-04-29",
-      "description": "Freshly tossed into private Catholic high school by his recently divorced mother, John must go from good boy to heinous sinner when he falls for a girl who requires him to commit sacrilegious acts in order to further their relationship.",
-      "poster": "https://image.tmdb.org/t/p/w500/37JG9YGKOQGOlBURGAhdYOzL5rQ.jpg",
-      "background": "https://image.tmdb.org/t/p/original/7HVAsj2uqbuuyj9E1FVtbOgb34r.jpg"
-    },
-    {
       "id": "tt21318684",
       "imdb_id": "tt21318684",
       "tmdb_id": 1014555,
@@ -984,6 +998,21 @@
       "description": "A former marine fights to keep his life from unraveling as his son tries to force him out of his longtime family home and a series of gruesome murders begin targeting the people around him.",
       "poster": "https://image.tmdb.org/t/p/w500/fC1Fs6ptzSbxwP6ZvOOWHLNJIZc.jpg",
       "background": "https://image.tmdb.org/t/p/original/u1cY8kjUrWyOeSSQhXKnNj7dwy6.jpg"
+    },
+    {
+      "id": "tt32432676",
+      "imdb_id": "tt32432676",
+      "tmdb_id": 1405007,
+      "type": "movie",
+      "name": "Lemonade Blessing",
+      "genres": [
+        "Drama",
+        "Comedy"
+      ],
+      "releaseInfo": "2026-04-29",
+      "description": "Freshly tossed into private Catholic high school by his recently divorced mother, John must go from good boy to heinous sinner when he falls for a girl who requires him to commit sacrilegious acts in order to further their relationship.",
+      "poster": "https://image.tmdb.org/t/p/w500/37JG9YGKOQGOlBURGAhdYOzL5rQ.jpg",
+      "background": "https://image.tmdb.org/t/p/original/7HVAsj2uqbuuyj9E1FVtbOgb34r.jpg"
     },
     {
       "id": "tt26443616",
@@ -1002,6 +1031,21 @@
       "description": "Scientists have discovered how to 'hop' human consciousness into lifelike robotic animals, allowing people to communicate with animals as animals. Animal lover Mabel seizes an opportunity to use the technology, uncovering mysteries within the animal world beyond anything she could have imagined.",
       "poster": "https://image.tmdb.org/t/p/w500/pBDLAQTS2dvQ2lWMLX1NXXnWU0t.jpg",
       "background": "https://image.tmdb.org/t/p/original/u53UYu5XG2hNgWGvs3xGhAVzypl.jpg"
+    },
+    {
+      "id": "tt16431404",
+      "imdb_id": "tt16431404",
+      "tmdb_id": 1318447,
+      "type": "movie",
+      "name": "Apex",
+      "genres": [
+        "Action",
+        "Thriller"
+      ],
+      "releaseInfo": "2026-04-24",
+      "description": "A grieving woman pushing her limits on a solo adventure in the Australian wild is ensnared in a twisted game with a cunning killer who thinks she's prey.",
+      "poster": "https://image.tmdb.org/t/p/w500/eTp7gSPkSF3Aw79mNx1NkBP1PZT.jpg",
+      "background": "https://image.tmdb.org/t/p/original/9nzfyiYbmTUXWC4B2kwjl4NAlqO.jpg"
     },
     {
       "id": "tt39315819",
@@ -1035,21 +1079,6 @@
       "background": "https://image.tmdb.org/t/p/original/25iLBMo40R9J6hi5UcXNjXgagjY.jpg"
     },
     {
-      "id": "tt16431404",
-      "imdb_id": "tt16431404",
-      "tmdb_id": 1318447,
-      "type": "movie",
-      "name": "Apex",
-      "genres": [
-        "Action",
-        "Thriller"
-      ],
-      "releaseInfo": "2026-04-24",
-      "description": "A grieving woman pushing her limits on a solo adventure in the Australian wild is ensnared in a twisted game with a cunning killer who thinks she's prey.",
-      "poster": "https://image.tmdb.org/t/p/w500/eTp7gSPkSF3Aw79mNx1NkBP1PZT.jpg",
-      "background": "https://image.tmdb.org/t/p/original/9nzfyiYbmTUXWC4B2kwjl4NAlqO.jpg"
-    },
-    {
       "id": "tt7874354",
       "imdb_id": "tt7874354",
       "tmdb_id": 1303439,
@@ -1080,21 +1109,6 @@
       "background": "https://image.tmdb.org/t/p/original/gbsp1U9oV1CfvfGbuLQlUt7hUFH.jpg"
     },
     {
-      "id": "tt40233113",
-      "imdb_id": "tt40233113",
-      "tmdb_id": 1648678,
-      "type": "movie",
-      "name": "Orangutan",
-      "genres": [
-        "Documentary",
-        "Family"
-      ],
-      "releaseInfo": "2026-04-22",
-      "description": "Narrated by Josh Gad, journey high into the rainforest canopy of Southeast Asia where a magnificent and mysterious community filled with playful personalities lives. Witness the exhilarating action, heartwarming encounters, and a closeup look at a stunning jungle teeming with wildlife as the inquisitive adolescent orangutan Indah prepares to leave her family and venture out on her own for the first time.",
-      "poster": "https://image.tmdb.org/t/p/w500/mrk4Mbuqer9TBSoaYDWtetXuKtr.jpg",
-      "background": "https://image.tmdb.org/t/p/original/ZD3yggq4r36Z7mw3Dg3OcCOeYp.jpg"
-    },
-    {
       "id": "tt39444813",
       "imdb_id": "tt39444813",
       "tmdb_id": 1624613,
@@ -1108,6 +1122,21 @@
       "description": "Lainey Wilson redefines what it means to be a modern country star while exploring her struggles and triumphs at a pivotal career moment.",
       "poster": "https://image.tmdb.org/t/p/w500/axIiOZ0yVD258CTpbw7mTF9h6Ph.jpg",
       "background": "https://image.tmdb.org/t/p/original/u2ooGTDAKlbLgwBSsBdTvAXSEgk.jpg"
+    },
+    {
+      "id": "tt40233113",
+      "imdb_id": "tt40233113",
+      "tmdb_id": 1648678,
+      "type": "movie",
+      "name": "Orangutan",
+      "genres": [
+        "Documentary",
+        "Family"
+      ],
+      "releaseInfo": "2026-04-22",
+      "description": "Narrated by Josh Gad, journey high into the rainforest canopy of Southeast Asia where a magnificent and mysterious community filled with playful personalities lives. Witness the exhilarating action, heartwarming encounters, and a closeup look at a stunning jungle teeming with wildlife as the inquisitive adolescent orangutan Indah prepares to leave her family and venture out on her own for the first time.",
+      "poster": "https://image.tmdb.org/t/p/w500/mrk4Mbuqer9TBSoaYDWtetXuKtr.jpg",
+      "background": "https://image.tmdb.org/t/p/original/ZD3yggq4r36Z7mw3Dg3OcCOeYp.jpg"
     },
     {
       "id": "tt34471850",
@@ -1169,20 +1198,6 @@
       "background": "https://image.tmdb.org/t/p/original/iQSXJs6RbTumcwxMjCedDoK99rx.jpg"
     },
     {
-      "id": "tt41378543",
-      "imdb_id": "tt41378543",
-      "tmdb_id": 1657502,
-      "type": "movie",
-      "name": "Ramy Youssef: In Love",
-      "genres": [
-        "Comedy"
-      ],
-      "releaseInfo": "2026-04-17",
-      "description": "In his third HBO special, Ramy Youssef approaches a vast spectrum of personal topics, including marriage, AI, and being a dog parent.",
-      "poster": "https://image.tmdb.org/t/p/w500/5d3ZOUrlpTjV1WyH2IPovRVIF3I.jpg",
-      "background": "https://image.tmdb.org/t/p/original/xykyypqHWY6b2GCbgDcThSVNK1T.jpg"
-    },
-    {
       "id": "tt39314348",
       "imdb_id": "tt39314348",
       "tmdb_id": 1623125,
@@ -1197,18 +1212,19 @@
       "background": "https://image.tmdb.org/t/p/original/r80zWzxQn5pMAPgDHd4CiKIGOyU.jpg"
     },
     {
-      "id": "tt37540875",
-      "imdb_id": "tt37540875",
-      "tmdb_id": 1511057,
+      "id": "tt13165898",
+      "imdb_id": "tt13165898",
+      "tmdb_id": 1243741,
       "type": "movie",
-      "name": "Roommates",
+      "name": "Ballistic",
       "genres": [
-        "Comedy"
+        "Thriller",
+        "Drama"
       ],
       "releaseInfo": "2026-04-17",
-      "description": "When shy college freshman Devon asks cool-girl Celeste to be her roommate, a blossoming friendship quickly spirals into a war of passive aggression.",
-      "poster": "https://image.tmdb.org/t/p/w500/eW1s6omXIfVkTlmKVe9y9Dwwt4u.jpg",
-      "background": "https://image.tmdb.org/t/p/original/uYVxuLVZsxnJfXK03YgZSzqiWiQ.jpg"
+      "description": "When a soldier's mother discovers the bullet that killed her son in Afghanistan was made at the factory where she works, she sets out on a path of revenge against those responsible.",
+      "poster": "https://image.tmdb.org/t/p/w500/mTcXNQHnabavseapSfcAKhTnC3V.jpg",
+      "background": "https://image.tmdb.org/t/p/original/hC11CgiCUdpCwG1I6dSY18nJXrP.jpg"
     },
     {
       "id": "tt32394984",
@@ -1228,19 +1244,32 @@
       "background": "https://image.tmdb.org/t/p/original/7ip5KR4eGFojBlEWKlw4cGxQCim.jpg"
     },
     {
-      "id": "tt13165898",
-      "imdb_id": "tt13165898",
-      "tmdb_id": 1243741,
+      "id": "tt41378543",
+      "imdb_id": "tt41378543",
+      "tmdb_id": 1657502,
       "type": "movie",
-      "name": "Ballistic",
+      "name": "Ramy Youssef: In Love",
       "genres": [
-        "Thriller",
-        "Drama"
+        "Comedy"
       ],
       "releaseInfo": "2026-04-17",
-      "description": "When a soldier's mother discovers the bullet that killed her son in Afghanistan was made at the factory where she works, she sets out on a path of revenge against those responsible.",
-      "poster": "https://image.tmdb.org/t/p/w500/mTcXNQHnabavseapSfcAKhTnC3V.jpg",
-      "background": "https://image.tmdb.org/t/p/original/hC11CgiCUdpCwG1I6dSY18nJXrP.jpg"
+      "description": "In his third HBO special, Ramy Youssef approaches a vast spectrum of personal topics, including marriage, AI, and being a dog parent.",
+      "poster": "https://image.tmdb.org/t/p/w500/5d3ZOUrlpTjV1WyH2IPovRVIF3I.jpg",
+      "background": "https://image.tmdb.org/t/p/original/xykyypqHWY6b2GCbgDcThSVNK1T.jpg"
+    },
+    {
+      "id": "tt37540875",
+      "imdb_id": "tt37540875",
+      "tmdb_id": 1511057,
+      "type": "movie",
+      "name": "Roommates",
+      "genres": [
+        "Comedy"
+      ],
+      "releaseInfo": "2026-04-17",
+      "description": "When shy college freshman Devon asks cool-girl Celeste to be her roommate, a blossoming friendship quickly spirals into a war of passive aggression.",
+      "poster": "https://image.tmdb.org/t/p/w500/eW1s6omXIfVkTlmKVe9y9Dwwt4u.jpg",
+      "background": "https://image.tmdb.org/t/p/original/uYVxuLVZsxnJfXK03YgZSzqiWiQ.jpg"
     },
     {
       "id": "tt41777632",
@@ -1274,34 +1303,6 @@
       "background": "https://image.tmdb.org/t/p/original/qE0FswzjACs2kvAycYVS2zcmgec.jpg"
     },
     {
-      "id": "tt41592024",
-      "imdb_id": "tt41592024",
-      "tmdb_id": 1666433,
-      "type": "movie",
-      "name": "Trevor Noah: Joy in the Trenches",
-      "genres": [
-        "Comedy"
-      ],
-      "releaseInfo": "2026-04-14",
-      "description": "From unexpected social media beef to a therapist's truth bomb, Trevor Noah turns chaos into comedy in this hilariously sharp, playful stand-up set.",
-      "poster": "https://image.tmdb.org/t/p/w500/nGbo6kZLHwcyBJOgr5b36OvBPPe.jpg",
-      "background": "https://image.tmdb.org/t/p/original/vSTlbow1yx2L85EEUhFiJOMo4LY.jpg"
-    },
-    {
-      "id": "tt40224401",
-      "imdb_id": "tt40224401",
-      "tmdb_id": 1641965,
-      "type": "movie",
-      "name": "Untold: Jail Blazers",
-      "genres": [
-        "Documentary"
-      ],
-      "releaseInfo": "2026-04-14",
-      "description": "Volatile players. Criminal charges. National headlines. Portland's championship-caliber NBA team implodes spectacularly in this unflinching documentary.",
-      "poster": "https://image.tmdb.org/t/p/w500/vmp45llJTRr6JLaIamt3RlfxgTH.jpg",
-      "background": "https://image.tmdb.org/t/p/original/gyYTuYSwiqGNaqNomscb6oSZ8Mt.jpg"
-    },
-    {
       "id": "tt39368489",
       "imdb_id": "tt39368489",
       "tmdb_id": 1616400,
@@ -1314,50 +1315,6 @@
       "description": "Tells the story of 28-year-old Horizon Air ground service agent Richard “Beebo” Russell, who, to the shock of all who knew him, clocked into work wearing a shirt that said “sky’s no limit,” stole a 33-million-dollar plane, and took off into the skies of the Pacific Northwest embarking on a white-knuckle flight that would come to embody the hopes, dreams, and despair of the American working class, and offer a timely look into the U.S. mental health crisis.",
       "poster": "https://image.tmdb.org/t/p/w500/4uXL16pegV9mccBeUqB9VGos5hv.jpg",
       "background": "https://image.tmdb.org/t/p/original/nBO0TV1N3BbY25BWLRUqLrefxe8.jpg"
-    },
-    {
-      "id": "tt39150120",
-      "imdb_id": "tt39150120",
-      "tmdb_id": 1596335,
-      "type": "movie",
-      "name": "The AI Doc: Or How I Became an Apocaloptimist",
-      "genres": [
-        "Documentary"
-      ],
-      "releaseInfo": "2026-04-14",
-      "description": "A father-to-be tries to figure out what is happening with all this AI insanity, and explores the most powerful technology humanity has ever created... and what's at stake if we get it wrong.",
-      "poster": "https://image.tmdb.org/t/p/w500/A610QT1gWjhJ1dJrXP9qMm4JMLr.jpg",
-      "background": "https://image.tmdb.org/t/p/original/lIvkPPTAHBpKhifdczZH0s8eozB.jpg"
-    },
-    {
-      "id": "tt31418911",
-      "imdb_id": "tt31418911",
-      "tmdb_id": 1557915,
-      "type": "movie",
-      "name": "Special Op: Rent-a-Cop",
-      "genres": [
-        "Action",
-        "Comedy",
-        "Thriller"
-      ],
-      "releaseInfo": "2026-04-14",
-      "description": "After falling in love and leaving Special Ops, special agent Brock Belfry finds himself working security in a small town and ends up escorting a van full of senior citizens to Las Vegas for their summer trip. But the trip will not go smoothly as he realizes that his archenemies have tracked him down and plot to take him out.",
-      "poster": "https://image.tmdb.org/t/p/w500/jKYcWM4RjY0si69Fbyhes1IhIUm.jpg",
-      "background": "https://image.tmdb.org/t/p/original/4jdNu1k043yqWNaGvtYcBXtgruu.jpg"
-    },
-    {
-      "id": "tt36052167",
-      "imdb_id": "tt36052167",
-      "tmdb_id": 1444249,
-      "type": "movie",
-      "name": "The Highest Stakes",
-      "genres": [
-        "Thriller"
-      ],
-      "releaseInfo": "2026-04-14",
-      "description": "Five strangers are invited to a luxurious hotel for a high-stakes poker game. What begins as a contest for fortune quickly spirals into something far more dangerous. As tensions rise and secrets surface, the players realize the stakes aren’t just about money—they’re about survival. In a night of escalating peril, trust becomes a weapon, and every choice could seal their fate.",
-      "poster": "https://image.tmdb.org/t/p/w500/41BvXOzzLDZSpJ9zekmzWi8imKZ.jpg",
-      "background": "https://image.tmdb.org/t/p/original/r6pDlw34R6gm66f4EP7CUPlB9nd.jpg"
     },
     {
       "id": "tt33714084",
@@ -1392,6 +1349,36 @@
       "background": "https://image.tmdb.org/t/p/original/9gWrxuOJeArUbvnqrZALSjhPv9Y.jpg"
     },
     {
+      "id": "tt31418911",
+      "imdb_id": "tt31418911",
+      "tmdb_id": 1557915,
+      "type": "movie",
+      "name": "Special Op: Rent-a-Cop",
+      "genres": [
+        "Action",
+        "Comedy",
+        "Thriller"
+      ],
+      "releaseInfo": "2026-04-14",
+      "description": "After falling in love and leaving Special Ops, special agent Brock Belfry finds himself working security in a small town and ends up escorting a van full of senior citizens to Las Vegas for their summer trip. But the trip will not go smoothly as he realizes that his archenemies have tracked him down and plot to take him out.",
+      "poster": "https://image.tmdb.org/t/p/w500/jKYcWM4RjY0si69Fbyhes1IhIUm.jpg",
+      "background": "https://image.tmdb.org/t/p/original/4jdNu1k043yqWNaGvtYcBXtgruu.jpg"
+    },
+    {
+      "id": "tt39150120",
+      "imdb_id": "tt39150120",
+      "tmdb_id": 1596335,
+      "type": "movie",
+      "name": "The AI Doc: Or How I Became an Apocaloptimist",
+      "genres": [
+        "Documentary"
+      ],
+      "releaseInfo": "2026-04-14",
+      "description": "A father-to-be tries to figure out what is happening with all this AI insanity, and explores the most powerful technology humanity has ever created... and what's at stake if we get it wrong.",
+      "poster": "https://image.tmdb.org/t/p/w500/A610QT1gWjhJ1dJrXP9qMm4JMLr.jpg",
+      "background": "https://image.tmdb.org/t/p/original/lIvkPPTAHBpKhifdczZH0s8eozB.jpg"
+    },
+    {
       "id": "tt8667404",
       "imdb_id": "tt8667404",
       "tmdb_id": 524635,
@@ -1404,6 +1391,48 @@
       "description": "Plagued by an abusive childhood, a woman finds escape in competitive swimming, sexual experimentation, toxic relationships, and addiction before ultimately finding her voice through writing.",
       "poster": "https://image.tmdb.org/t/p/w500/pU3GZI6C9lxzxUnBccIQLThDLVY.jpg",
       "background": "https://image.tmdb.org/t/p/original/vTiI8auKiV8KnewOqySCZkXB19t.jpg"
+    },
+    {
+      "id": "tt36052167",
+      "imdb_id": "tt36052167",
+      "tmdb_id": 1444249,
+      "type": "movie",
+      "name": "The Highest Stakes",
+      "genres": [
+        "Thriller"
+      ],
+      "releaseInfo": "2026-04-14",
+      "description": "Five strangers are invited to a luxurious hotel for a high-stakes poker game. What begins as a contest for fortune quickly spirals into something far more dangerous. As tensions rise and secrets surface, the players realize the stakes aren’t just about money—they’re about survival. In a night of escalating peril, trust becomes a weapon, and every choice could seal their fate.",
+      "poster": "https://image.tmdb.org/t/p/w500/41BvXOzzLDZSpJ9zekmzWi8imKZ.jpg",
+      "background": "https://image.tmdb.org/t/p/original/r6pDlw34R6gm66f4EP7CUPlB9nd.jpg"
+    },
+    {
+      "id": "tt41592024",
+      "imdb_id": "tt41592024",
+      "tmdb_id": 1666433,
+      "type": "movie",
+      "name": "Trevor Noah: Joy in the Trenches",
+      "genres": [
+        "Comedy"
+      ],
+      "releaseInfo": "2026-04-14",
+      "description": "From unexpected social media beef to a therapist's truth bomb, Trevor Noah turns chaos into comedy in this hilariously sharp, playful stand-up set.",
+      "poster": "https://image.tmdb.org/t/p/w500/nGbo6kZLHwcyBJOgr5b36OvBPPe.jpg",
+      "background": "https://image.tmdb.org/t/p/original/vSTlbow1yx2L85EEUhFiJOMo4LY.jpg"
+    },
+    {
+      "id": "tt40224401",
+      "imdb_id": "tt40224401",
+      "tmdb_id": 1641965,
+      "type": "movie",
+      "name": "Untold: Jail Blazers",
+      "genres": [
+        "Documentary"
+      ],
+      "releaseInfo": "2026-04-14",
+      "description": "Volatile players. Criminal charges. National headlines. Portland's championship-caliber NBA team implodes spectacularly in this unflinching documentary.",
+      "poster": "https://image.tmdb.org/t/p/w500/vmp45llJTRr6JLaIamt3RlfxgTH.jpg",
+      "background": "https://image.tmdb.org/t/p/original/gyYTuYSwiqGNaqNomscb6oSZ8Mt.jpg"
     },
     {
       "id": "tt37172278",
@@ -1465,6 +1494,21 @@
       "background": "https://image.tmdb.org/t/p/original/avwIERZtWiWa34qShf5biDzAVaF.jpg"
     },
     {
+      "id": "tt35003538",
+      "imdb_id": "tt35003538",
+      "tmdb_id": 1445363,
+      "type": "movie",
+      "name": "EPiC: Elvis Presley in Concert",
+      "genres": [
+        "Music",
+        "Documentary"
+      ],
+      "releaseInfo": "2026-04-07",
+      "description": "Long-lost footage from Elvis Presley's legendary Las Vegas residency in the 1970s woven together with rare 16mm footage from Elvis on Tour, and 8mm from the Graceland archive, plus recordings of Elvis telling \"his side of the story\" rediscovered during Baz Luhrmann's research for his 2022 film, Elvis.",
+      "poster": "https://image.tmdb.org/t/p/w500/2K2NH5dforjT9kLcUC0eeBpdZkC.jpg",
+      "background": "https://image.tmdb.org/t/p/original/ttOBvac1oW0OCCfFzZlXh3NeKyl.jpg"
+    },
+    {
       "id": "tt36933778",
       "imdb_id": "tt36933778",
       "tmdb_id": 1665224,
@@ -1477,23 +1521,6 @@
       "description": "Sheng Wang shares his thoughts on edible bras, braving the ghosts in your house and guarding expensive berries from your friends' kids.",
       "poster": "https://image.tmdb.org/t/p/w500/6BKDUcNi9blIZDXRaHZAL7OkwP1.jpg",
       "background": "https://image.tmdb.org/t/p/original/6qywp22WDIY6sAzD6WpOgf4osml.jpg"
-    },
-    {
-      "id": "tt39602576",
-      "imdb_id": "tt39602576",
-      "tmdb_id": 1647508,
-      "type": "movie",
-      "name": "Winter: Battleground",
-      "genres": [
-        "Science Fiction",
-        "Action",
-        "Thriller",
-        "War"
-      ],
-      "releaseInfo": "2026-04-07",
-      "description": "Hunted by an AI-controlled regime, a rogue soldier hiding in the forest must outfight elite assassins, cybernetic soldiers, and corrupted machines to stop an artificial intelligence from seizing total control of America.",
-      "poster": "https://image.tmdb.org/t/p/w500/3IKLg61qUiSsA1tx7SS50XJWa01.jpg",
-      "background": "https://image.tmdb.org/t/p/original/oPKDTCKUdiKumIH6o6WFbim6y1B.jpg"
     },
     {
       "id": "tt39538786",
@@ -1511,21 +1538,6 @@
       "background": "https://image.tmdb.org/t/p/original/7lizs4SuEU2ihkkAa0SZ66NtHbl.jpg"
     },
     {
-      "id": "tt35003538",
-      "imdb_id": "tt35003538",
-      "tmdb_id": 1445363,
-      "type": "movie",
-      "name": "EPiC: Elvis Presley in Concert",
-      "genres": [
-        "Music",
-        "Documentary"
-      ],
-      "releaseInfo": "2026-04-07",
-      "description": "Long-lost footage from Elvis Presley's legendary Las Vegas residency in the 1970s woven together with rare 16mm footage from Elvis on Tour, and 8mm from the Graceland archive, plus recordings of Elvis telling \"his side of the story\" rediscovered during Baz Luhrmann's research for his 2022 film, Elvis.",
-      "poster": "https://image.tmdb.org/t/p/w500/2K2NH5dforjT9kLcUC0eeBpdZkC.jpg",
-      "background": "https://image.tmdb.org/t/p/original/ttOBvac1oW0OCCfFzZlXh3NeKyl.jpg"
-    },
-    {
       "id": "tt3517106",
       "imdb_id": "tt3517106",
       "tmdb_id": 467914,
@@ -1541,6 +1553,23 @@
       "description": "Twins Alfie and Elise find a magical Wish Watch on Christmas Eve and are swept by the Wish Collector into the musical Land of Sometimes, where they learn that wishes have consequences.",
       "poster": "https://image.tmdb.org/t/p/w500/uEZAx4Rk42hv8bfrXC9pyQPWErw.jpg",
       "background": "https://image.tmdb.org/t/p/original/nHP6HaHRZ8GHveLH5VVJSFFQ3S.jpg"
+    },
+    {
+      "id": "tt39602576",
+      "imdb_id": "tt39602576",
+      "tmdb_id": 1647508,
+      "type": "movie",
+      "name": "Winter: Battleground",
+      "genres": [
+        "Science Fiction",
+        "Action",
+        "Thriller",
+        "War"
+      ],
+      "releaseInfo": "2026-04-07",
+      "description": "Hunted by an AI-controlled regime, a rogue soldier hiding in the forest must outfight elite assassins, cybernetic soldiers, and corrupted machines to stop an artificial intelligence from seizing total control of America.",
+      "poster": "https://image.tmdb.org/t/p/w500/3IKLg61qUiSsA1tx7SS50XJWa01.jpg",
+      "background": "https://image.tmdb.org/t/p/original/oPKDTCKUdiKumIH6o6WFbim6y1B.jpg"
     },
     {
       "id": "tt41368989",
@@ -1573,19 +1602,33 @@
       "background": "https://image.tmdb.org/t/p/original/xL7Zarc0ClrBJj5LPsFrUI5MdZW.jpg"
     },
     {
-      "id": "tt32572716",
-      "imdb_id": "tt32572716",
-      "tmdb_id": 1629369,
+      "id": "tt27722524",
+      "imdb_id": "tt27722524",
+      "tmdb_id": 1326036,
       "type": "movie",
-      "name": "The Truth and Tragedy of Moriah Wilson",
+      "name": "Addition",
       "genres": [
-        "Documentary",
-        "Crime"
+        "Drama",
+        "Romance"
       ],
       "releaseInfo": "2026-04-03",
-      "description": "An intimate, arresting portrait of cyclist Moriah Wilson—raised by a fierce, loving family—whose singular drive becomes her superpower, carrying her to athletic brilliance and, devastatingly, toward a life cut short by murder.",
-      "poster": "https://image.tmdb.org/t/p/w500/5VdcUIbJ9tBq7mpGB5gfZrY0IQ1.jpg",
-      "background": "https://image.tmdb.org/t/p/original/xQFxoGYtwMBAq89DPa9gUcLlOdA.jpg"
+      "description": "Grace Lisa Vandenburg counts everything - the letters in her name, the poppy seeds on her orange cake. She counts because numbers hold the world together. But when a chance encounter with Seamus turns her world upside down, Grace's meticulously ordered life starts to unravel.",
+      "poster": "https://image.tmdb.org/t/p/w500/vGhd37yFzGBX7NLmKxv8LPvRo9c.jpg",
+      "background": "https://image.tmdb.org/t/p/original/hzgLTLQHGjoyGg5aM65IXBPpVa.jpg"
+    },
+    {
+      "id": "tt33075192",
+      "imdb_id": "tt33075192",
+      "tmdb_id": 1326015,
+      "type": "movie",
+      "name": "My Undesirable Friends: Part I - Last Air in Moscow",
+      "genres": [
+        "Documentary"
+      ],
+      "releaseInfo": "2026-04-03",
+      "description": "American filmmaker Julia Loktev, born in the Soviet Union, returned to Moscow in 2021 to make a documentary on the persistence of independent media journalism in Putin’s Russia—just months, as it turned out, before the country’s invasion of Ukraine. Structured in five chapters, Loktev’s film is an extraordinary vérité document of a moment of immense change and anxiety.",
+      "poster": "https://image.tmdb.org/t/p/w500/290La7BM5CLhLTwa7QsJQVGthok.jpg",
+      "background": "https://image.tmdb.org/t/p/original/k0mfIl2mNf50mUbNcNNhTDkeZCM.jpg"
     },
     {
       "id": "tt37209937",
@@ -1618,33 +1661,19 @@
       "background": "https://image.tmdb.org/t/p/original/377Bqi11cmWEQeOAs7GOkCEfazk.jpg"
     },
     {
-      "id": "tt27722524",
-      "imdb_id": "tt27722524",
-      "tmdb_id": 1326036,
+      "id": "tt32572716",
+      "imdb_id": "tt32572716",
+      "tmdb_id": 1629369,
       "type": "movie",
-      "name": "Addition",
+      "name": "The Truth and Tragedy of Moriah Wilson",
       "genres": [
-        "Drama",
-        "Romance"
+        "Documentary",
+        "Crime"
       ],
       "releaseInfo": "2026-04-03",
-      "description": "Grace Lisa Vandenburg counts everything - the letters in her name, the poppy seeds on her orange cake. She counts because numbers hold the world together. But when a chance encounter with Seamus turns her world upside down, Grace's meticulously ordered life starts to unravel.",
-      "poster": "https://image.tmdb.org/t/p/w500/vGhd37yFzGBX7NLmKxv8LPvRo9c.jpg",
-      "background": "https://image.tmdb.org/t/p/original/hzgLTLQHGjoyGg5aM65IXBPpVa.jpg"
-    },
-    {
-      "id": "tt33075192",
-      "imdb_id": "tt33075192",
-      "tmdb_id": 1326015,
-      "type": "movie",
-      "name": "My Undesirable Friends: Part I - Last Air in Moscow",
-      "genres": [
-        "Documentary"
-      ],
-      "releaseInfo": "2026-04-03",
-      "description": "American filmmaker Julia Loktev, born in the Soviet Union, returned to Moscow in 2021 to make a documentary on the persistence of independent media journalism in Putin’s Russia—just months, as it turned out, before the country’s invasion of Ukraine. Structured in five chapters, Loktev’s film is an extraordinary vérité document of a moment of immense change and anxiety.",
-      "poster": "https://image.tmdb.org/t/p/w500/290La7BM5CLhLTwa7QsJQVGthok.jpg",
-      "background": "https://image.tmdb.org/t/p/original/k0mfIl2mNf50mUbNcNNhTDkeZCM.jpg"
+      "description": "An intimate, arresting portrait of cyclist Moriah Wilson—raised by a fierce, loving family—whose singular drive becomes her superpower, carrying her to athletic brilliance and, devastatingly, toward a life cut short by murder.",
+      "poster": "https://image.tmdb.org/t/p/w500/5VdcUIbJ9tBq7mpGB5gfZrY0IQ1.jpg",
+      "background": "https://image.tmdb.org/t/p/original/xQFxoGYtwMBAq89DPa9gUcLlOdA.jpg"
     },
     {
       "id": "tt32161395",
@@ -1662,6 +1691,21 @@
       "background": "https://image.tmdb.org/t/p/original/jrYEcctu1rUa5OhRuGc3ooU7uSO.jpg"
     },
     {
+      "id": "tt32430579",
+      "imdb_id": "tt32430579",
+      "tmdb_id": 1171145,
+      "type": "movie",
+      "name": "Crime 101",
+      "genres": [
+        "Crime",
+        "Thriller"
+      ],
+      "releaseInfo": "2026-04-01",
+      "description": "When an elusive thief whose high-stakes heists unfold along the iconic 101 freeway in Los Angeles eyes the score of a lifetime, with hopes of this being his final job, his path collides with a disillusioned insurance broker who is facing her own crossroads. Determined to crack the case, a relentless detective closes in on the operation, raising the stakes even higher.",
+      "poster": "https://image.tmdb.org/t/p/w500/tVvpFIoteRHNnoZMhdnwIVwJpCA.jpg",
+      "background": "https://image.tmdb.org/t/p/original/kKF4gEiBDArhONlCcunHVgBp3bA.jpg"
+    },
+    {
       "id": "tt38630826",
       "imdb_id": "tt38630826",
       "tmdb_id": 1614075,
@@ -1677,19 +1721,19 @@
       "background": "https://image.tmdb.org/t/p/original/qErq9KRrUm9sngwvSrhcnkHUo7y.jpg"
     },
     {
-      "id": "tt32430579",
-      "imdb_id": "tt32430579",
-      "tmdb_id": 1171145,
+      "id": "tt32897959",
+      "imdb_id": "tt32897959",
+      "tmdb_id": 1316092,
       "type": "movie",
-      "name": "Crime 101",
+      "name": "“Wuthering Heights”",
       "genres": [
-        "Crime",
-        "Thriller"
+        "Romance",
+        "Drama"
       ],
-      "releaseInfo": "2026-04-01",
-      "description": "When an elusive thief whose high-stakes heists unfold along the iconic 101 freeway in Los Angeles eyes the score of a lifetime, with hopes of this being his final job, his path collides with a disillusioned insurance broker who is facing her own crossroads. Determined to crack the case, a relentless detective closes in on the operation, raising the stakes even higher.",
-      "poster": "https://image.tmdb.org/t/p/w500/tVvpFIoteRHNnoZMhdnwIVwJpCA.jpg",
-      "background": "https://image.tmdb.org/t/p/original/kKF4gEiBDArhONlCcunHVgBp3bA.jpg"
+      "releaseInfo": "2026-03-31",
+      "description": "Tragedy strikes when Heathcliff falls in love with Catherine Earnshaw, a woman from a wealthy family in 18th-century England.",
+      "poster": "https://image.tmdb.org/t/p/w500/tHEUPDaoE9qZHNT6d6Bo4jKedbr.jpg",
+      "background": "https://image.tmdb.org/t/p/original/2KArIXEUQbLuCYPnvPfQAZqnHpg.jpg"
     },
     {
       "id": "tt40224365",
@@ -1706,6 +1750,22 @@
       "background": "https://image.tmdb.org/t/p/original/2GlpDWCq0iGEgbfrKv7deLAxpCa.jpg"
     },
     {
+      "id": "tt1757678",
+      "imdb_id": "tt1757678",
+      "tmdb_id": 83533,
+      "type": "movie",
+      "name": "Avatar: Fire and Ash",
+      "genres": [
+        "Science Fiction",
+        "Adventure",
+        "Fantasy"
+      ],
+      "releaseInfo": "2026-03-31",
+      "description": "In the wake of the devastating war against the RDA and the loss of their eldest son, Jake Sully and Neytiri face a new threat on Pandora: the Ash People, a violent and power-hungry Na'vi tribe led by the ruthless Varang. Jake's family must fight for their survival and the future of Pandora in a conflict that pushes them to their emotional and physical limits.",
+      "poster": "https://image.tmdb.org/t/p/w500/bRBeSHfGHwkEpImlhxPmOcUsaeg.jpg",
+      "background": "https://image.tmdb.org/t/p/original/u8DU5fkLoM5tTRukzPC31oGPxaQ.jpg"
+    },
+    {
       "id": "tt35677327",
       "imdb_id": "tt35677327",
       "tmdb_id": 1430968,
@@ -1719,21 +1779,6 @@
       "description": "In West Hollywood’s Russian district, Margarita lives out the American Dream: competing on a reality show. Will she slay, serve, or survive?",
       "poster": "https://image.tmdb.org/t/p/w500/4qad2d5lrrZsni5n8tzm82CpyOX.jpg",
       "background": "https://image.tmdb.org/t/p/original/oiPQOyHuTA84crxarTkVTObbRz4.jpg"
-    },
-    {
-      "id": "tt32897959",
-      "imdb_id": "tt32897959",
-      "tmdb_id": 1316092,
-      "type": "movie",
-      "name": "“Wuthering Heights”",
-      "genres": [
-        "Romance",
-        "Drama"
-      ],
-      "releaseInfo": "2026-03-31",
-      "description": "Tragedy strikes when Heathcliff falls in love with Catherine Earnshaw, a woman from a wealthy family in 18th-century England.",
-      "poster": "https://image.tmdb.org/t/p/w500/tHEUPDaoE9qZHNT6d6Bo4jKedbr.jpg",
-      "background": "https://image.tmdb.org/t/p/original/2KArIXEUQbLuCYPnvPfQAZqnHpg.jpg"
     },
     {
       "id": "tt32321317",
@@ -1783,20 +1828,19 @@
       "background": "https://image.tmdb.org/t/p/original/tZiRd4IpoNiaoLXr2o2YfhTMjE2.jpg"
     },
     {
-      "id": "tt1757678",
-      "imdb_id": "tt1757678",
-      "tmdb_id": 83533,
+      "id": "tt2479848",
+      "imdb_id": "tt2479848",
+      "tmdb_id": 140974,
       "type": "movie",
-      "name": "Avatar: Fire and Ash",
+      "name": "Goodnight, Mr. Foot",
       "genres": [
-        "Science Fiction",
-        "Adventure",
-        "Fantasy"
+        "Animation",
+        "Comedy"
       ],
-      "releaseInfo": "2026-03-31",
-      "description": "In the wake of the devastating war against the RDA and the loss of their eldest son, Jake Sully and Neytiri face a new threat on Pandora: the Ash People, a violent and power-hungry Na'vi tribe led by the ruthless Varang. Jake's family must fight for their survival and the future of Pandora in a conflict that pushes them to their emotional and physical limits.",
-      "poster": "https://image.tmdb.org/t/p/w500/bRBeSHfGHwkEpImlhxPmOcUsaeg.jpg",
-      "background": "https://image.tmdb.org/t/p/original/u8DU5fkLoM5tTRukzPC31oGPxaQ.jpg"
+      "releaseInfo": "2026-03-30",
+      "description": "Bigfoot checks into Hotel Transylvania to get some sleep but keeps getting disturbed by a zealous witch maid.",
+      "poster": "https://image.tmdb.org/t/p/w500/kpHJxzLyyEZfuNu5DLrIzS7gXlv.jpg",
+      "background": "https://image.tmdb.org/t/p/original/qGJvGSw2ULyMgRlo7hBN4cGk6rX.jpg"
     },
     {
       "id": "tt40415728",
@@ -1813,19 +1857,34 @@
       "background": "https://image.tmdb.org/t/p/original/jQAwiXPZa2H9w3jEQkcy9sIJ67k.jpg"
     },
     {
-      "id": "tt2479848",
-      "imdb_id": "tt2479848",
-      "tmdb_id": 140974,
+      "id": "tt38641367",
+      "imdb_id": "tt38641367",
+      "tmdb_id": 1573688,
       "type": "movie",
-      "name": "Goodnight, Mr. Foot",
+      "name": "Color Theories by Julio Torres. A Guide to Seeing the World",
       "genres": [
-        "Animation",
         "Comedy"
       ],
-      "releaseInfo": "2026-03-30",
-      "description": "Bigfoot checks into Hotel Transylvania to get some sleep but keeps getting disturbed by a zealous witch maid.",
-      "poster": "https://image.tmdb.org/t/p/w500/kpHJxzLyyEZfuNu5DLrIzS7gXlv.jpg",
-      "background": "https://image.tmdb.org/t/p/original/qGJvGSw2ULyMgRlo7hBN4cGk6rX.jpg"
+      "releaseInfo": "2026-03-27",
+      "description": "Julio Torres takes the stage in NYC and invites the audience to see the people, places, and things around us through his kaleidoscopic lens. Blending stand-up, an interactive set, and live drawings, Julio explores the inherent traits, personalities, and emotions of particular colors.",
+      "poster": "https://image.tmdb.org/t/p/w500/cnJeI6TqrIzMKt9r5VXxaj1YJqR.jpg",
+      "background": "https://image.tmdb.org/t/p/original/yPdJQsvLhnHZ65LSjo3o43Z8ogi.jpg"
+    },
+    {
+      "id": "tt27552099",
+      "imdb_id": "tt27552099",
+      "tmdb_id": 1115544,
+      "type": "movie",
+      "name": "Mike & Nick & Nick & Alice",
+      "genres": [
+        "Comedy",
+        "Science Fiction",
+        "Action"
+      ],
+      "releaseInfo": "2026-03-27",
+      "description": "Two gangsters and the woman they love try to survive the most dangerous night of their lives. As if that wasn’t enough, there’s one wild ingredient added to the mix: a time machine.",
+      "poster": "https://image.tmdb.org/t/p/w500/7F0jc75HrSkLVcvOXR2FXAIwuEv.jpg",
+      "background": "https://image.tmdb.org/t/p/original/uNToXatdunyvWXyXMrTI1nLvh6r.jpg"
     },
     {
       "id": "tt32810474",
@@ -1840,20 +1899,6 @@
       "description": "Four estranged friends reunite on a fishing trip, but a missing child and a desperate father's accusation turn reunion into a deadly reckoning",
       "poster": "https://image.tmdb.org/t/p/w500/kCZa7fDEqvWbaCzji0PcoD52JdU.jpg",
       "background": "https://image.tmdb.org/t/p/original/br9kggMXsEVkyfTa5SHGzEEXeC2.jpg"
-    },
-    {
-      "id": "tt38641367",
-      "imdb_id": "tt38641367",
-      "tmdb_id": 1573688,
-      "type": "movie",
-      "name": "Color Theories by Julio Torres. A Guide to Seeing the World",
-      "genres": [
-        "Comedy"
-      ],
-      "releaseInfo": "2026-03-27",
-      "description": "Julio Torres takes the stage in NYC and invites the audience to see the people, places, and things around us through his kaleidoscopic lens. Blending stand-up, an interactive set, and live drawings, Julio explores the inherent traits, personalities, and emotions of particular colors.",
-      "poster": "https://image.tmdb.org/t/p/w500/cnJeI6TqrIzMKt9r5VXxaj1YJqR.jpg",
-      "background": "https://image.tmdb.org/t/p/original/yPdJQsvLhnHZ65LSjo3o43Z8ogi.jpg"
     },
     {
       "id": "tt37976405",
@@ -1871,22 +1916,6 @@
       "description": "A young couple looking to start a family who experience emotions—from grief and loss to ultimate joy—as they embark on an ethereal, abstract, and imaginative cosmic dance of life.",
       "poster": "https://image.tmdb.org/t/p/w500/p2zKN6Ic81C1UbLbnak4dZ2wABl.jpg",
       "background": "https://image.tmdb.org/t/p/original/fyCKlwarO3Yd6Ikv3EJdvRdp43b.jpg"
-    },
-    {
-      "id": "tt27552099",
-      "imdb_id": "tt27552099",
-      "tmdb_id": 1115544,
-      "type": "movie",
-      "name": "Mike & Nick & Nick & Alice",
-      "genres": [
-        "Comedy",
-        "Science Fiction",
-        "Action"
-      ],
-      "releaseInfo": "2026-03-27",
-      "description": "Two gangsters and the woman they love try to survive the most dangerous night of their lives. As if that wasn’t enough, there’s one wild ingredient added to the mix: a time machine.",
-      "poster": "https://image.tmdb.org/t/p/w500/7F0jc75HrSkLVcvOXR2FXAIwuEv.jpg",
-      "background": "https://image.tmdb.org/t/p/original/uNToXatdunyvWXyXMrTI1nLvh6r.jpg"
     },
     {
       "id": "tt5095076",
@@ -1919,6 +1948,22 @@
       "background": "https://image.tmdb.org/t/p/original/yDwaf1LUyJnZf48XMfm0gJWhqb.jpg"
     },
     {
+      "id": "tt27613895",
+      "imdb_id": "tt27613895",
+      "tmdb_id": 1297842,
+      "type": "movie",
+      "name": "GOAT",
+      "genres": [
+        "Animation",
+        "Comedy",
+        "Family"
+      ],
+      "releaseInfo": "2026-03-24",
+      "description": "A small goat with big dreams gets a once-in-a-lifetime shot to join the pros and play roarball, a high-intensity, co-ed, full-contact sport dominated by the fastest, fiercest animals in the world.",
+      "poster": "https://image.tmdb.org/t/p/w500/wfuqMlaExcoYiUEvKfVpUTt1v4u.jpg",
+      "background": "https://image.tmdb.org/t/p/original/vcM0CWnMGdOo6ty1iyt7zE1jtd6.jpg"
+    },
+    {
       "id": "tt39389429",
       "imdb_id": "tt39389429",
       "tmdb_id": 1637319,
@@ -1934,33 +1979,20 @@
       "background": "https://image.tmdb.org/t/p/original/w9NnNrq1aOu9hXhhUyMhQMts1oM.jpg"
     },
     {
-      "id": "tt39901552",
-      "imdb_id": "tt39901552",
-      "tmdb_id": 1555160,
+      "id": "tt4357198",
+      "imdb_id": "tt4357198",
+      "tmdb_id": 467905,
       "type": "movie",
-      "name": "Jeff Ross: Take a Banana for the Ride",
+      "name": "How to Make a Killing",
       "genres": [
         "Comedy",
-        "TV Movie"
+        "Thriller",
+        "Crime"
       ],
       "releaseInfo": "2026-03-24",
-      "description": "Making his Broadway debut, legendary comic Jeff Ross turns the spotlight on himself in a one-man show that is as heartfelt as it is hilarious.",
-      "poster": "https://image.tmdb.org/t/p/w500/LWFJ6K3FF9G04z1Ntq9SigLMjt.jpg",
-      "background": "https://image.tmdb.org/t/p/original/n4BGfw8qiQCUVSLV9Grx0U1VP5e.jpg"
-    },
-    {
-      "id": "tt7395324",
-      "imdb_id": "tt7395324",
-      "tmdb_id": 1533222,
-      "type": "movie",
-      "name": "Past Life",
-      "genres": [
-        "Thriller"
-      ],
-      "releaseInfo": "2026-03-24",
-      "description": "When an unemployed reporter is hypnotized as part of a past life regression event, he wakes not with memories of life as royalty or some other glamorous person, but instead finds himself haunted by the memories of a serial killer.",
-      "poster": "https://image.tmdb.org/t/p/w500/tiLqp9ML5lTpmERlRj16jwMfuFL.jpg",
-      "background": "https://image.tmdb.org/t/p/original/yWMnvMUiWlN1bbP4Em1psNjhyXd.jpg"
+      "description": "Disowned at birth by his obscenely wealthy family, blue-collar Becket Redfellow will stop at nothing to reclaim his inheritance, no matter how many relatives stand in his way.",
+      "poster": "https://image.tmdb.org/t/p/w500/yQ7OP2HYxl9YmkWNMkuUA2YaF5.jpg",
+      "background": "https://image.tmdb.org/t/p/original/pODjWfdIQrqIsHkk5n3Q9C5sFSC.jpg"
     },
     {
       "id": "tt34888646",
@@ -1978,35 +2010,19 @@
       "background": "https://image.tmdb.org/t/p/original/swiSakxuCsfEsReLf6eX9h6RxRW.jpg"
     },
     {
-      "id": "tt33295741",
-      "imdb_id": "tt33295741",
-      "tmdb_id": 1340110,
+      "id": "tt39901552",
+      "imdb_id": "tt39901552",
+      "tmdb_id": 1555160,
       "type": "movie",
-      "name": "Redux Redux",
+      "name": "Jeff Ross: Take a Banana for the Ride",
       "genres": [
-        "Science Fiction",
-        "Thriller"
-      ],
-      "releaseInfo": "2026-03-24",
-      "description": "In an attempt to avenge her daughter’s death, Irene Kelly travels through parallel universes, killing her daughter’s murderer again and again. As she becomes consumed by vengeance, her humanity begins to slip away—until the cycle is disrupted when she rescues Mia, a sharp-witted teenager already marked by the killer.",
-      "poster": "https://image.tmdb.org/t/p/w500/9u7sUTYPPTxGCXbkcw8FTq50PnO.jpg",
-      "background": "https://image.tmdb.org/t/p/original/nBTUocp7lHmyrTmD8mTBOYem4ok.jpg"
-    },
-    {
-      "id": "tt27613895",
-      "imdb_id": "tt27613895",
-      "tmdb_id": 1297842,
-      "type": "movie",
-      "name": "GOAT",
-      "genres": [
-        "Animation",
         "Comedy",
-        "Family"
+        "TV Movie"
       ],
       "releaseInfo": "2026-03-24",
-      "description": "A small goat with big dreams gets a once-in-a-lifetime shot to join the pros and play roarball, a high-intensity, co-ed, full-contact sport dominated by the fastest, fiercest animals in the world.",
-      "poster": "https://image.tmdb.org/t/p/w500/wfuqMlaExcoYiUEvKfVpUTt1v4u.jpg",
-      "background": "https://image.tmdb.org/t/p/original/vcM0CWnMGdOo6ty1iyt7zE1jtd6.jpg"
+      "description": "Making his Broadway debut, legendary comic Jeff Ross turns the spotlight on himself in a one-man show that is as heartfelt as it is hilarious.",
+      "poster": "https://image.tmdb.org/t/p/w500/LWFJ6K3FF9G04z1Ntq9SigLMjt.jpg",
+      "background": "https://image.tmdb.org/t/p/original/n4BGfw8qiQCUVSLV9Grx0U1VP5e.jpg"
     },
     {
       "id": "tt35522483",
@@ -2025,6 +2041,35 @@
       "background": "https://image.tmdb.org/t/p/original/hs4QXgPuKJ4PPwYBWNTod61RKiA.jpg"
     },
     {
+      "id": "tt7395324",
+      "imdb_id": "tt7395324",
+      "tmdb_id": 1533222,
+      "type": "movie",
+      "name": "Past Life",
+      "genres": [
+        "Thriller"
+      ],
+      "releaseInfo": "2026-03-24",
+      "description": "When an unemployed reporter is hypnotized as part of a past life regression event, he wakes not with memories of life as royalty or some other glamorous person, but instead finds himself haunted by the memories of a serial killer.",
+      "poster": "https://image.tmdb.org/t/p/w500/tiLqp9ML5lTpmERlRj16jwMfuFL.jpg",
+      "background": "https://image.tmdb.org/t/p/original/yWMnvMUiWlN1bbP4Em1psNjhyXd.jpg"
+    },
+    {
+      "id": "tt33295741",
+      "imdb_id": "tt33295741",
+      "tmdb_id": 1340110,
+      "type": "movie",
+      "name": "Redux Redux",
+      "genres": [
+        "Science Fiction",
+        "Thriller"
+      ],
+      "releaseInfo": "2026-03-24",
+      "description": "In an attempt to avenge her daughter’s death, Irene Kelly travels through parallel universes, killing her daughter’s murderer again and again. As she becomes consumed by vengeance, her humanity begins to slip away—until the cycle is disrupted when she rescues Mia, a sharp-witted teenager already marked by the killer.",
+      "poster": "https://image.tmdb.org/t/p/w500/9u7sUTYPPTxGCXbkcw8FTq50PnO.jpg",
+      "background": "https://image.tmdb.org/t/p/original/nBTUocp7lHmyrTmD8mTBOYem4ok.jpg"
+    },
+    {
       "id": "tt22005882",
       "imdb_id": "tt22005882",
       "tmdb_id": 1022046,
@@ -2039,20 +2084,19 @@
       "background": "https://image.tmdb.org/t/p/original/gcSvsTjZIIXnUZ4ZWGn62whGmS5.jpg"
     },
     {
-      "id": "tt4357198",
-      "imdb_id": "tt4357198",
-      "tmdb_id": 467905,
+      "id": "tt15574124",
+      "imdb_id": "tt15574124",
+      "tmdb_id": 875828,
       "type": "movie",
-      "name": "How to Make a Killing",
+      "name": "Peaky Blinders: The Immortal Man",
       "genres": [
-        "Comedy",
-        "Thriller",
-        "Crime"
+        "Crime",
+        "Drama"
       ],
-      "releaseInfo": "2026-03-24",
-      "description": "Disowned at birth by his obscenely wealthy family, blue-collar Becket Redfellow will stop at nothing to reclaim his inheritance, no matter how many relatives stand in his way.",
-      "poster": "https://image.tmdb.org/t/p/w500/yQ7OP2HYxl9YmkWNMkuUA2YaF5.jpg",
-      "background": "https://image.tmdb.org/t/p/original/pODjWfdIQrqIsHkk5n3Q9C5sFSC.jpg"
+      "releaseInfo": "2026-03-20",
+      "description": "After his estranged son gets embroiled in a Nazi plot, self-exiled gangster Tommy Shelby must return to Birmingham to save his family — and his nation.",
+      "poster": "https://image.tmdb.org/t/p/w500/gRMalasZEzsZi4w2VFuYusfSfqf.jpg",
+      "background": "https://image.tmdb.org/t/p/original/1fkuBPid72KGS6WmtkEXMftZtkE.jpg"
     },
     {
       "id": "tt36971084",
@@ -2085,21 +2129,6 @@
       "background": "https://image.tmdb.org/t/p/original/vuos5DEG6Bp6P0iBM4frmFYZIsM.jpg"
     },
     {
-      "id": "tt15574124",
-      "imdb_id": "tt15574124",
-      "tmdb_id": 875828,
-      "type": "movie",
-      "name": "Peaky Blinders: The Immortal Man",
-      "genres": [
-        "Crime",
-        "Drama"
-      ],
-      "releaseInfo": "2026-03-20",
-      "description": "After his estranged son gets embroiled in a Nazi plot, self-exiled gangster Tommy Shelby must return to Birmingham to save his family — and his nation.",
-      "poster": "https://image.tmdb.org/t/p/w500/gRMalasZEzsZi4w2VFuYusfSfqf.jpg",
-      "background": "https://image.tmdb.org/t/p/original/1fkuBPid72KGS6WmtkEXMftZtkE.jpg"
-    },
-    {
       "id": "tt40232255",
       "imdb_id": "tt40232255",
       "tmdb_id": 1649758,
@@ -2112,6 +2141,36 @@
       "description": "Follow the untold story of the 47-year old legacy of the McDonald's All American Game and the past, present and future stars that defined it.",
       "poster": "https://image.tmdb.org/t/p/w500/1jahfo7KEJcnuKkksmjEFHiPB92.jpg",
       "background": "https://image.tmdb.org/t/p/original/zpOUQ7rpNfV4Tny8GDwEGKCLdmw.jpg"
+    },
+    {
+      "id": "tt33365660",
+      "imdb_id": "tt33365660",
+      "tmdb_id": 1355496,
+      "type": "movie",
+      "name": "By Design",
+      "genres": [
+        "Comedy",
+        "Fantasy",
+        "Romance"
+      ],
+      "releaseInfo": "2026-03-17",
+      "description": "A woman swaps bodies with a chair, and everyone likes her better as a chair.",
+      "poster": "https://image.tmdb.org/t/p/w500/vsxdWuHSR69euI3O3qjlJyudNUg.jpg",
+      "background": "https://image.tmdb.org/t/p/original/v8dorP6IGgBmH0DJYvA5SJ05D8m.jpg"
+    },
+    {
+      "id": "tt40145204",
+      "imdb_id": "tt40145204",
+      "tmdb_id": 1641817,
+      "type": "movie",
+      "name": "Mark Normand: None Too Pleased",
+      "genres": [
+        "Comedy"
+      ],
+      "releaseInfo": "2026-03-17",
+      "description": "Mark Normand turns married life, fatherhood and hot-button topics into rapid-fire punchlines in this witty free-for-all where nothing is off limits.",
+      "poster": "https://image.tmdb.org/t/p/w500/1tXecciNhN98sXK4quLlVWN1p9O.jpg",
+      "background": "https://image.tmdb.org/t/p/original/dIH6gJ3WKK0ibc4HuE8J6ftt1CA.jpg"
     },
     {
       "id": "tt40721456",
@@ -2129,20 +2188,6 @@
       "background": "https://image.tmdb.org/t/p/original/b8l9BU1DUppYz9CqnbsKbyRai0z.jpg"
     },
     {
-      "id": "tt40145204",
-      "imdb_id": "tt40145204",
-      "tmdb_id": 1641817,
-      "type": "movie",
-      "name": "Mark Normand: None Too Pleased",
-      "genres": [
-        "Comedy"
-      ],
-      "releaseInfo": "2026-03-17",
-      "description": "Mark Normand turns married life, fatherhood and hot-button topics into rapid-fire punchlines in this witty free-for-all where nothing is off limits.",
-      "poster": "https://image.tmdb.org/t/p/w500/1tXecciNhN98sXK4quLlVWN1p9O.jpg",
-      "background": "https://image.tmdb.org/t/p/original/dIH6gJ3WKK0ibc4HuE8J6ftt1CA.jpg"
-    },
-    {
       "id": "tt34890320",
       "imdb_id": "tt34890320",
       "tmdb_id": 1440049,
@@ -2155,22 +2200,6 @@
       "description": "Two determined fathers engage in a comical battle to enroll their kids in an elite preschool, escalating into an absurd competition with unexpected results.",
       "poster": "https://image.tmdb.org/t/p/w500/84S4MmwCMs6zDxapFgIap8rPFHs.jpg",
       "background": "https://image.tmdb.org/t/p/original/vXnfEEJey9hKcB6FPaTnmrv4dp9.jpg"
-    },
-    {
-      "id": "tt33365660",
-      "imdb_id": "tt33365660",
-      "tmdb_id": 1355496,
-      "type": "movie",
-      "name": "By Design",
-      "genres": [
-        "Comedy",
-        "Fantasy",
-        "Romance"
-      ],
-      "releaseInfo": "2026-03-17",
-      "description": "A woman swaps bodies with a chair, and everyone likes her better as a chair.",
-      "poster": "https://image.tmdb.org/t/p/w500/vsxdWuHSR69euI3O3qjlJyudNUg.jpg",
-      "background": "https://image.tmdb.org/t/p/original/v8dorP6IGgBmH0DJYvA5SJ05D8m.jpg"
     },
     {
       "id": "tt39345599",
@@ -2215,21 +2244,6 @@
       "background": "https://image.tmdb.org/t/p/original/AmO9f9YpvH0ToxhU9oj8HZWfffB.jpg"
     },
     {
-      "id": "tt36363971",
-      "imdb_id": "tt36363971",
-      "tmdb_id": 1636891,
-      "type": "movie",
-      "name": "Mexicali",
-      "genres": [
-        "Action",
-        "Drama"
-      ],
-      "releaseInfo": "2026-03-13",
-      "description": "A former special forces contractor is forced out of retirement as an avocado farmer in Mexico when local gangsters try to force him and his family off their farm.",
-      "poster": "https://image.tmdb.org/t/p/w500/kQbmqipH7YvmILnB0PF8faOEcUp.jpg",
-      "background": "https://image.tmdb.org/t/p/original/oUOwcCwFD1xwnyDVG8h93yBSpWA.jpg"
-    },
-    {
       "id": "tt27713772",
       "imdb_id": "tt27713772",
       "tmdb_id": 1250629,
@@ -2243,6 +2257,21 @@
       "description": "Two years after founding his own bank, local hero Dave Fishwick takes on the predatory payday lenders bringing misery to his small English town.",
       "poster": "https://image.tmdb.org/t/p/w500/5gYlz36CufxMrv7uQbI4oqMut48.jpg",
       "background": "https://image.tmdb.org/t/p/original/rlcrzAtqW1G0mSt0zSiIzblrSpt.jpg"
+    },
+    {
+      "id": "tt36363971",
+      "imdb_id": "tt36363971",
+      "tmdb_id": 1636891,
+      "type": "movie",
+      "name": "Mexicali",
+      "genres": [
+        "Action",
+        "Drama"
+      ],
+      "releaseInfo": "2026-03-13",
+      "description": "A former special forces contractor is forced out of retirement as an avocado farmer in Mexico when local gangsters try to force him and his family off their farm.",
+      "poster": "https://image.tmdb.org/t/p/w500/kQbmqipH7YvmILnB0PF8faOEcUp.jpg",
+      "background": "https://image.tmdb.org/t/p/original/oUOwcCwFD1xwnyDVG8h93yBSpWA.jpg"
     },
     {
       "id": "tt39792948",
@@ -2273,22 +2302,6 @@
       "background": "https://image.tmdb.org/t/p/original/fjOlKObpHK3CzfIMNILmEgrtr6E.jpg"
     },
     {
-      "id": "tt30331368",
-      "imdb_id": "tt30331368",
-      "tmdb_id": 1450811,
-      "type": "movie",
-      "name": "Say Less",
-      "genres": [
-        "Comedy",
-        "Drama",
-        "Romance"
-      ],
-      "releaseInfo": "2026-03-10",
-      "description": "Left home alone while their parents are out of town, teenage siblings Cassie and Max see their petty sibling warfare take a dark turn when they make a shocking discovery about their father.",
-      "poster": "https://image.tmdb.org/t/p/w500/uBqDpqQA64V5OWhZAS1T5O5Hb60.jpg",
-      "background": "https://image.tmdb.org/t/p/original/yFbUacKKDCyAn0WbVnxw11LRggZ.jpg"
-    },
-    {
       "id": "tt35919514",
       "imdb_id": "tt35919514",
       "tmdb_id": 1439660,
@@ -2303,50 +2316,6 @@
       "description": "The definitive account of Japan’s struggle as it faced a nuclear catastrophe while still reeling from the devastation of an earthquake and tsunami.",
       "poster": "https://image.tmdb.org/t/p/w500/nL2f1g1cMPUsPmFWB71qHqjyVFd.jpg",
       "background": "https://image.tmdb.org/t/p/original/olz73f1yVWu5JlLDi8lI98Yekvl.jpg"
-    },
-    {
-      "id": "tt34819091",
-      "imdb_id": "tt34819091",
-      "tmdb_id": 1401281,
-      "type": "movie",
-      "name": "The Testament of Ann Lee",
-      "genres": [
-        "History",
-        "Drama"
-      ],
-      "releaseInfo": "2026-03-10",
-      "description": "The extraordinary true legend of Ann Lee, founder of the devotional sect known as the Shakers, who preached gender and social equality and was revered by her followers as the female Christ.",
-      "poster": "https://image.tmdb.org/t/p/w500/hBGg3IGRM7LM6ydMmDrl8mEx33Y.jpg",
-      "background": "https://image.tmdb.org/t/p/original/jZNR5onRZijwyGr5iWbs3J9QcYr.jpg"
-    },
-    {
-      "id": "tt32306991",
-      "imdb_id": "tt32306991",
-      "tmdb_id": 1291335,
-      "type": "movie",
-      "name": "Solo Mio",
-      "genres": [
-        "Romance",
-        "Comedy"
-      ],
-      "releaseInfo": "2026-03-10",
-      "description": "After Matt's dreams of a picturesque Italian wedding are shattered when his fiancée leaves him at the altar, he embarks on his planned honeymoon across Italy alone, immersing himself in the country's vibrant culture, food, and beauty, meeting Gia along the way.",
-      "poster": "https://image.tmdb.org/t/p/w500/efSsZJaddeq0LOABZqpCXdMxv9P.jpg",
-      "background": "https://image.tmdb.org/t/p/original/eVXBp5BBskAj0RJ6pDSNPcBs1uI.jpg"
-    },
-    {
-      "id": "tt7374950",
-      "imdb_id": "tt7374950",
-      "tmdb_id": 1125701,
-      "type": "movie",
-      "name": "Midwinter Break",
-      "genres": [
-        "Drama"
-      ],
-      "releaseInfo": "2026-03-10",
-      "description": "Longtime retired couple Stella and Gerry realise that their relationship has reached a crossroads while on holiday in Amsterdam. After so much time and so many memories, long-held promises and deeply concealed wounds threaten to come to light and force them to confront their future.",
-      "poster": "https://image.tmdb.org/t/p/w500/vkMOruokVnD05xSiwI2hWBzG7UD.jpg",
-      "background": "https://image.tmdb.org/t/p/original/rLEDPOSZkmeBy47wzNTEXTj5ABj.jpg"
     },
     {
       "id": "tt1341338",
@@ -2364,6 +2333,66 @@
       "description": "A 'Man from the Future' arrives at an LA diner where he must recruit the precise combination of disgruntled patrons to join him on a one-night quest to save the world from the terminal threat of a rogue artificial intelligence.",
       "poster": "https://image.tmdb.org/t/p/w500/rWcfOdY7TU6lTdazWj0ebDZnAfO.jpg",
       "background": "https://image.tmdb.org/t/p/original/drRxbu2OHG0DEENptZ8wI5f0uEU.jpg"
+    },
+    {
+      "id": "tt7374950",
+      "imdb_id": "tt7374950",
+      "tmdb_id": 1125701,
+      "type": "movie",
+      "name": "Midwinter Break",
+      "genres": [
+        "Drama"
+      ],
+      "releaseInfo": "2026-03-10",
+      "description": "Longtime retired couple Stella and Gerry realise that their relationship has reached a crossroads while on holiday in Amsterdam. After so much time and so many memories, long-held promises and deeply concealed wounds threaten to come to light and force them to confront their future.",
+      "poster": "https://image.tmdb.org/t/p/w500/vkMOruokVnD05xSiwI2hWBzG7UD.jpg",
+      "background": "https://image.tmdb.org/t/p/original/rLEDPOSZkmeBy47wzNTEXTj5ABj.jpg"
+    },
+    {
+      "id": "tt30331368",
+      "imdb_id": "tt30331368",
+      "tmdb_id": 1450811,
+      "type": "movie",
+      "name": "Say Less",
+      "genres": [
+        "Comedy",
+        "Drama",
+        "Romance"
+      ],
+      "releaseInfo": "2026-03-10",
+      "description": "Left home alone while their parents are out of town, teenage siblings Cassie and Max see their petty sibling warfare take a dark turn when they make a shocking discovery about their father.",
+      "poster": "https://image.tmdb.org/t/p/w500/uBqDpqQA64V5OWhZAS1T5O5Hb60.jpg",
+      "background": "https://image.tmdb.org/t/p/original/yFbUacKKDCyAn0WbVnxw11LRggZ.jpg"
+    },
+    {
+      "id": "tt32306991",
+      "imdb_id": "tt32306991",
+      "tmdb_id": 1291335,
+      "type": "movie",
+      "name": "Solo Mio",
+      "genres": [
+        "Romance",
+        "Comedy"
+      ],
+      "releaseInfo": "2026-03-10",
+      "description": "After Matt's dreams of a picturesque Italian wedding are shattered when his fiancée leaves him at the altar, he embarks on his planned honeymoon across Italy alone, immersing himself in the country's vibrant culture, food, and beauty, meeting Gia along the way.",
+      "poster": "https://image.tmdb.org/t/p/w500/efSsZJaddeq0LOABZqpCXdMxv9P.jpg",
+      "background": "https://image.tmdb.org/t/p/original/eVXBp5BBskAj0RJ6pDSNPcBs1uI.jpg"
+    },
+    {
+      "id": "tt34819091",
+      "imdb_id": "tt34819091",
+      "tmdb_id": 1401281,
+      "type": "movie",
+      "name": "The Testament of Ann Lee",
+      "genres": [
+        "History",
+        "Drama"
+      ],
+      "releaseInfo": "2026-03-10",
+      "description": "The extraordinary true legend of Ann Lee, founder of the devotional sect known as the Shakers, who preached gender and social equality and was revered by her followers as the female Christ.",
+      "poster": "https://image.tmdb.org/t/p/w500/hBGg3IGRM7LM6ydMmDrl8mEx33Y.jpg",
+      "background": "https://image.tmdb.org/t/p/original/jZNR5onRZijwyGr5iWbs3J9QcYr.jpg"
     },
     {
       "id": "tt31491806",
@@ -2396,20 +2425,6 @@
       "background": "https://image.tmdb.org/t/p/original/xUwp42fEd3TQDxNVObFB8WVijTY.jpg"
     },
     {
-      "id": "tt40341984",
-      "imdb_id": "tt40341984",
-      "tmdb_id": 1644807,
-      "type": "movie",
-      "name": "Harry Styles. One Night in Manchester.",
-      "genres": [
-        "Music"
-      ],
-      "releaseInfo": "2026-03-08",
-      "description": "In a special one off concert in Manchester, recorded on the evening of March 6, Harry Styles played his new album, ‘Kiss All The Time. Disco, Occasionally.' for the very first time.",
-      "poster": "https://image.tmdb.org/t/p/w500/AigpusxLychNPHCdB8jRVTEQ1kS.jpg",
-      "background": "https://image.tmdb.org/t/p/original/nuTRkIhsq6JXsNS4J8vb8Yvnlxg.jpg"
-    },
-    {
       "id": "tt35237771",
       "imdb_id": "tt35237771",
       "tmdb_id": 1451867,
@@ -2422,6 +2437,20 @@
       "description": "In Angola's mist-shrouded highlands, three KhoiSan master trackers embark on a spiritual quest to rediscover the legendary \"ghost elephants\" of Lisima, creatures presumed lost but remembered in ancestral trance, ritual, and memory.",
       "poster": "https://image.tmdb.org/t/p/w500/h2zN5Oo89DjwY9Q4F8zto5MlnNb.jpg",
       "background": "https://image.tmdb.org/t/p/original/qEqvcwXH5skWfed1rgZq45FL36G.jpg"
+    },
+    {
+      "id": "tt40341984",
+      "imdb_id": "tt40341984",
+      "tmdb_id": 1644807,
+      "type": "movie",
+      "name": "Harry Styles. One Night in Manchester.",
+      "genres": [
+        "Music"
+      ],
+      "releaseInfo": "2026-03-08",
+      "description": "In a special one off concert in Manchester, recorded on the evening of March 6, Harry Styles played his new album, ‘Kiss All The Time. Disco, Occasionally.' for the very first time.",
+      "poster": "https://image.tmdb.org/t/p/w500/AigpusxLychNPHCdB8jRVTEQ1kS.jpg",
+      "background": "https://image.tmdb.org/t/p/original/nuTRkIhsq6JXsNS4J8vb8Yvnlxg.jpg"
     },
     {
       "id": "tt26902271",
@@ -2486,20 +2515,6 @@
       "background": "https://image.tmdb.org/t/p/original/6FLeTgA5avNLZNAm35bFqTUFxKm.jpg"
     },
     {
-      "id": "tt26690116",
-      "imdb_id": "tt26690116",
-      "tmdb_id": 1675257,
-      "type": "movie",
-      "name": "Jackals & Fireflies",
-      "genres": [
-        "Drama"
-      ],
-      "releaseInfo": "2026-03-01",
-      "description": "A woman wanders the streets of New York City, takes buses and trains, sits in bars and coffee shops, experiencing the city's diverse neighborhoods, while thinking about her life, her loneliness, unrequited love. She finds moments of communion with various people she meets along the way and with the city itself.",
-      "poster": "https://image.tmdb.org/t/p/w500/w3Jy392Q7UPRJM908Fhuj0FbBgT.jpg",
-      "background": null
-    },
-    {
       "id": "tt37660781",
       "imdb_id": "tt37660781",
       "tmdb_id": 1517065,
@@ -2512,6 +2527,20 @@
       "description": "Two newly dead young people meet in the streets of Athens, amid the pulsing cityscape and the ghosts of history. One a translator, the other a photographer, they were outsiders in life; in death they struggle with the residue of their longings and mistakes. They wander the city together, finding consolation in the difficult beauty of existence and its aftermath.",
       "poster": "https://image.tmdb.org/t/p/w500/An0j7qKDpuW1FfeztmwjSyH0oFQ.jpg",
       "background": "https://image.tmdb.org/t/p/original/fY4b2egpnVeopFh41wV6xoMLceg.jpg"
+    },
+    {
+      "id": "tt26690116",
+      "imdb_id": "tt26690116",
+      "tmdb_id": 1675257,
+      "type": "movie",
+      "name": "Jackals & Fireflies",
+      "genres": [
+        "Drama"
+      ],
+      "releaseInfo": "2026-03-01",
+      "description": "A woman wanders the streets of New York City, takes buses and trains, sits in bars and coffee shops, experiencing the city's diverse neighborhoods, while thinking about her life, her loneliness, unrequited love. She finds moments of communion with various people she meets along the way and with the city itself.",
+      "poster": "https://image.tmdb.org/t/p/w500/w3Jy392Q7UPRJM908Fhuj0FbBgT.jpg",
+      "background": null
     },
     {
       "id": "tt1707386",
@@ -2529,18 +2558,19 @@
       "background": "https://image.tmdb.org/t/p/original/bsG8LkZx1ijrcf3fP6AvBlGTxkX.jpg"
     },
     {
-      "id": "tt39765131",
-      "imdb_id": "tt39765131",
-      "tmdb_id": 1632879,
+      "id": "tt31122579",
+      "imdb_id": "tt31122579",
+      "tmdb_id": 1239288,
       "type": "movie",
-      "name": "Chris Fleming: Live at The Palace",
+      "name": "Atropia",
       "genres": [
-        "Comedy"
+        "Comedy",
+        "Drama"
       ],
       "releaseInfo": "2026-02-27",
-      "description": "From the Cadillac Palace Theatre in Chicago, comedian Chris Fleming bursts onto the screen with a fun and lighthearted blend of skillful storytelling and wild physicality in his first HBO stand-up special. A high-energy performer who seamlessly pivots from one everyday topic to another – from Trader Joe’s to Oreos, NPR, and dog breeds – Fleming bounds across the stage as he shares his unique takes on masculinity, conga lines, and more.",
-      "poster": "https://image.tmdb.org/t/p/w500/uFLfgsKrdGJGny3i2nZ5ECBn4ZS.jpg",
-      "background": "https://image.tmdb.org/t/p/original/kRlYXEFORGxWlqfNPOrGvUqeDLw.jpg"
+      "description": "When an aspiring actress in a military role-playing facility falls in love with a soldier cast as an insurgent, their unsimulated emotions threaten to derail the performance.",
+      "poster": "https://image.tmdb.org/t/p/w500/qurd8tG5E2T20QihO0ysaJCzAjL.jpg",
+      "background": "https://image.tmdb.org/t/p/original/af7mgiKiFRdlsv01F18AP5rHEz6.jpg"
     },
     {
       "id": "tt31707271",
@@ -2558,19 +2588,18 @@
       "background": "https://image.tmdb.org/t/p/original/iibib9kLskmOodcsOMedXXxRju5.jpg"
     },
     {
-      "id": "tt31122579",
-      "imdb_id": "tt31122579",
-      "tmdb_id": 1239288,
+      "id": "tt39765131",
+      "imdb_id": "tt39765131",
+      "tmdb_id": 1632879,
       "type": "movie",
-      "name": "Atropia",
+      "name": "Chris Fleming: Live at The Palace",
       "genres": [
-        "Comedy",
-        "Drama"
+        "Comedy"
       ],
       "releaseInfo": "2026-02-27",
-      "description": "When an aspiring actress in a military role-playing facility falls in love with a soldier cast as an insurgent, their unsimulated emotions threaten to derail the performance.",
-      "poster": "https://image.tmdb.org/t/p/w500/qurd8tG5E2T20QihO0ysaJCzAjL.jpg",
-      "background": "https://image.tmdb.org/t/p/original/af7mgiKiFRdlsv01F18AP5rHEz6.jpg"
+      "description": "From the Cadillac Palace Theatre in Chicago, comedian Chris Fleming bursts onto the screen with a fun and lighthearted blend of skillful storytelling and wild physicality in his first HBO stand-up special. A high-energy performer who seamlessly pivots from one everyday topic to another – from Trader Joe’s to Oreos, NPR, and dog breeds – Fleming bounds across the stage as he shares his unique takes on masculinity, conga lines, and more.",
+      "poster": "https://image.tmdb.org/t/p/w500/uFLfgsKrdGJGny3i2nZ5ECBn4ZS.jpg",
+      "background": "https://image.tmdb.org/t/p/original/kRlYXEFORGxWlqfNPOrGvUqeDLw.jpg"
     },
     {
       "id": "tt31189315",
@@ -2619,6 +2648,21 @@
       "background": "https://image.tmdb.org/t/p/original/8iu0KWr3g1RD4lkJrIKMI6ssIFp.jpg"
     },
     {
+      "id": "tt26931594",
+      "imdb_id": "tt26931594",
+      "tmdb_id": 1260643,
+      "type": "movie",
+      "name": "Man on the Run",
+      "genres": [
+        "Documentary",
+        "Music"
+      ],
+      "releaseInfo": "2026-02-25",
+      "description": "After the breakup of The Beatles, Paul McCartney formed Wings with his wife Linda. Archival footage captures their life together, with Linda inspiring Paul's music in the 1970s, a decade in which Wings achieved numerous hits.",
+      "poster": "https://image.tmdb.org/t/p/w500/6wHOJ6pAkj0RWCZx8U4dqsrlQpa.jpg",
+      "background": "https://image.tmdb.org/t/p/original/mA03GgESjKMCUAiCywyx6I7kSZx.jpg"
+    },
+    {
       "id": "tt14181714",
       "imdb_id": "tt14181714",
       "tmdb_id": 799882,
@@ -2635,36 +2679,6 @@
       "background": "https://image.tmdb.org/t/p/original/rbFqLPKj6D2JyRh5mOfA7jqX0Qk.jpg"
     },
     {
-      "id": "tt26931594",
-      "imdb_id": "tt26931594",
-      "tmdb_id": 1260643,
-      "type": "movie",
-      "name": "Man on the Run",
-      "genres": [
-        "Documentary",
-        "Music"
-      ],
-      "releaseInfo": "2026-02-25",
-      "description": "After the breakup of The Beatles, Paul McCartney formed Wings with his wife Linda. Archival footage captures their life together, with Linda inspiring Paul's music in the 1970s, a decade in which Wings achieved numerous hits.",
-      "poster": "https://image.tmdb.org/t/p/w500/6wHOJ6pAkj0RWCZx8U4dqsrlQpa.jpg",
-      "background": "https://image.tmdb.org/t/p/original/mA03GgESjKMCUAiCywyx6I7kSZx.jpg"
-    },
-    {
-      "id": "tt39367471",
-      "imdb_id": "tt39367471",
-      "tmdb_id": 1617908,
-      "type": "movie",
-      "name": "Taylor Tomlinson: Prodigal Daughter",
-      "genres": [
-        "Comedy",
-        "TV Movie"
-      ],
-      "releaseInfo": "2026-02-24",
-      "description": "Taylor Tomlinson takes her fans to church with hilarious confessions about dating in her 30s, her dream assistant and why she refuses to use AI.",
-      "poster": "https://image.tmdb.org/t/p/w500/5n85A8bspgGBhIZ2HnNfbbr6GRe.jpg",
-      "background": "https://image.tmdb.org/t/p/original/8imHEnB6kTNgK1TYPC3Rsnv7xke.jpg"
-    },
-    {
       "id": "tt28334938",
       "imdb_id": "tt28334938",
       "tmdb_id": 1450257,
@@ -2678,22 +2692,6 @@
       "description": "Aspiring small-town musician Chito is determined to make it big. When a clip of him performing one of his songs goes viral, he seizes the opportunity and pushes to carve out a place for himself in the new wave of Mexican-American music... and ultimately gets caught in a game more dangerous than anticipated.",
       "poster": "https://image.tmdb.org/t/p/w500/82Vh8PSzWtBi0CLWrnJdRhGYxEr.jpg",
       "background": "https://image.tmdb.org/t/p/original/juj498fB0FRZHRKrirHL61gMqUs.jpg"
-    },
-    {
-      "id": "tt32357218",
-      "imdb_id": "tt32357218",
-      "tmdb_id": 1290821,
-      "type": "movie",
-      "name": "Shelter",
-      "genres": [
-        "Action",
-        "Crime",
-        "Thriller"
-      ],
-      "releaseInfo": "2026-02-24",
-      "description": "A man living in self-imposed exile on a remote island rescues a young girl from a violent storm, setting off a chain of events that forces him out of seclusion to protect her from enemies tied to his past.",
-      "poster": "https://image.tmdb.org/t/p/w500/cv7DeQQ7TOozPoTCBdNJIvWKhU1.jpg",
-      "background": "https://image.tmdb.org/t/p/original/nHxWyy18SvAZ8jJeemtS8k1UNjM.jpg"
     },
     {
       "id": "tt15181326",
@@ -2727,6 +2725,37 @@
       "background": "https://image.tmdb.org/t/p/original/9aJUVBiHkEa7a5qx3uU6r8g33ZQ.jpg"
     },
     {
+      "id": "tt32357218",
+      "imdb_id": "tt32357218",
+      "tmdb_id": 1290821,
+      "type": "movie",
+      "name": "Shelter",
+      "genres": [
+        "Action",
+        "Crime",
+        "Thriller"
+      ],
+      "releaseInfo": "2026-02-24",
+      "description": "A man living in self-imposed exile on a remote island rescues a young girl from a violent storm, setting off a chain of events that forces him out of seclusion to protect her from enemies tied to his past.",
+      "poster": "https://image.tmdb.org/t/p/w500/cv7DeQQ7TOozPoTCBdNJIvWKhU1.jpg",
+      "background": "https://image.tmdb.org/t/p/original/nHxWyy18SvAZ8jJeemtS8k1UNjM.jpg"
+    },
+    {
+      "id": "tt39367471",
+      "imdb_id": "tt39367471",
+      "tmdb_id": 1617908,
+      "type": "movie",
+      "name": "Taylor Tomlinson: Prodigal Daughter",
+      "genres": [
+        "Comedy",
+        "TV Movie"
+      ],
+      "releaseInfo": "2026-02-24",
+      "description": "Taylor Tomlinson takes her fans to church with hilarious confessions about dating in her 30s, her dream assistant and why she refuses to use AI.",
+      "poster": "https://image.tmdb.org/t/p/w500/5n85A8bspgGBhIZ2HnNfbbr6GRe.jpg",
+      "background": "https://image.tmdb.org/t/p/original/8imHEnB6kTNgK1TYPC3Rsnv7xke.jpg"
+    },
+    {
       "id": "tt1959374",
       "imdb_id": "tt1959374",
       "tmdb_id": 846049,
@@ -2743,6 +2772,20 @@
       "background": "https://image.tmdb.org/t/p/original/msuNm0srRZHlKkMt2GlFj9M9PtF.jpg"
     },
     {
+      "id": "tt39793801",
+      "imdb_id": "tt39793801",
+      "tmdb_id": 1531626,
+      "type": "movie",
+      "name": "Descendants/ZOMBIES Worlds Collide: Concert Special",
+      "genres": [
+        "Music"
+      ],
+      "releaseInfo": "2026-02-20",
+      "description": "Celebrating the high-energy music from the iconic Descendants and ZOMBIES franchises, the Descendants/ZOMBIES Worlds Collide Tour thrilled sold-out crowds in over 40 arenas across North America last summer. Now, families and fans of all ages can relive the excitement - singing and dancing along with their favorite stars from the comfort of home.",
+      "poster": "https://image.tmdb.org/t/p/w500/ogWhinTSMe8UhlIPhrztPVxpOsl.jpg",
+      "background": "https://image.tmdb.org/t/p/original/qpcYemGVHcYaMrvAjkOUkWPfrtF.jpg"
+    },
+    {
       "id": "tt40035852",
       "imdb_id": "tt40035852",
       "tmdb_id": 1639000,
@@ -2755,6 +2798,20 @@
       "description": "In this emotional interview, the late actor and ALS advocate Eric Dane shared his final message for the world — knowing it would not air until his death.",
       "poster": "https://image.tmdb.org/t/p/w500/m9HIHyfCjphkHkwIVIztm32g5uv.jpg",
       "background": "https://image.tmdb.org/t/p/original/oe9Ikj4Ug1ZIXcOaeoCQE8Xwi0y.jpg"
+    },
+    {
+      "id": "tt12209830",
+      "imdb_id": "tt12209830",
+      "tmdb_id": 1056841,
+      "type": "movie",
+      "name": "Last Ride",
+      "genres": [
+        "Thriller"
+      ],
+      "releaseInfo": "2026-02-20",
+      "description": "In the winter of 1982, three American boys find themselves stranded in a cable car with a dead body, suspended midair in the mountains of Norway during a rare celestial event.",
+      "poster": "https://image.tmdb.org/t/p/w500/AidBr0zDkBIu8IEom0JoIve5WEu.jpg",
+      "background": "https://image.tmdb.org/t/p/original/xDgJwpE03dayd6nFj3EymLFLQQf.jpg"
     },
     {
       "id": "tt36206126",
@@ -2773,18 +2830,19 @@
       "background": "https://image.tmdb.org/t/p/original/mbWCuTLo4SpD3zFyWiYlGnQY6W8.jpg"
     },
     {
-      "id": "tt39793801",
-      "imdb_id": "tt39793801",
-      "tmdb_id": 1531626,
+      "id": "tt24326458",
+      "imdb_id": "tt24326458",
+      "tmdb_id": 1327688,
       "type": "movie",
-      "name": "Descendants/ZOMBIES Worlds Collide: Concert Special",
+      "name": "One Mile: Chapter One",
       "genres": [
-        "Music"
+        "Action",
+        "Crime"
       ],
       "releaseInfo": "2026-02-20",
-      "description": "Celebrating the high-energy music from the iconic Descendants and ZOMBIES franchises, the Descendants/ZOMBIES Worlds Collide Tour thrilled sold-out crowds in over 40 arenas across North America last summer. Now, families and fans of all ages can relive the excitement - singing and dancing along with their favorite stars from the comfort of home.",
-      "poster": "https://image.tmdb.org/t/p/w500/ogWhinTSMe8UhlIPhrztPVxpOsl.jpg",
-      "background": "https://image.tmdb.org/t/p/original/qpcYemGVHcYaMrvAjkOUkWPfrtF.jpg"
+      "description": "After being released from special forces, a father tries to reconnect with his daughter by taking her on a tour of college, but they soon find themselves fighting for more than their lost relationship when a murderous cult pursues them.",
+      "poster": "https://image.tmdb.org/t/p/w500/1GZaoYe0mQy211DgDSAxAXr30ul.jpg",
+      "background": "https://image.tmdb.org/t/p/original/xBORKTaQJTq3l7EdnTTnrZnYzYa.jpg"
     },
     {
       "id": "tt24326462",
@@ -2802,33 +2860,34 @@
       "background": "https://image.tmdb.org/t/p/original/jxQIjkJBTyZSxN3yyilpR0ns6HA.jpg"
     },
     {
-      "id": "tt24326458",
-      "imdb_id": "tt24326458",
-      "tmdb_id": 1327688,
+      "id": "tt14507394",
+      "imdb_id": "tt14507394",
+      "tmdb_id": 1088434,
       "type": "movie",
-      "name": "One Mile: Chapter One",
+      "name": "Hellfire",
+      "genres": [
+        "Action",
+        "Thriller"
+      ],
+      "releaseInfo": "2026-02-17",
+      "description": "A drifter with a mysterious past arrives in a small town and finds the residents in the grip of a ruthless crime boss and realizes he has to help them.",
+      "poster": "https://image.tmdb.org/t/p/w500/tQti9QTf13MfzNpXguijgNh7ojE.jpg",
+      "background": "https://image.tmdb.org/t/p/original/1gLFGrxHqQebqLWpISmoFR6XWtJ.jpg"
+    },
+    {
+      "id": "tt6019206",
+      "imdb_id": "tt6019206",
+      "tmdb_id": 414419,
+      "type": "movie",
+      "name": "Kill Bill: The Whole Bloody Affair",
       "genres": [
         "Action",
         "Crime"
       ],
-      "releaseInfo": "2026-02-20",
-      "description": "After being released from special forces, a father tries to reconnect with his daughter by taking her on a tour of college, but they soon find themselves fighting for more than their lost relationship when a murderous cult pursues them.",
-      "poster": "https://image.tmdb.org/t/p/w500/1GZaoYe0mQy211DgDSAxAXr30ul.jpg",
-      "background": "https://image.tmdb.org/t/p/original/xBORKTaQJTq3l7EdnTTnrZnYzYa.jpg"
-    },
-    {
-      "id": "tt12209830",
-      "imdb_id": "tt12209830",
-      "tmdb_id": 1056841,
-      "type": "movie",
-      "name": "Last Ride",
-      "genres": [
-        "Thriller"
-      ],
-      "releaseInfo": "2026-02-20",
-      "description": "In the winter of 1982, three American boys find themselves stranded in a cable car with a dead body, suspended midair in the mountains of Norway during a rare celestial event.",
-      "poster": "https://image.tmdb.org/t/p/w500/AidBr0zDkBIu8IEom0JoIve5WEu.jpg",
-      "background": "https://image.tmdb.org/t/p/original/xDgJwpE03dayd6nFj3EymLFLQQf.jpg"
+      "releaseInfo": "2026-02-17",
+      "description": "A former assassin, known simply as The Bride, wakes from a coma four years after her jealous ex-lover Bill attempts to murder her on her wedding day. Fueled by an insatiable desire for revenge, she vows to get even with every person who contributed to the loss of her unborn child, her entire wedding party, and four years of her life.  After devising a hit list, The Bride sets off on her quest, enduring unspeakable injury and unscrupulous enemies.",
+      "poster": "https://image.tmdb.org/t/p/w500/nSOJfWJCdVFZQwXQA7RXn7FIIiY.jpg",
+      "background": "https://image.tmdb.org/t/p/original/d7cJhO6i2ZFnm2pPFdLUzwezQIy.jpg"
     },
     {
       "id": "tt31050594",
@@ -2848,21 +2907,6 @@
       "background": "https://image.tmdb.org/t/p/original/gIClklFGYBe0uiOoiP2vtocJbss.jpg"
     },
     {
-      "id": "tt14507394",
-      "imdb_id": "tt14507394",
-      "tmdb_id": 1088434,
-      "type": "movie",
-      "name": "Hellfire",
-      "genres": [
-        "Action",
-        "Thriller"
-      ],
-      "releaseInfo": "2026-02-17",
-      "description": "A drifter with a mysterious past arrives in a small town and finds the residents in the grip of a ruthless crime boss and realizes he has to help them.",
-      "poster": "https://image.tmdb.org/t/p/w500/tQti9QTf13MfzNpXguijgNh7ojE.jpg",
-      "background": "https://image.tmdb.org/t/p/original/1gLFGrxHqQebqLWpISmoFR6XWtJ.jpg"
-    },
-    {
       "id": "tt1402593",
       "imdb_id": "tt1402593",
       "tmdb_id": 669356,
@@ -2875,35 +2919,6 @@
       "description": "The true-crime story of legendary outlaw Jack Black, whose 1926 memoir became an unlikely bestseller upon its release and later inspired generations of counter-cultural writing.",
       "poster": "https://image.tmdb.org/t/p/w500/4TqPDzW8xvJ9uP4iLQRVH3I9KE8.jpg",
       "background": "https://image.tmdb.org/t/p/original/4c3yAe8HzNbrGHQefqXiKeGGrsJ.jpg"
-    },
-    {
-      "id": "tt6019206",
-      "imdb_id": "tt6019206",
-      "tmdb_id": 414419,
-      "type": "movie",
-      "name": "Kill Bill: The Whole Bloody Affair",
-      "genres": [
-        "Action",
-        "Crime"
-      ],
-      "releaseInfo": "2026-02-17",
-      "description": "A former assassin, known simply as The Bride, wakes from a coma four years after her jealous ex-lover Bill attempts to murder her on her wedding day. Fueled by an insatiable desire for revenge, she vows to get even with every person who contributed to the loss of her unborn child, her entire wedding party, and four years of her life.  After devising a hit list, The Bride sets off on her quest, enduring unspeakable injury and unscrupulous enemies.",
-      "poster": "https://image.tmdb.org/t/p/w500/nSOJfWJCdVFZQwXQA7RXn7FIIiY.jpg",
-      "background": "https://image.tmdb.org/t/p/original/d7cJhO6i2ZFnm2pPFdLUzwezQIy.jpg"
-    },
-    {
-      "id": "tt33499051",
-      "imdb_id": "tt33499051",
-      "tmdb_id": 1355281,
-      "type": "movie",
-      "name": "The Last Sacrifice",
-      "genres": [
-        "Documentary"
-      ],
-      "releaseInfo": "2026-02-16",
-      "description": "The Last Sacrifice delves into the real-life 1945 witchcraft killing of Charles Walton—the terrifying event that inspired The Wicker Man and birthed the folk horror genre. This unsettling true-crime interrogation probes into the eerie, enigmatic cultural undercurrents that shaped 1970s folk horror genre, leaving an indelible mark on cinema and public psyche.",
-      "poster": "https://image.tmdb.org/t/p/w500/hF7CY6NvualvjDaUJEySuBLDGnj.jpg",
-      "background": "https://image.tmdb.org/t/p/original/caZP2prhCZJTI93gi0dOIuIpip1.jpg"
     },
     {
       "id": "tt32263577",
@@ -2923,6 +2938,20 @@
       "background": "https://image.tmdb.org/t/p/original/zEsFCfW7c8x2X7q3uLbZYoGka7O.jpg"
     },
     {
+      "id": "tt33499051",
+      "imdb_id": "tt33499051",
+      "tmdb_id": 1355281,
+      "type": "movie",
+      "name": "The Last Sacrifice",
+      "genres": [
+        "Documentary"
+      ],
+      "releaseInfo": "2026-02-16",
+      "description": "The Last Sacrifice delves into the real-life 1945 witchcraft killing of Charles Walton—the terrifying event that inspired The Wicker Man and birthed the folk horror genre. This unsettling true-crime interrogation probes into the eerie, enigmatic cultural undercurrents that shaped 1970s folk horror genre, leaving an indelible mark on cinema and public psyche.",
+      "poster": "https://image.tmdb.org/t/p/w500/hF7CY6NvualvjDaUJEySuBLDGnj.jpg",
+      "background": "https://image.tmdb.org/t/p/original/caZP2prhCZJTI93gi0dOIuIpip1.jpg"
+    },
+    {
       "id": "tt31171760",
       "imdb_id": "tt31171760",
       "tmdb_id": 1272266,
@@ -2937,6 +2966,20 @@
       "description": "England, 1813. In the middle of a long-awaited marriage proposal, Miss Estrogenia Talbot gets her period. Her suitor, Mr. Dickley, mistakes the blood for an injury, and it soon becomes clear that his expensive education has missed a spot.",
       "poster": "https://image.tmdb.org/t/p/w500/tlQfsrxKLdrpQBlWUrUlpTamOBy.jpg",
       "background": "https://image.tmdb.org/t/p/original/1RyM3kAxgklYJlQIjGzLmhK7rN8.jpg"
+    },
+    {
+      "id": "tt33603921",
+      "imdb_id": "tt33603921",
+      "tmdb_id": 1243460,
+      "type": "movie",
+      "name": "Joe's College Road Trip",
+      "genres": [
+        "Comedy"
+      ],
+      "releaseInfo": "2026-02-13",
+      "description": "To teach his sheltered grandson about the real world, Madea's foul-mouthed brother Joe takes the college-bound teen on a raucous cross-country road trip.",
+      "poster": "https://image.tmdb.org/t/p/w500/jWGOCUlzF4aCVLwHoiuqWWfhcrA.jpg",
+      "background": "https://image.tmdb.org/t/p/original/dbr3eceKuGnKc9v5GaVTVtegZNK.jpg"
     },
     {
       "id": "tt36935050",
@@ -2954,22 +2997,6 @@
       "background": "https://image.tmdb.org/t/p/original/7yuHdP85F2ZxhKbSoPgCBT9uJT3.jpg"
     },
     {
-      "id": "tt33508491",
-      "imdb_id": "tt33508491",
-      "tmdb_id": 1442908,
-      "type": "movie",
-      "name": "The Singers",
-      "genres": [
-        "Music",
-        "Drama",
-        "Comedy"
-      ],
-      "releaseInfo": "2026-02-13",
-      "description": "An impromptu singing contest at a dive bar turns a lonely night into a soul-baring moment of shared harmony.",
-      "poster": "https://image.tmdb.org/t/p/w500/a6wheh1243vceZ7Dqb0knYmKqaj.jpg",
-      "background": "https://image.tmdb.org/t/p/original/oTWgvLnMjjsVNdVTZjf5CEnihhw.jpg"
-    },
-    {
       "id": "tt31988779",
       "imdb_id": "tt31988779",
       "tmdb_id": 1380895,
@@ -2984,34 +3011,6 @@
       "description": "When a chance encounter with her rockstar crush leads 16-year-old Rylee to discover that he's a dysfunctional drug addict, she takes it upon herself to help him, ultimately forcing her teenage fantasies into reality.",
       "poster": "https://image.tmdb.org/t/p/w500/c3RTuzY4zk86EjWRDc1DMyRel0r.jpg",
       "background": "https://image.tmdb.org/t/p/original/fkI2TdmYHiiYwV1q0Ly5MdrxglX.jpg"
-    },
-    {
-      "id": "tt33603921",
-      "imdb_id": "tt33603921",
-      "tmdb_id": 1243460,
-      "type": "movie",
-      "name": "Joe's College Road Trip",
-      "genres": [
-        "Comedy"
-      ],
-      "releaseInfo": "2026-02-13",
-      "description": "To teach his sheltered grandson about the real world, Madea's foul-mouthed brother Joe takes the college-bound teen on a raucous cross-country road trip.",
-      "poster": "https://image.tmdb.org/t/p/w500/jWGOCUlzF4aCVLwHoiuqWWfhcrA.jpg",
-      "background": "https://image.tmdb.org/t/p/original/dbr3eceKuGnKc9v5GaVTVtegZNK.jpg"
-    },
-    {
-      "id": "tt37970570",
-      "imdb_id": "tt37970570",
-      "tmdb_id": 1530067,
-      "type": "movie",
-      "name": "Royally Screwed",
-      "genres": [
-        "Romance"
-      ],
-      "releaseInfo": "2026-02-12",
-      "description": "A rebellious prince and a witty waitress collide in Manhattan, sparking a royal romance that tests tradition, tabloids, and the crown.",
-      "poster": "https://image.tmdb.org/t/p/w500/kZj8mogbWSSX07Yad2sWrGjnR3c.jpg",
-      "background": "https://image.tmdb.org/t/p/original/iCgpdzf21wjnNO7QHP9CpvjG7xQ.jpg"
     }
   ]
 }
