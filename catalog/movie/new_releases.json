@@ -1226,7 +1226,7 @@
       "releaseInfo": "2026-11-23",
       "description": "Rival publishing editors Ryan Mitchell and Hannah Hendricks are stranded by a holiday snowstorm and forced to share a rental car to New York, where a career-saving deal awaits them both. As roadside mishaps and small-town detours pile up, the holiday spirit begins to melt their fierce rivalry into something unexpected.",
       "poster": "https://image.tmdb.org/t/p/w500/95K1Y96ELBDL3M8kyTVb5wocCtX.jpg",
-      "background": "https://image.tmdb.org/t/p/original/b3MbHuttVNFZgGp3whfo6Pk3yYV.jpg"
+      "background": "https://image.tmdb.org/t/p/original/ouvyKKbxVOQZLKDufQH5nF8ajh1.jpg"
     },
     {
       "id": "tt0114089",
@@ -1654,6 +1654,21 @@
       "background": "https://image.tmdb.org/t/p/original/okmLf17lLDfAjJdFjizyblCphrj.jpg"
     },
     {
+      "id": "tt36980182",
+      "imdb_id": "tt36980182",
+      "tmdb_id": 1554956,
+      "type": "movie",
+      "name": "The Incomer",
+      "genres": [
+        "Comedy",
+        "Drama"
+      ],
+      "releaseInfo": "2026-11-10",
+      "description": "On an Orkney isle, siblings Isla and Sandy survive by hunting seabirds, retelling the stories of their ancestors, and defending the isle from dreaded \"Incomers\". Their world is upended with the arrival of an awkward council worker who has come to uproot them from their homeland.",
+      "poster": "https://image.tmdb.org/t/p/w500/iccroKK1eUTdCnLfmp7I3YXwAKF.jpg",
+      "background": "https://image.tmdb.org/t/p/original/e5PVIoe27b1jdDXHlz975J7p3FH.jpg"
+    },
+    {
       "id": "tt10381014",
       "imdb_id": "tt10381014",
       "tmdb_id": 810413,
@@ -1682,7 +1697,7 @@
       "releaseInfo": "2026-11-09",
       "description": "Years after her Hollywood breakthrough, a talented actress whose career has stalled fights for her second act.",
       "poster": "https://image.tmdb.org/t/p/w500/dUFtfnSfUK5IUfC5XMlMEY36EAp.jpg",
-      "background": "https://image.tmdb.org/t/p/original/vb8ynrTs7xp7gaEIplf0zcjJZeh.jpg"
+      "background": "https://image.tmdb.org/t/p/original/kRGZNEcXcQMplFIANHLMAi4v2My.jpg"
     },
     {
       "id": "tt50806490",
@@ -1903,7 +1918,7 @@
       "releaseInfo": "2026-11-03",
       "description": "In 2006, To Catch a Predator host Chris Hansen sets out to make television history. When a high stakes operation goes fatally wrong, his veneered dream of fame curdles into a nightmare of performative justice.",
       "poster": "https://image.tmdb.org/t/p/w500/lmrulvLbmaejTix1YaMxo1oGhH1.jpg",
-      "background": "https://image.tmdb.org/t/p/original/4E5RVsSUG1A4Adwbqupu5w6kofZ.jpg"
+      "background": "https://image.tmdb.org/t/p/original/sEsMwSDUWGIx9EfNxzM6KzVSsSQ.jpg"
     },
     {
       "id": "tt13609648",
@@ -2213,7 +2228,7 @@
       "releaseInfo": "2026-10-20",
       "description": "In 1960s Mississippi, a young Black FBI agent is forced to partner with a notorious mafia hitman to investigate a wave of brutal civil rights murders.",
       "poster": "https://image.tmdb.org/t/p/w500/85CvGoeXAcSSWy6So2DRD8ItJAN.jpg",
-      "background": "https://image.tmdb.org/t/p/original/ibinpckYUdPCp4XDo4UfyUBo5kQ.jpg"
+      "background": "https://image.tmdb.org/t/p/original/mGzptfDkAw4yOdEfEQGz9na6kAV.jpg"
     },
     {
       "id": "tt31457111",
