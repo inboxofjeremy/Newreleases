@@ -1,8 +1,8 @@
 {
   "id": "org.mycustomnewreleases",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "name": "New Releases",
-  "description": "Custom Movie Releases Addon",
+  "description": "US digital movie releases from the last 365 days, split into smaller catalogues so apps can display the complete list.",
   "resources": [
     "catalog",
     "meta"
@@ -18,7 +18,22 @@
     {
       "type": "movie",
       "id": "new_releases",
-      "name": "New Releases"
+      "name": "New Releases (Newest) — 2027-01-01 to 2026-09-25"
+    },
+    {
+      "type": "movie",
+      "id": "new_releases_2",
+      "name": "New Releases (Older 1) — 2026-09-25 to 2026-06-04"
+    },
+    {
+      "type": "movie",
+      "id": "new_releases_3",
+      "name": "New Releases (Older 2) — 2026-06-02 to 2026-02-12"
+    },
+    {
+      "type": "movie",
+      "id": "new_releases_4",
+      "name": "New Releases (Older 3) — 2026-02-12 to 2025-12-29"
     }
   ],
   "behaviorHints": {
