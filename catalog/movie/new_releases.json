@@ -59,7 +59,7 @@
       ],
       "releaseInfo": "2026-12-29",
       "description": "Henry, son of Greg and Pam Focker, aims to marry Olivia, a strong-willed former hostage negotiator who appears to be his complete mismatch. To Greg's shock, father-in-law Jack Byrnes takes a liking to Olivia, and her unprecedented rise into his Circle of Trust sparks chaos in the family before Jack's 80th birthday party.",
-      "poster": "https://image.tmdb.org/t/p/w500/3WwPnzMEOKgNQA8rd5MFLSbUZZx.jpg",
+      "poster": "https://image.tmdb.org/t/p/w500/3WtMvpa21veH78hTvXATpuyA2N.jpg",
       "background": "https://image.tmdb.org/t/p/original/nubnNXuMArUhiDW1nUevGsG65x9.jpg"
     },
     {
@@ -1205,8 +1205,8 @@
       "name": "Wicker",
       "genres": [
         "Romance",
-        "Fantasy",
-        "Comedy"
+        "Comedy",
+        "Fantasy"
       ],
       "releaseInfo": "2026-11-24",
       "description": "On the outskirts of a village by the sea, lives a Fisherwoman; smelly, single and perpetually ridiculed. One day, fed up with her stuffy, small-minded neighbours, she commissions herself a husband to be made from wicker. In an otherwise conservative town, this unconventional romance sparks outrage, jealousy and chaos.",
@@ -3527,7 +3527,7 @@
       "releaseInfo": "2026-09-08",
       "description": "Two love-starved strangers crash into each other on the one night of the year when single people are allowed to have sex.",
       "poster": "https://image.tmdb.org/t/p/w500/f1v8IcYcQggeq1N0unoMJMrzTd9.jpg",
-      "background": "https://image.tmdb.org/t/p/original/bpll0oy6gHwLvypfFNfT2QI4VkT.jpg"
+      "background": "https://image.tmdb.org/t/p/original/8s4i2eyslGj1bJeu0APOADt4j5I.jpg"
     },
     {
       "id": "tt41975820",
@@ -5992,7 +5992,7 @@
       ],
       "releaseInfo": "2026-06-07",
       "description": "Examines the legacy, cultural impact, and body of work of American R&B/funk/jazz/soul/disco band Earth, Wind & Fire, and will feature exclusive access to the band’s archives of visual, audio, and written material, as well as the support of the estate of Maurice White and the band.",
-      "poster": "https://image.tmdb.org/t/p/w500/ihpFaQo5wRfzyTlq43qtYqZyvKZ.jpg",
+      "poster": "https://image.tmdb.org/t/p/w500/eCxbErDh65qZqXMvPK5ZeX9X9Jl.jpg",
       "background": "https://image.tmdb.org/t/p/original/yvOFECnrXQKTjmHyfdBKvq6Pb12.jpg"
     },
     {
@@ -6388,6 +6388,23 @@
       "description": "To join the elite ATIC Guard, Alana Toro must pass one final test: enter a simulation, prevent a terrorist attack, and prove her loyalty. Every mistake resets the clock. Every death disappears - except in her memory, where the weight keeps building. The more Alana learns, the more she begins to question the organisation she fought so hard to join.",
       "poster": "https://image.tmdb.org/t/p/w500/Asyz5nXgLX3mg5C10RAd5Oo2PYc.jpg",
       "background": "https://image.tmdb.org/t/p/original/tHb7XxWolYjgkvnRLXQWHauTGqK.jpg"
+    },
+    {
+      "id": "tt0092695",
+      "imdb_id": "tt0092695",
+      "tmdb_id": 19933,
+      "type": "movie",
+      "name": "The Brave Little Toaster",
+      "genres": [
+        "Animation",
+        "Adventure",
+        "Fantasy",
+        "Family"
+      ],
+      "releaseInfo": "2026-05-25",
+      "description": "A group of dated appliances, finding themselves stranded in a summer home that their family had just sold, decide to seek out their eight year old 'master'.",
+      "poster": "https://image.tmdb.org/t/p/w500/mEZcPMNRqTcotOZSttN5MtmJbu1.jpg",
+      "background": "https://image.tmdb.org/t/p/original/uaFL8VEy1PwwnHlCgAzJJVhyF12.jpg"
     },
     {
       "id": "tt40062572",
@@ -10164,51 +10181,6 @@
       "description": "When Scott and Teresa LeRette learn that their son Austin is both autistic and has brittle bone disease, they initially worry for their son’s future. But with Scott’s growing faith and Austin’s incredible spirit, they become 'unbreakable', finding joy, gratitude, and courage even in the most trying times.",
       "poster": "https://image.tmdb.org/t/p/w500/ob1cuQzzggELGtWx5TchixKsBVn.jpg",
       "background": "https://image.tmdb.org/t/p/original/w93509Dz3Cq5hwlQ1UE9IpTNV5T.jpg"
-    },
-    {
-      "id": "tt39049795",
-      "imdb_id": "tt39049795",
-      "tmdb_id": 1591516,
-      "type": "movie",
-      "name": "Evil Influencer: The Jodi Hildebrandt Story",
-      "genres": [
-        "Documentary"
-      ],
-      "releaseInfo": "2025-12-30",
-      "description": "Unravel the case of Utah therapist Jodi Hildebrandt, whose child abuse arrest with parenting YouTuber Ruby Franke exposed a twisted tale of manipulation.",
-      "poster": "https://image.tmdb.org/t/p/w500/xCawp08whOaJS434IDlBytX7sSm.jpg",
-      "background": "https://image.tmdb.org/t/p/original/5lZXIkRpOJICbWYJgImdbZ1vWx6.jpg"
-    },
-    {
-      "id": "tt32767869",
-      "imdb_id": "tt32767869",
-      "tmdb_id": 1312150,
-      "type": "movie",
-      "name": "Ricky Gervais: Mortality",
-      "genres": [
-        "Comedy",
-        "TV Movie"
-      ],
-      "releaseInfo": "2025-12-30",
-      "description": "Ricky Gervais tackles life, death and the state of the world in a brutally honest special that spares no topic, even his own mortality.",
-      "poster": "https://image.tmdb.org/t/p/w500/u54OhdSaaLBh02Y4Nf5cETkh8Ku.jpg",
-      "background": "https://image.tmdb.org/t/p/original/ggzUa7gPXs7mnLhJEcwP9r10Z9e.jpg"
-    },
-    {
-      "id": "tt19847976",
-      "imdb_id": "tt19847976",
-      "tmdb_id": 967941,
-      "type": "movie",
-      "name": "Wicked: For Good",
-      "genres": [
-        "Fantasy",
-        "Adventure",
-        "Drama"
-      ],
-      "releaseInfo": "2025-12-30",
-      "description": "As an angry mob rises against the Wicked Witch, Glinda and Elphaba must unite one last time with honesty and empathy to fulfill their shared destiny and change the fate of Oz forever.",
-      "poster": "https://image.tmdb.org/t/p/w500/si9tolnefLSUKaqQEGz1bWArOaL.jpg",
-      "background": "https://image.tmdb.org/t/p/original/l8pwO23MCvqYumzozpxynCNfck1.jpg"
     }
   ]
 }
