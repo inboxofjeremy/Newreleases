@@ -93,6 +93,21 @@
       "background": "https://image.tmdb.org/t/p/original/aqFZcr2dxSZ2UwWSo1WC6C0rwDf.jpg"
     },
     {
+      "id": "tt39196981",
+      "imdb_id": "tt39196981",
+      "tmdb_id": 1599181,
+      "type": "movie",
+      "name": "Chronovisor",
+      "genres": [
+        "Science Fiction",
+        "Mystery"
+      ],
+      "releaseInfo": "2026-12-25",
+      "description": "A French academic is seduced into a world of untold histories in her scholarly quest to uncover the mystery of a history-capturing camera-like machine created by clandestine Benedictine monks.",
+      "poster": "https://image.tmdb.org/t/p/w500/AngfVgLk5EngnbuFpISjvFJkYBz.jpg",
+      "background": "https://image.tmdb.org/t/p/original/nglHC0njEu23TC6W4LwlKpYLV34.jpg"
+    },
+    {
       "id": "tt37304295",
       "imdb_id": "tt37304295",
       "tmdb_id": 1437696,
@@ -149,7 +164,7 @@
       "releaseInfo": "2026-12-22",
       "description": "A hard-partying New York City club promoter sees his whirlwind lifestyle upended by the arrival of the 10-year-old son he never knew he had.",
       "poster": "https://image.tmdb.org/t/p/w500/o1qMU0ZB5XDX8IXJFFu3AkhOqjh.jpg",
-      "background": "https://image.tmdb.org/t/p/original/1Dpk5rfOwzegr9UvpHYpBEMdXSm.jpg"
+      "background": "https://image.tmdb.org/t/p/original/m5zcXuV4qR9fBgXjPndLIPOcasF.jpg"
     },
     {
       "id": "tt31179962",
@@ -632,8 +647,7 @@
       "genres": [
         "Animation",
         "Fantasy",
-        "Adventure",
-        "Family"
+        "Adventure"
       ],
       "releaseInfo": "2026-12-08",
       "description": "Prue and her classmate Curtis are drawn into a magical forest filled with enchanted creatures, loyal allies, and formidable adversaries as they embark on a desperate quest to rescue Prue's abducted baby brother from a murder of crows led by a mysterious woman named Alexandra.",
@@ -1424,7 +1438,7 @@
       "releaseInfo": "2026-11-17",
       "description": "Desperate to reconnect with his 13-year-old son, Hank secretly takes him to Rolling Loud against his wife's wishes. When Zion disappears inside the massive festival, Hank teams with two unlikely allies and plunges into an increasingly insane search.",
       "poster": "https://image.tmdb.org/t/p/w500/nLQwi4N8rAD450TscJirYe4pVhG.jpg",
-      "background": null
+      "background": "https://image.tmdb.org/t/p/original/dkKLc92j4ZrbzBAW6wwioUGfpdu.jpg"
     },
     {
       "id": "tt29256561",
@@ -1680,7 +1694,7 @@
       "releaseInfo": "2026-11-10",
       "description": "On an Orkney isle, siblings Isla and Sandy survive by hunting seabirds, retelling the stories of their ancestors, and defending the isle from dreaded \"Incomers\". Their world is upended with the arrival of an awkward council worker who has come to uproot them from their homeland.",
       "poster": "https://image.tmdb.org/t/p/w500/iccroKK1eUTdCnLfmp7I3YXwAKF.jpg",
-      "background": "https://image.tmdb.org/t/p/original/gnMYROLG9h3SrUWadp9BCqBhNBu.jpg"
+      "background": "https://image.tmdb.org/t/p/original/e5PVIoe27b1jdDXHlz975J7p3FH.jpg"
     },
     {
       "id": "tt10381014",
@@ -1931,7 +1945,7 @@
       ],
       "releaseInfo": "2026-11-03",
       "description": "In 2006, To Catch a Predator host Chris Hansen sets out to make television history. When a high stakes operation goes fatally wrong, his veneered dream of fame curdles into a nightmare of performative justice.",
-      "poster": "https://image.tmdb.org/t/p/w500/lmrulvLbmaejTix1YaMxo1oGhH1.jpg",
+      "poster": "https://image.tmdb.org/t/p/w500/vuhUSvoR20hbYqOdjPCAVobFdbA.jpg",
       "background": "https://image.tmdb.org/t/p/original/4E5RVsSUG1A4Adwbqupu5w6kofZ.jpg"
     },
     {
@@ -2360,7 +2374,7 @@
       "releaseInfo": "2026-10-18",
       "description": "Avery writes an article profiling a woman attending her 500th Bears game who only agrees to the story if her grandson serves as Avery's ambassador to Chicago for the holidays.",
       "poster": "https://image.tmdb.org/t/p/w500/gEa1lZxMoxWakkcdYll9444Mf88.jpg",
-      "background": "https://image.tmdb.org/t/p/original/hNRVmsj9XHuxHLvJTrkduDXzmMl.jpg"
+      "background": "https://image.tmdb.org/t/p/original/jGfKZ2UYJFxbQmmgzRIIHsWXJKR.jpg"
     },
     {
       "id": "tt46027225",
@@ -5260,7 +5274,7 @@
       "releaseInfo": "2026-07-01",
       "description": "Adventure follows detective Enola Holmes to Malta, where her plans to tie the knot unravel when Sherlock's disappearance plunges her into a perilous case.",
       "poster": "https://image.tmdb.org/t/p/w500/7kRYHH9H9PjBFwz1FprbHB2AAjI.jpg",
-      "background": "https://image.tmdb.org/t/p/original/AsaeoBF2xIXnSwQ1oT4rbhthozv.jpg"
+      "background": "https://image.tmdb.org/t/p/original/jLuGZc84MvPYCQomQg9DI72mstt.jpg"
     },
     {
       "id": "tt33219707",
@@ -9462,6 +9476,22 @@
       "description": "Roger, a writer, navigates complicated relationships with his ex Casey and his current lover Nicole, a newly-single mother, with the support of his best friend Alan. A modern romance set against the rapidly changing landscape of Brooklyn, New York.",
       "poster": "https://image.tmdb.org/t/p/w500/24yyckA68QnwX3zh0UF6V6LYXIz.jpg",
       "background": "https://image.tmdb.org/t/p/original/bu6Is28X0QPAUVXwz3TeylFvu1a.jpg"
+    },
+    {
+      "id": "tt32269914",
+      "imdb_id": "tt32269914",
+      "tmdb_id": 1337312,
+      "type": "movie",
+      "name": "There Is No Antimemetics Division",
+      "genres": [
+        "Science Fiction",
+        "Mystery",
+        "Thriller"
+      ],
+      "releaseInfo": "2026-02-02",
+      "description": "Marion Wheeler is called in to a routine meeting with her boss, a high ranking suit at the shadowy SCP Foundation, only to end up with a gun to her head and her identity in question. These are the perils of being the organization's Chief of Antimemetics, a division dedicated to fighting memory consuming entities. Marion must convince her superior and his trigger happy assistant that she's not a spy before getting dragged off to Xi-3.",
+      "poster": "https://image.tmdb.org/t/p/w500/8otrMm5Fkl0HWYNlRVTsosQJCql.jpg",
+      "background": "https://image.tmdb.org/t/p/original/lFHqAKOWkwejAUoU9MVpxuIAXVi.jpg"
     },
     {
       "id": "tt33089858",
