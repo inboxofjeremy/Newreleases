@@ -77,6 +77,20 @@
       "background": null
     },
     {
+      "id": "tt52718868",
+      "imdb_id": "tt52718868",
+      "tmdb_id": 1766439,
+      "type": "movie",
+      "name": "Dolphins: My Close Encounters",
+      "genres": [
+        "Documentary"
+      ],
+      "releaseInfo": "2026-12-28",
+      "description": "Swiss marine biologist Angela Ziltener has been diving with wild dolphins in the Red Sea for over 15 years. What began as a scientific study evolved into a deeply personal journey. As she found herself becoming increasingly immersed in the world of dolphins, Angela was confronted with a more profound question: Who was actually observing whom here?",
+      "poster": "https://image.tmdb.org/t/p/w500/xye1J91GtNmz7Rpzdizp5OeqRd9.jpg",
+      "background": "https://image.tmdb.org/t/p/original/mabNZHT3jq897UDiqMTQLMuXPYS.jpg"
+    },
+    {
       "id": "tt32558705",
       "imdb_id": "tt32558705",
       "tmdb_id": 1300968,
@@ -625,6 +639,20 @@
       "background": "https://image.tmdb.org/t/p/original/hvOwnZAskObHN3jAffyXV1X1rg2.jpg"
     },
     {
+      "id": "tt32492478",
+      "imdb_id": "tt32492478",
+      "tmdb_id": 1297474,
+      "type": "movie",
+      "name": "Lunar Sway",
+      "genres": [
+        "Comedy"
+      ],
+      "releaseInfo": "2026-12-08",
+      "description": "Cliff is struggling with his love life in a desert town when he unexpectedly connects with his estranged birth mother. After learning of his mom’s string of secrets, Cliff is led on a wild misadventure while also spending time with his love interest, Stew, a mysterious dentist.",
+      "poster": "https://image.tmdb.org/t/p/w500/shJB0w3AgNBIvZw6uffu2EdnqLN.jpg",
+      "background": "https://image.tmdb.org/t/p/original/juJyOZCWT7QslQX7r8nVr3Ze9mg.jpg"
+    },
+    {
       "id": "tt39196105",
       "imdb_id": "tt39196105",
       "tmdb_id": 1601652,
@@ -1107,7 +1135,7 @@
       ],
       "releaseInfo": "2026-11-24",
       "description": "Over one transformative summer in rural New Zealand in 2006, 14-year-old Sid discovers desire, identity, and the internet as she imitates the people she longs to be loved by.",
-      "poster": "https://image.tmdb.org/t/p/w500/cuChyQhIhDvEBQqqszcAlBlw61H.jpg",
+      "poster": "https://image.tmdb.org/t/p/w500/nxr9JLk9CfVgEYiaUEGKxfzHRlw.jpg",
       "background": "https://image.tmdb.org/t/p/original/5SXqcE79Jn210KsFgIyIy7t1Kdo.jpg"
     },
     {
@@ -1651,6 +1679,22 @@
       "description": "Two witty sisters in Vegas get tangled in a holiday heist and join forces with an ex-MI6 guard to outmaneuver a master thief and recover a diamond gauntlet before Christmas.",
       "poster": "https://image.tmdb.org/t/p/w500/2ecp59fHPF5Uq6vRQ6CJtyx4iAp.jpg",
       "background": "https://image.tmdb.org/t/p/original/Aar97k3eDCtrzWWx9RJJQqegWUi.jpg"
+    },
+    {
+      "id": "tt32752251",
+      "imdb_id": "tt32752251",
+      "tmdb_id": 1308980,
+      "type": "movie",
+      "name": "Falling",
+      "genres": [
+        "Romance",
+        "Comedy",
+        "Drama"
+      ],
+      "releaseInfo": "2026-11-10",
+      "description": "A charming but emotionally guarded man takes a chance on love when he starts dating a woman, only to find himself caught in a complicated love triangle when his best friend falls for her too.",
+      "poster": "https://image.tmdb.org/t/p/w500/qDcws8pGIRgxwq7CoSL1MbFbvEz.jpg",
+      "background": "https://image.tmdb.org/t/p/original/qRL4a5J8unmbDbnwdEMFsXWm0J8.jpg"
     },
     {
       "id": "tt7526136",
