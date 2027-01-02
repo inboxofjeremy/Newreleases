@@ -12,9 +12,9 @@ if (!TMDB_KEY || TMDB_KEY.trim() === "") {
 
 const CATALOG_DIR = path.join(__dirname, "catalog", "movie");
 const REGION = "US";
-const DAYS_BACK = 365;
+const DAYS_BACK = 480;
 const DAYS_AHEAD = 3;
-const MAX_PAGES = 300;
+const MAX_PAGES = 900;
 const TMDB_CONCURRENCY = 8;
 const MIN_VOTE_COUNT = 5;
 const DIGITAL_RELEASE_TYPE = 4;
