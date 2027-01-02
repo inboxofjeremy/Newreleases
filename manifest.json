@@ -1,11 +1,20 @@
 {
   "id": "org.mycustomnewreleases",
-  "version": "1.2.0",
+  "version": "1.4.0",
   "name": "New Releases",
-  "description": "US digital movie releases from the last 365 days.",
+  "description": "US digital movie releases from the last 480 days.",
   "resources": [
     "catalog",
-    "meta"
+    {
+      "name": "meta",
+      "types": [
+        "movie"
+      ],
+      "idPrefixes": [
+        "tt",
+        "tmdb"
+      ]
+    }
   ],
   "types": [
     "movie"
@@ -18,7 +27,13 @@
     {
       "type": "movie",
       "id": "new_releases",
-      "name": "New Releases"
+      "name": "New Releases",
+      "extra": [
+        {
+          "name": "skip",
+          "isRequired": false
+        }
+      ]
     }
   ],
   "behaviorHints": {
