@@ -10,7 +10,9 @@ if (!TMDB_KEY || TMDB_KEY.trim() === "") {
   process.exit(1);
 }
 
+const CATALOG_ID = "new_releases";
 const CATALOG_DIR = path.join(__dirname, "catalog", "movie");
+const PAGED_CATALOG_DIR = path.join(CATALOG_DIR, CATALOG_ID);
 const REGION = "US";
 const DAYS_BACK = 480;
 const DAYS_AHEAD = 3;
@@ -18,7 +20,7 @@ const MAX_PAGES = 900;
 const TMDB_CONCURRENCY = 8;
 const MIN_VOTE_COUNT = 5;
 const DIGITAL_RELEASE_TYPE = 4;
-const MAX_METAS_PER_CATALOG = 200;
+const PAGE_SIZE = 100; // Matches Stremio's standard skip step; adjust if needed
 const auditLogs = [];
 
 const isValidYmd = (s) => typeof s === "string" && /^\d{4}-\d{2}-\d{2}$/.test(s);
@@ -187,30 +189,62 @@ async function fetchMovies() {
 
 function writeCatalogs(metas) {
   fs.mkdirSync(CATALOG_DIR, { recursive: true });
+  fs.rmSync(PAGED_CATALOG_DIR, { recursive: true, force: true });
+  fs.mkdirSync(PAGED_CATALOG_DIR, { recursive: true });
+
+  // Remove stale legacy files (fixed regex: no double-escaped backslashes)
   for (const file of fs.readdirSync(CATALOG_DIR)) {
-    if (/^new_releases(?:_\\d+)?\\.json$/.test(file)) {
+    if (/^new_releases(?:_\d+)?\.json$/.test(file)) {
       fs.rmSync(path.join(CATALOG_DIR, file), { force: true });
     }
   }
 
+  // Page 0: /catalog/movie/new_releases.json (and skip=0 alias)
+  const firstPage = metas.slice(0, PAGE_SIZE);
   fs.writeFileSync(
-    path.join(CATALOG_DIR, "new_releases.json"),
-    JSON.stringify({ metas }, null, 2)
+    path.join(CATALOG_DIR, `${CATALOG_ID}.json`),
+    JSON.stringify({ metas: firstPage }, null, 2)
+  );
+
+  let pageCount = 0;
+  for (let skip = 0; skip < metas.length; skip += PAGE_SIZE) {
+    const slice = metas.slice(skip, skip + PAGE_SIZE);
+    fs.writeFileSync(
+      path.join(PAGED_CATALOG_DIR, `skip=${skip}.json`),
+      JSON.stringify({ metas: slice }, null, 2)
+    );
+    pageCount++;
+  }
+
+  // Terminal empty page so clients know they reached the end
+  const endSkip = pageCount * PAGE_SIZE;
+  fs.writeFileSync(
+    path.join(PAGED_CATALOG_DIR, `skip=${endSkip}.json`),
+    JSON.stringify({ metas: [] }, null, 2)
   );
 
   const manifest = {
     id: "org.mycustomnewreleases",
-    version: "1.2.0",
+    version: "1.3.0",
     name: "New Releases",
-    description: "US digital movie releases from the last 365 days.",
+    description: "US digital movie releases from the last 480 days.",
     resources: ["catalog", "meta"],
     types: ["movie"],
     idPrefixes: ["tt", "tmdb"],
-    catalogs: [{ type: "movie", id: "new_releases", name: "New Releases" }],
+    catalogs: [
+      {
+        type: "movie",
+        id: CATALOG_ID,
+        name: "New Releases",
+        extra: [{ name: "skip" }],
+      },
+    ],
     behaviorHints: { configurable: false, adult: false },
   };
   fs.writeFileSync(path.join(__dirname, "manifest.json"), JSON.stringify(manifest, null, 2) + "\n");
-  console.log(`Wrote one New Releases catalogue containing ${metas.length} movies.`);
+  console.log(
+    `Wrote ${metas.length} movies across ${pageCount} static page(s) (PAGE_SIZE=${PAGE_SIZE}) + empty sentinel skip=${endSkip}.json.`
+  );
 }
 
 async function build() {
