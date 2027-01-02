@@ -1,6 +1,52 @@
 {
   "metas": [
     {
+      "id": "tt29634374",
+      "imdb_id": "tt29634374",
+      "tmdb_id": 1198746,
+      "type": "movie",
+      "name": "Above the Below",
+      "genres": [
+        "Science Fiction",
+        "Thriller"
+      ],
+      "releaseInfo": "2027-01-05",
+      "description": "Three astronauts survive a violently destructive re-entry, only to discover their landing capsule is sinking into the uncharted depths of the ocean. Completely cut off from the world, they must battle both the sea and their isolation to survive.",
+      "poster": "https://image.tmdb.org/t/p/w500/f9muAWuy6QOX6aLtX4la2alQr6n.jpg",
+      "background": "https://image.tmdb.org/t/p/original/iQyfEtvOlBYH4jGVDsdkVdTK8sN.jpg"
+    },
+    {
+      "id": "tt32432428",
+      "imdb_id": "tt32432428",
+      "tmdb_id": 1078446,
+      "type": "movie",
+      "name": "Violent Night 2",
+      "genres": [
+        "Action",
+        "Comedy"
+      ],
+      "releaseInfo": "2027-01-05",
+      "description": "When Santa forgets the true meaning of Christmas, he finds himself in the heart of a lively mall community in desperate need of his help. Sapped of his magic, he’ll need another way to take on the goons threatening the mall, and time is running out. Santa has to rediscover his faith in goodness and call in some last-minute reinforcements from the one person no baddie wants to tangle with: Mrs. Claus.",
+      "poster": "https://image.tmdb.org/t/p/w500/t0zYMWVgI04TaPfKRmsDWzHkwJ2.jpg",
+      "background": "https://image.tmdb.org/t/p/original/1YOXsFT9UUZxs1R5j6RGjueI3G6.jpg"
+    },
+    {
+      "id": "tt15799564",
+      "imdb_id": "tt15799564",
+      "tmdb_id": 891621,
+      "type": "movie",
+      "name": "Wild Horse Nine",
+      "genres": [
+        "Comedy",
+        "Crime",
+        "Thriller"
+      ],
+      "releaseInfo": "2027-01-05",
+      "description": "Shortly before the 1973 Chilean coup, CIA agents Chris and Lee are dispatched from Santiago to Easter Island by their bureau chief, MJ. Amongst the Island's iconic statues, and as the longtime partners wrestle with their dark pasts and present conspiracies, Chris's newfound bond with a pair of rebellious students threatens to send everyone’s trip to this remote paradise sideways.",
+      "poster": "https://image.tmdb.org/t/p/w500/dNJFRtVg3xLQ7dbNIQ55cmmIniD.jpg",
+      "background": "https://image.tmdb.org/t/p/original/3uLA0ujne91bkzFStZICCYeqhnt.jpg"
+    },
+    {
       "id": "tt43621069",
       "imdb_id": "tt43621069",
       "tmdb_id": 1720486,
@@ -690,8 +736,7 @@
       "genres": [
         "Animation",
         "Fantasy",
-        "Adventure",
-        "Family"
+        "Adventure"
       ],
       "releaseInfo": "2026-12-08",
       "description": "Prue and her classmate Curtis are drawn into a magical forest filled with enchanted creatures, loyal allies, and formidable adversaries as they embark on a desperate quest to rescue Prue's abducted baby brother from a murder of crows led by a mysterious woman named Alexandra.",
@@ -891,7 +936,7 @@
       "releaseInfo": "2026-12-01",
       "description": "In 1993, estranged Street Fighters Ryu and Ken Masters are thrown back into combat when the mysterious Chun-Li recruits them for the next World Warrior Tournament: a brutal clash of fists, fate, and fury. But behind this battle royale lies a deadly conspiracy that forces them to face off against each other and the demons of their past. And if they don't, it's GAME OVER!",
       "poster": "https://image.tmdb.org/t/p/w500/dJPT2Uf12X6aFg8i5N67NTpIZ9t.jpg",
-      "background": "https://image.tmdb.org/t/p/original/3BBjkQmdGacKYZtpmK2vIfuDmON.jpg"
+      "background": "https://image.tmdb.org/t/p/original/4ZQoQ5OeTHI2gsKMwRhb6UStG6y.jpg"
     },
     {
       "id": "tt31456607",
@@ -6884,7 +6929,7 @@
       "releaseInfo": "2026-05-12",
       "description": "Science teacher Ryland Grace wakes up on a spaceship light years from home with no recollection of who he is or how he got there. As his memory returns, he begins to uncover his mission: solve the riddle of the mysterious substance causing the sun to die out. He must call on his scientific knowledge and unorthodox ideas to save everything on Earth from extinction.",
       "poster": "https://image.tmdb.org/t/p/w500/kWZ7RkvFqxjgmSzveIF4NwOG9qW.jpg",
-      "background": "https://image.tmdb.org/t/p/original/o8d54pvtPMYQdR5uPSYaMzKZJdB.jpg"
+      "background": "https://image.tmdb.org/t/p/original/umtXaHDmICqfgoQGghx11Y3sSCW.jpg"
     },
     {
       "id": "tt34966562",
@@ -10240,36 +10285,6 @@
       "description": "Bertie arrives in the Serengeti as the spectacular wildebeest migration kicks off. He’s here to film the fastest land animal on Earth: the cheetah. As he gets close to a mother caring for her tiny cubs and a young group of males executing phenomenal hunts as a team, he learns about the unexpected challenges the species endures.",
       "poster": "https://image.tmdb.org/t/p/w500/pSmSgFb1cnRQep0OzcuKWMYWeqR.jpg",
       "background": "https://image.tmdb.org/t/p/original/snyThv9JMTLqyfNfnpGk6q356SB.jpg"
-    },
-    {
-      "id": "tt39244042",
-      "imdb_id": "tt39244042",
-      "tmdb_id": 1597608,
-      "type": "movie",
-      "name": "Ainsley McGregor Mysteries: A Case For the Watchmaker",
-      "genres": [
-        "TV Movie",
-        "Mystery"
-      ],
-      "releaseInfo": "2026-01-01",
-      "description": "Ainsley McGregor thought craft markets and book clubs, not corpses, would define her new life back home in Sweet River. That is until a beloved member of the book club raises a cold case involving her late husband who was found murdered over his rare antique watch. Ainsley springs into action to untangle a web of small town secrets before the killer winds the clock down on the next victim.",
-      "poster": "https://image.tmdb.org/t/p/w500/54a1WSYGAiWBwx7odKktfxI7JKz.jpg",
-      "background": "https://image.tmdb.org/t/p/original/vU4IrDePbCIOiDK3lXVwjFODA7o.jpg"
-    },
-    {
-      "id": "tt5181260",
-      "imdb_id": "tt5181260",
-      "tmdb_id": 765897,
-      "type": "movie",
-      "name": "The Unbreakable Boy",
-      "genres": [
-        "Family",
-        "Drama"
-      ],
-      "releaseInfo": "2026-01-01",
-      "description": "When Scott and Teresa LeRette learn that their son Austin is both autistic and has brittle bone disease, they initially worry for their son’s future. But with Scott’s growing faith and Austin’s incredible spirit, they become 'unbreakable', finding joy, gratitude, and courage even in the most trying times.",
-      "poster": "https://image.tmdb.org/t/p/w500/ob1cuQzzggELGtWx5TchixKsBVn.jpg",
-      "background": "https://image.tmdb.org/t/p/original/w93509Dz3Cq5hwlQ1UE9IpTNV5T.jpg"
     }
   ]
 }
